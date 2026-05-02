@@ -1,0 +1,233 @@
+{
+  "slug": "fakir-bitkisel-camasir-deterjan",
+  "name": "Life by Fakir %100 Bitkisel Bazlı Vegan Sıvı Çamaşır Deterjanı 1500 ml",
+  "brand": "Life by Fakir",
+  "brand_slug": "life-by-fakir",
+  "category": "camasir-deterjani",
+  "category_label": "Çamaşır Deterjanı",
+  "score": 80,
+  "result": "acceptable",
+  "result_label": "Kabul Edilebilir",
+  "result_emoji": "🟡",
+  "top_issue": "INCI bileşen listesi kamuoyuna tam açıklanmamaktadır; '%100 bitkisel bazlı' iddiası doğrulanabilir sertifika ve içerik şeffaflığıyla desteklenememektedir. Ecomark sertifikası mevcut ancak AB Ecolabel değil.",
+  "perfume_transparency": "unclear",
+  "animal_content": "yok",
+  "ingredient_list_status": "kismi",
+  "market": "tr",
+  "market_warning": false,
+  "buy_url": "https://www.amazon.com.tr/dp/B0B8VWRTG1",
+  "buy_site": "Amazon TR",
+  "price": "₺178",
+  "in_stock": true,
+  "price_updated": "2026-05-02",
+  "image": "images/fakir-bitkisel-camasir-deterjan.jpg",
+  "analysis_date": "2026-05-02",
+  "ingredients": [
+    {
+      "name": "Su (Aqua)",
+      "function": "Çözücü baz — tüm formülasyonların temel bileşeni",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok",
+      "allergen": false,
+      "legal_status": "Güvenli",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "",
+      "source_url": ""
+    },
+    {
+      "name": "Bitkisel Kaynaklı Yüzey Aktif Maddeler (APG — Alkil Poliglikosit veya Kokoyl Glikosit)",
+      "function": "Ana temizleyici tensid — bitkisel (hindistancevizi veya mısır) kaynaklı, biyobozunur, düşük tahriş edici",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü kapsamında tam biyobozunur. ECHA kısıtlama yok. Güvenli profil.",
+      "risk_level": "safe",
+      "market_note": "Life by Fakir SLES içermediğini açıkça beyan etmektedir. Bu, petrokimyasal kökenli SLES yerine bitkisel kökenli APG/kokoyl glikosit kullanıldığına işaret eder — güçlü tercih.",
+      "source_name": "Life by Fakir Resmi Beyanı",
+      "source_url": "https://lifebyfakir.com/bitkisel-sivi-camasir-deterjani"
+    },
+    {
+      "name": "Sitrik Asit (Citric Acid)",
+      "function": "pH ayarlayıcı, su yumuşatıcı — bitkisel (fermentasyon) kaynaklı, mineral kalıntı önler",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok",
+      "allergen": false,
+      "legal_status": "GRAS, güvenli. Gıda katkısı ve kozmetik bileşen olarak dünya genelinde onaylı.",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "",
+      "source_url": ""
+    },
+    {
+      "name": "Kokamidopropil Betain veya Bitkisel Amfoterik Tensid [Tahmini]",
+      "function": "İkincil yüzey aktif madde — köpük kalitesi, cilt uyumluluğu",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok",
+      "allergen": true,
+      "legal_status": "Genel olarak güvenli; safsızlık profili kalite kontrolüne bağlı",
+      "risk_level": "low",
+      "market_note": "Ürün formülasyonunda bu tip bir amfoterik tensid muhtemelen bulunmakta; ancak kamuoyuna açık INCI listesinde teyid edilememiştir.",
+      "source_name": "PMC — Cocamidopropyl Betaine Safety 2024",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11187029/"
+    },
+    {
+      "name": "Bitkisel Gliserin (Glycerin)",
+      "function": "Nemlendirici, cilt koruyucu — el uyumluluğunu artırır",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok",
+      "allergen": false,
+      "legal_status": "GRAS, güvenli. Bitkisel kökenli.",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "",
+      "source_url": ""
+    },
+    {
+      "name": "Sodyum Klorür (Tuz)",
+      "function": "Viskozite ayarlayıcı",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok",
+      "allergen": false,
+      "legal_status": "Güvenli",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "",
+      "source_url": ""
+    },
+    {
+      "name": "Doğal Esans / Parfüm [Gizli]",
+      "function": "Koku — ürünün hafif bitkisel kokusu",
+      "iarc_group": "Bilinmiyor",
+      "edc": "Belirsiz — doğal esans veya sentetik parfüm olup olmadığı belirtilmemiştir",
+      "allergen": true,
+      "legal_status": "Parfüm alerjen listesi kamuoyuna açık değil",
+      "risk_level": "low",
+      "market_note": "Life by Fakir, Ecomark sertifikasına sahip olmakla birlikte parfüm bileşenleri şeffaf biçimde açıklanmamaktadır.",
+      "source_name": "",
+      "source_url": ""
+    },
+    {
+      "name": "Konservan / Koruyucu [Gizli — Muhtemelen Sodium Benzoate veya Benzisothiazolinone]",
+      "function": "Antimikrobiyal koruyucu — raf ömrü",
+      "iarc_group": "Benzisothiazolinone: IARC tarafından değerlendirilmemiş; güçlü cilt sensitizörü",
+      "edc": "Sodium benzoate: zayıf östrojenik; benzisothiazolinone: EDC değil ancak alerjen",
+      "allergen": true,
+      "legal_status": "Her iki madde de AB'de onaylı koruyucu; benzisothiazolinone için AB Deterjan Tüzüğü etiket zorunluluğu var",
+      "risk_level": "low",
+      "market_note": "Ürün paraben içermediğini belirtmektedir; hangi alternatif koruyucu kullanıldığı açıklanmamaktadır.",
+      "source_name": "ECHA — Benzisothiazolinone",
+      "source_url": "https://echa.europa.eu"
+    }
+  ],
+  "opaque_ingredients": [
+    {
+      "name": "Tam INCI listesi",
+      "note": "Life by Fakir, Türk pazarına yönelik ürünlerinde eksiksiz INCI listesi yayınlamamaktadır. Amazon ürün sayfasında ve resmi web sitesinde yalnızca 'SLS/SLES yok, paraben yok, GMO yok, klor yok' negatif beyanları bulunmaktadır. Pozitif bileşen beyanı eksikliği, '%100 bitkisel bazlı' iddiasının bağımsız doğrulanmasını engellemektedir."
+    },
+    {
+      "name": "Koruyucu kimyası",
+      "note": "Ürünün hangi koruyucu sistemi kullandığı belirtilmemiştir. Paraben içermediği beyan edilmektedir ancak benzisothiazolinone, methylisothiazolinone gibi yaygın alternatiflerin varlığı ya da yokluğu doğrulanamıyor."
+    }
+  ],
+  "key_risks": [
+    {
+      "title": "İçerik Şeffaflığı Eksikliği — '%100 Bitkisel Bazlı' İddiası Doğrulanamıyor",
+      "severity": "med",
+      "detail": "Üretici (%100 bitkisel bazlı) iddiasını destekleyen INCI listesi yayınlamamaktadır. Yalnızca negatif beyanlar ('SLS yok, paraben yok') mevcuttur. Türk Ecomark sertifikası içerik şeffaflığını zorunlu kılmamaktadır. AB Ekolabel veya EU Ecolabel sertifikası bulunmamaktadır; mevcut sertifika Türkiye'ye özgü Ecomark'tır. Bağımsız doğrulama imkânı sınırlıdır."
+    },
+    {
+      "title": "Parfüm ve Koruyucu Kimliği Bilinmiyor",
+      "severity": "low",
+      "detail": "Ürünün parfüm ve koruyucu bileşenleri kamuoyuna açıklanmamaktadır. Hassas bireyler (çocuk, alerjik, hamile) için risk profili değerlendirilemiyor."
+    },
+    {
+      "title": "Yerel Sertifika — Uluslararası Doğrulama Yok",
+      "severity": "low",
+      "detail": "Life by Fakir'in Ecomark sertifikası Türkiye'ye özgü bir sertifikadır. AB'nin bağımsız EU Ecolabel veya Blue Angel standardı elde edilmemiştir. Vegan sertifikası mevcut ve olumlu; ancak uluslararası tanınan bir çevre sertifikasının yokluğu iddiaların güçlülüğünü zayıflatmaktadır."
+    }
+  ],
+  "claim_analysis": {
+    "title": "'%100 Bitkisel Bazlı' İddiasının Değerlendirmesi",
+    "verdict": "kısmen_dogrulandi",
+    "detail": "SLES içermeme beyanı doğrulandı — bu önemli ve güçlü bir tercih. Petrokimyasal kökenli aktif tensid (SLS/SLES) bulunmadığı anlaşılmaktadır. Ancak yardımcı maddeler (koruyucu, parfüm stabilizatörü, viskozite ayarlayıcı) için bitkisel köken doğrulanamamaktadır. Herhangi bir petrokimyasal yardımcı madde bulunması halinde '%100 bitkisel bazlı' ifadesi yanıltıcı olur. AB mevzuatında 'bitkisel bazlı' tanımı yoktur; bu nedenle standart da belirsizdir.",
+    "positive_findings": [
+      "SLES/SLS içermediği beyan edilmiş ve muhtemelen doğru",
+      "Paraben içermiyor",
+      "GMO içermiyor",
+      "Klor içermiyor",
+      "Petrokimyasal aktif madde yok (beyan)",
+      "Vegan sertifikası var",
+      "Ecomark sertifikası var (TR)"
+    ],
+    "unverified_claims": [
+      "Tam INCI listesi yayınlanmıyor",
+      "Koruyucu kimyası bilinmiyor",
+      "Parfüm bileşenleri bilinmiyor",
+      "Yardımcı maddelerin bitkisel kökeni doğrulanamıyor",
+      "AB Ecolabel veya Blue Angel yok"
+    ]
+  },
+  "scoring": {
+    "carcinogen": {
+      "score": 27,
+      "max": 30,
+      "note": "SLES yok — 1,4-dioksan kontaminasyonu riski ortadan kalkmış. Bilinen kanserojen içermiyor. İçerik listesi tam açık olmadığından tam puan verilemiyor (-3)."
+    },
+    "edc": {
+      "score": 15,
+      "max": 20,
+      "note": "Paraben, ftalat, SLES yok — olumlu. Parfüm ve koruyucu kimyası bilinmiyor; olası EDC değerlendirilemez (-5)."
+    },
+    "natural_ratio": {
+      "score": 15,
+      "max": 20,
+      "note": "SLES yerine APG/glikosit kullanımı bitkisel kökene işaret ediyor. Vegan. Ancak tam INCI yokluğunda yardımcı maddeler doğrulanamıyor (-5)."
+    },
+    "legal": {
+      "score": 12,
+      "max": 15,
+      "note": "Ecomark ve Vegan sertifikası mevcut. Türk mevzuatına uyumlu. AB Ecolabel yok; INCI listesi şeffaflığı eksik (-3)."
+    },
+    "allergen_transparency": {
+      "score": 6,
+      "max": 10,
+      "note": "Paraben yok — iyi. Parfüm ve koruyucu alerjen beyanı eksik. Formülün kokulara ve koruyuculara hassas bireyler için güvenliği değerlendirilemiyor (-4)."
+    },
+    "ingredient_transparency": {
+      "score": 5,
+      "max": 5,
+      "note": "Negatif beyanlar nispeten kapsamlı (SLES, paraben, GMO, klor, petrokimyasal tensid yok). Tam INCI olmasa da Türkiye pazarı için ortalamanın üzerinde şeffaflık."
+    }
+  },
+  "sources": [
+    {
+      "name": "Amazon TR — Life by Fakir %100 Bitkisel Deterjan Ürün Sayfası",
+      "url": "https://www.amazon.com.tr/dp/B0B8VWRTG1"
+    },
+    {
+      "name": "Life by Fakir Resmi Web Sitesi",
+      "url": "https://lifebyfakir.com/bitkisel-sivi-camasir-deterjani"
+    },
+    {
+      "name": "Saruhan Kimya — Life by Fakir Ürün Bilgisi",
+      "url": "https://www.saruhankimya.com.tr/en/products/ecological-products/life-by-fakir-liquid-laundry-detergent-01/"
+    },
+    {
+      "name": "Ecolabel TR — Life by Fakir Ecomark Sertifika",
+      "url": "https://www.ecolabel.net/urun/life-by-fakir-camasir-deterjani/"
+    },
+    {
+      "name": "PMC — Cocamidopropyl Betaine Güvenlik Değerlendirmesi 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11187029/"
+    },
+    {
+      "name": "PMC — SLS/SLES Ev Ürünlerinde Güvenlik",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4651417/"
+    },
+    {
+      "name": "AB Deterjan Tüzüğü (EC) No 648/2004",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32004R0648"
+    }
+  ]
+}

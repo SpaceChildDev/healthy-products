@@ -1,0 +1,140 @@
+{
+  "slug": "dr-beckmann-aktif-beyazlatici",
+  "name": "Dr. Beckmann Aktif Beyazlatıcı Mendil 15'li",
+  "brand": "Dr. Beckmann",
+  "brand_slug": "dr-beckmann",
+  "category": "camasir-yardimci",
+  "category_label": "Çamaşır Yardımcı",
+  "score": 63,
+  "result": "concerning",
+  "result_label": "Dikkat Gerektiriyor",
+  "result_emoji": "🟠",
+  "top_issue": "Stilben türevi optik parlatıcı (Disodium 2,2'-stilbenedisulfonate) içeriyor: ECHA'da potansiyel endokrin etkisi araştırma gündeminde; biyolojik sistemlerde birikme riski mevcut.",
+  "perfume_transparency": "none",
+  "animal_content": "yok",
+  "ingredient_list_status": "kismi",
+  "market": "tr",
+  "market_warning": false,
+  "buy_url": "https://www.rossmann.com.tr/dr-beckmann-aktif-beyazlatici-mendil-15-li-p-st17090003",
+  "buy_site": "Rossmann TR",
+  "price": "₺50",
+  "in_stock": true,
+  "price_updated": "2026-05-02",
+  "image": "images/dr-beckmann-aktif-beyazlatici.jpg",
+  "analysis_date": "2026-05-02",
+  "ingredients": [
+    {
+      "name": "Sodyum Perkarbonat (Sodium Percarbonate)",
+      "function": "Oksijen bazlı beyazlatıcı — suda çözününce hidrojen peroksit ve sodyum karbonat açığa çıkarır; klorin içermez",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok",
+      "allergen": false,
+      "legal_status": "ECHA kayıtlı (CAS 15630-89-4). Sodyum perkarbonat cilt ve göz tahrişi yapabilir (GHS07). Tüketici ürünlerinde yaygın kullanım; AB'de kısıtlama yok.",
+      "risk_level": "low",
+      "market_note": "Klorsuz beyazlatıcı olarak tercih edilir; su ekosistemi için sodyum hipokloritten daha güvenli.",
+      "source_name": "ECHA — Disodium carbonate compound with hydrogen peroxide",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.036.082"
+    },
+    {
+      "name": "Optik Parlatıcı — Disodium 2,2'-([1,1'-biphenyl]-4,4'-diyldivinylene)bis(benzenesulfonate) [Stilben türevi]",
+      "function": "Floresan beyazlatıcı (Fluorescent Brightening Agent, FBA) — UV ışığı görünür mavi-beyaz ışığa dönüştürerek çamaşırı optik olarak daha parlak gösterir",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Araştırma altında — PubMed 2024 çalışması optik parlatıcıların 'potansiyel farmakolojik hedefler' içerdiğini bildiriyor; stilben çekirdeği östrojen reseptör etkileşimi açısından inceleme altında.",
+      "allergen": false,
+      "legal_status": "AB'de yasak değil. ECHA'da SVHC listesinde yer almıyor (2026 itibarıyla). AB Deterjan Tüzüğü kapsamında beyan zorunluluğu yok; ancak 2023 reform baskısı var. Aquatik toksisite (kronik su organizmaları) belgelenmiş.",
+      "risk_level": "med",
+      "market_note": "Stilben türevi FBA'ların su ekosistemlerinde birikmesi belgelenmiştir. Bazı AB üyesi devletlerde çevre kaygısıyla gönüllü azaltma programları uygulanmaktadır. Ürün klor içermemesi olumlu; ancak optik parlatıcı varlığı ekolojiik risk oluşturur.",
+      "source_name": "PubMed — Optical brightener toxicity pharmacological targets (2024)",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38251007/"
+    },
+    {
+      "name": "Selüloz / Nonwoven Substrat",
+      "function": "Mendil taşıyıcı — aktif bileşenlerin çamaşır makinesinde salınımını sağlar",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok",
+      "allergen": false,
+      "legal_status": "Doğal kökenli; güvenli",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "Genel ürün tanımı",
+      "source_url": ""
+    },
+    {
+      "name": "Parfüm İçermez (beyan)",
+      "function": "—",
+      "iarc_group": "—",
+      "edc": "Yok",
+      "allergen": false,
+      "legal_status": "Parfüm içermeme beyanı doğrulandı",
+      "risk_level": "safe",
+      "market_note": "Dr. Beckmann aktif beyazlatıcı mendil parfüm içermediğini beyan etmektedir.",
+      "source_name": "Dr. Beckmann ürün tanımı",
+      "source_url": "https://www.dr-beckmann.com/ingredients/"
+    }
+  ],
+  "opaque_ingredients": [
+    {
+      "name": "Optik Parlatıcı Konsantrasyonu",
+      "note": "Stilben türevi FBA'nın ürün başına miktarı açıklanmamaktadır. Konsantrasyon, biyolojik ve ekolojik etki değerlendirmesi için kritiktir."
+    },
+    {
+      "name": "Yardımcı Katkı Maddeleri",
+      "note": "Sodyum karbonat, sodyum sülfat gibi dolgu maddeleri ve stabilizatörler açıklanmıyor olabilir."
+    }
+  ],
+  "key_risks": [
+    {
+      "title": "Stilben Türevi Optik Parlatıcı — Çevresel Birikim ve Araştırma Altındaki Biyolojik Etki",
+      "severity": "med",
+      "detail": "Disodium stilbene disulfonate türevi FBA'lar UV ışığında floresans yapar ve çamaşır liflerine bağlanır. Bu maddeler su arıtma tesislerinden geçerek su ekosistemlerine karışmakta ve kronik ekotoksik etkiler göstermektedir. 2024 tarihli PubMed çalışması (PMID 38251007), üç optik parlatıcının 'potansiyel farmakolojik hedefler' içerdiğini ve C. elegans modelinde toksik etki gösterdiğini bildirmiştir. Stilben çekirdeğinin östrojenik aktivite açısından araştırıldığı ancak kesin EDC kanıtının henüz oluşmadığı belirtilmelidir. ECHA SVHC listesinde yer almıyor."
+    },
+    {
+      "title": "Sodyum Perkarbonat — Cilt ve Göz Tahrişi",
+      "severity": "low",
+      "detail": "Sodyum perkarbonat (oksijen bazlı ağartıcı), özellikle konsantre halde cilt ve göz tahrişine neden olabilir. Mendil formunda maruziyet düşük düzeyde; uygun kullanımda risk yönetilebilir. Klorin içermemesi, sodyum hipoklorite kıyasla önemli bir avantajdır."
+    },
+    {
+      "title": "Klorin İçermiyor — Olumlu Nokta",
+      "severity": "low",
+      "detail": "Ürün açıkça klor bazlı beyazlatıcı içermediğini beyan etmektedir. Bu durum, organoklorin bileşiklerinin oluşum riskini ortadan kaldırır."
+    }
+  ],
+  "scoring": {
+    "carcinogen":             {"score": 25, "max": 30, "note": "Klorin yok, bilinen kanserojen yok. Sodyum perkarbonat tahriş edici ama kanserojen değil. Optik parlatıcı IARC değerlendirmesi yok."},
+    "edc":                    {"score": 12, "max": 20, "note": "Stilben türevi FBA östrojen reseptör etkileşimi açısından araştırma altında. Kesin EDC kanıtı yok ancak belirsizlik nedeniyle puan kesintisi."},
+    "natural_ratio":          {"score": 12, "max": 20, "note": "Substrat doğal kökenli. Sodyum perkarbonat yarı mineral. Stilben türevi FBA tamamen sentetik."},
+    "legal":                  {"score": 11, "max": 15, "note": "AB'de yasal. Deterjan tüzüğü kapsamında. FBA beyanı zorunlu değil; içerik listesi kısmi."},
+    "allergen_transparency":  {"score": 8,  "max": 10, "note": "Parfüm içermiyor — güçlü artı. Diğer potansiyel alerjenler hakkında bilgi yok."},
+    "ingredient_transparency":{"score": 2,  "max":  5, "note": "Aktif bileşen (FBA) kısmen tanımlanmış; tam içerik listesi yok."}
+  },
+  "sources": [
+    {
+      "name": "Rossmann TR — Dr. Beckmann Aktif Beyazlatıcı Mendil 15'li ürün sayfası",
+      "url": "https://www.rossmann.com.tr/dr-beckmann-aktif-beyazlatici-mendil-15-li-p-st17090003"
+    },
+    {
+      "name": "PubMed — Toxicity of Three Optical Brighteners: Potential Pharmacological Targets (2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38251007/"
+    },
+    {
+      "name": "ECHA — Sodium percarbonate (Disodium carbonate, compound with hydrogen peroxide)",
+      "url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.036.082"
+    },
+    {
+      "name": "ECHA — Endocrine Disruptor Assessment List",
+      "url": "https://echa.europa.eu/ed-assessment/"
+    },
+    {
+      "name": "Dr. Beckmann ME — 3in1 Active White Sheets ürün sayfası",
+      "url": "https://www.dr-beckmann-me.com/en/our-products/details/active-white-sheets/"
+    },
+    {
+      "name": "Dr. Beckmann — Ingredients Data Sheet sayfası",
+      "url": "https://www.dr-beckmann.com/ingredients/"
+    },
+    {
+      "name": "AB Deterjan Tüzüğü (EC) No 648/2004",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32004R0648"
+    }
+  ]
+}

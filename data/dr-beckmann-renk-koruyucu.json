@@ -1,0 +1,123 @@
+{
+  "slug": "dr-beckmann-renk-koruyucu",
+  "name": "Dr. Beckmann Renk Koruyucu Mendil 12'li",
+  "brand": "Dr. Beckmann",
+  "brand_slug": "dr-beckmann",
+  "category": "camasir-yardimci",
+  "category_label": "Çamaşır Yardımcı",
+  "score": 72,
+  "result": "acceptable",
+  "result_label": "Kabul Edilebilir",
+  "result_emoji": "🟡",
+  "top_issue": "İçerik listesi kısmen açıklanmıyor; renk tutucu polimer kimliği belirsiz. QAC bileşenleri olup olmadığı doğrulanamıyor.",
+  "perfume_transparency": "none",
+  "animal_content": "yok",
+  "ingredient_list_status": "kismi",
+  "market": "tr",
+  "market_warning": false,
+  "buy_url": "https://www.rossmann.com.tr/dr-beckmann-renk-koruyucu-mendil-12-li-p-st13040193",
+  "buy_site": "Rossmann TR",
+  "price": "₺55",
+  "in_stock": true,
+  "price_updated": "2026-05-02",
+  "image": "images/dr-beckmann-renk-koruyucu.jpg",
+  "analysis_date": "2026-05-02",
+  "ingredients": [
+    {
+      "name": "Bitkisel Kökenli Selüloz Lifi (Nonwoven Substrat)",
+      "function": "Mendil taşıyıcı — dokunmamış kumaş yapısıyla boyayı fiziksel olarak hapseder; boya tutucu mikro gözenekli yapı",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok",
+      "allergen": false,
+      "legal_status": "Doğal kökenli lif; biyobozunur; güvenli",
+      "risk_level": "safe",
+      "market_note": "Dr. Beckmann, colour catcher ürünlerinin bitkisel kökenli liflerle yapıldığını ve mikroplastik içermediğini beyan etmektedir.",
+      "source_name": "Dr. Beckmann — Colour Collector ürün tanımı",
+      "source_url": "https://www.dr-beckmann.co.uk/products/colour-dirt-collector-sheets/"
+    },
+    {
+      "name": "Renk Tutucu Polimer Molekülleri (kimlik açıklanmamış)",
+      "function": "Yıkama suyunda serbest kalan boya moleküllerini kovalent veya iyonik etkileşimle bağlar",
+      "iarc_group": "Bilinmiyor — kimlik açıklanmamış",
+      "edc": "Belirsiz — polimer kimliğine bağlı; PVP veya polisapon yapısındaki türevlerde endokrin etki gözlemlenmemiştir",
+      "allergen": false,
+      "legal_status": "Tüketici ürünlerinde polimer katkılar için AB REACH kapsamında kayıt zorunluluğu değerlendirilmektedir",
+      "risk_level": "unknown",
+      "market_note": "Colour catcher teknolojisinde tipik olarak polyvinylpolypyrrolidone (PVPP) veya kationik akrilik polimerler kullanılır. Dr. Beckmann bu bilgiyi açıklamamaktadır.",
+      "source_name": "PubMed — dye transfer inhibitor polymer laundry",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/?term=dye+transfer+inhibitor+polymer+laundry+safety"
+    },
+    {
+      "name": "Parfüm İçermez (beyan)",
+      "function": "—",
+      "iarc_group": "—",
+      "edc": "Yok",
+      "allergen": false,
+      "legal_status": "Perfüm içermeme beyanı — alerjen riski yok",
+      "risk_level": "safe",
+      "market_note": "Dr. Beckmann renk koruyucu mendiller parfüm içermediğini beyan etmektedir.",
+      "source_name": "Dr. Beckmann ürün sayfası",
+      "source_url": "https://www.dr-beckmann.com/ingredients/"
+    }
+  ],
+  "opaque_ingredients": [
+    {
+      "name": "Renk Tutucu Polimer Kimliği",
+      "note": "Dr. Beckmann 'colour-collecting molecules' terimini kullanmakta ancak kimyasal kimliği (polimer tipi, moleküler ağırlık) açıklamamaktadır. Literatürde colour catcher ürünlerinde PVPP, kationik PVP veya sodyum poliakrilatın kullanıldığı bilinmektedir. Bu polimerlerin tüketici güvenliği açısından önemli farklılıkları olabilir."
+    },
+    {
+      "name": "QAC (Kuaterner Amonyum Bileşiği) varlığı",
+      "note": "Kationik polimerlerin bir alt kümesi olan QAC bileşikleri antimikrobiyal etki gösterir ve bazı Colour Catcher formüllerinde boya bağlama amacıyla kullanıldığı rapor edilmiştir. QAC bileşiklerinin cilde tahriş ve potansiyel endokrin etki yapıp yapmadığı araştırma konusudur. Dr. Beckmann bu konuda bilgi sunmamaktadır."
+    }
+  ],
+  "key_risks": [
+    {
+      "title": "Renk Tutucu Polimer Kimliği Belirsiz",
+      "severity": "low",
+      "detail": "Ürünün temel aktif bileşeni olan renk tutucu polimerin kimyasal kimliği açıklanmamaktadır. PVPP (polyvinylpolypyrrolidone) gibi güvenli polimerler kullanılıyor olabilir; ancak kationik akrilik polimerlerin çevresel birikmesi ve balıklarda akut toksisite gösterdiği ECHA kayıtlarında belgelenmiştir. Tüketicinin bu ayrımı yapabilmesi için şeffaf içerik listesi gerekmektedir."
+    },
+    {
+      "title": "İçerik Listesi Eksikliği",
+      "severity": "low",
+      "detail": "AB Deterjan Tüzüğü 2023 reformu (EU 2023/2055) ile deterjan ve temizlik ürünlerinde içerik listesinin tüketiciye erişilebilir olması zorunlu kılınmaktadır. Dr. Beckmann, bu ürün için kamuya açık tam bileşen listesi sunmamaktadır."
+    }
+  ],
+  "scoring": {
+    "carcinogen":             {"score": 27, "max": 30, "note": "Bilinen kanserojen madde içermiyor. Polimer kimliği belirsiz olduğundan 3 puan kesinti."},
+    "edc":                    {"score": 15, "max": 20, "note": "Parfüm yok, bilinen EDC yok. Polimer kimliği belirsizliği nedeniyle tam puan verilemiyor."},
+    "natural_ratio":          {"score": 14, "max": 20, "note": "Substrat bitkisel kökenli lif — olumlu. Renk tutucu polimer büyük olasılıkla sentetik."},
+    "legal":                  {"score": 11, "max": 15, "note": "AB Deterjan Tüzüğü kapsamında; içerik listesi tam açıklanmıyor. 2023 reformu ile uyum sorusu mevcut."},
+    "allergen_transparency":  {"score": 8,  "max": 10, "note": "Parfüm içermiyor beyanı güçlü artı. Polimer alerjenitesi hakkında bilgi yok."},
+    "ingredient_transparency":{"score": 2,  "max":  5, "note": "Bileşen listesi kısmi; aktif polimer kimliği gizli."}
+  },
+  "sources": [
+    {
+      "name": "Rossmann TR — Dr. Beckmann Renk Koruyucu Mendil 12'li ürün sayfası",
+      "url": "https://www.rossmann.com.tr/dr-beckmann-renk-koruyucu-mendil-12-li-p-st13040193"
+    },
+    {
+      "name": "Dr. Beckmann UK — Colour Collector 3in1 ürün sayfası",
+      "url": "https://www.dr-beckmann.co.uk/products/colour-dirt-collector-sheets/"
+    },
+    {
+      "name": "Dr. Beckmann — Ingredients Data Sheet sayfası",
+      "url": "https://www.dr-beckmann.com/ingredients/"
+    },
+    {
+      "name": "Dr. Beckmann — DK Colour & Dirt Collector BNO PDF (Danimarka veri sayfası)",
+      "url": "https://www.dr-beckmann.com/fileadmin/user_upload/ingredients/dk/DK_Colour___Dirt_Collector_BNO.pdf"
+    },
+    {
+      "name": "PubMed — Dye transfer inhibitor polymer laundry safety",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=dye+transfer+inhibitor+polymer+laundry+safety"
+    },
+    {
+      "name": "AB Deterjan Tüzüğü Reform (EU 2023/2055) — içerik şeffaflığı",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R2055"
+    },
+    {
+      "name": "ECHA — Cationic polymers aquatic toxicity assessment",
+      "url": "https://echa.europa.eu/hot-topics/endocrine-disruptors"
+    }
+  ]
+}

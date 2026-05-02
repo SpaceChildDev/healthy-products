@@ -1,0 +1,243 @@
+{
+  "slug": "eco-freude-bulasik-lavanta-limon",
+  "name": "Eco Freude Bulaşık Deterjanı Lavanta & Limon",
+  "brand": "Eco Freude",
+  "brand_slug": "eco-freude",
+  "category": "bulasik-deterjani",
+  "category_label": "Sıvı El Bulaşık Deterjanı",
+  "score": 71,
+  "result": "acceptable",
+  "result_label": "Kabul Edilebilir",
+  "result_emoji": "🟡",
+  "top_issue": "Lavanta yağı (Linalool, Linalyl Acetate) ve limon esansı (Limonene) AB alerjen listesinde (EU 2023/1545); oksidasyonla alerjeniklik artar. Tam INCI listesi kamuya açık değil.",
+  "perfume_transparency": "unclear",
+  "animal_content": "yok",
+  "ingredient_list_status": "kismi",
+  "market": "de",
+  "market_warning": true,
+  "buy_url": "https://www.rossmann.com.tr/eco-freude-bulasik-deterjani-lavanta-limon-500-ml-p-sr21050025",
+  "buy_site": "Rossmann TR",
+  "price": "₺155",
+  "price_rossmann_card": "₺119",
+  "in_stock": true,
+  "price_updated": "2026-05-02",
+  "image": "images/eco-freude-bulasik-lavanta-limon.jpg",
+  "analysis_date": "2026-05-02",
+  "formula_comparison_note": "Greyfurt&Okaliptüs varyantıyla aynı temel formül yapısı paylaşılmaktadır: aynı tensid sınıfları (%5–15 anyonik, <%5 amfoter), aynı yardımcı maddeler (Aqua, Sodium Chloride, Lactic Acid). Yalnızca esansiyel yağ bileşeni farklı: okaliptüs+greyfurt yerine Lavandula Angustifolia (Lavanta) Yağı + limon/citrus esansı kullanılmaktadır.",
+  "ingredients": [
+    {
+      "name": "Aqua (Su)",
+      "function": "Çözücü / taşıyıcı baz",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü (EC) 648/2004 kapsamında serbestçe kullanılabilir",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "ECHA — Water",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.028.902"
+    },
+    {
+      "name": "Anionic Surfactant (Anyonik Tensid) — %5–15",
+      "function": "Yüzey aktif madde / yağ çözücü. Blauer Engel DE-UZ 194 ve Ecocert standartlarına göre biyobozunur, bitki kaynaklı (büyük olasılıkla Sodium Coco-Sulfate veya lauryl/decyl glucoside bazlı).",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok — Blauer Engel DE-UZ 194 kriterleri uyarınca EDC içeren tensidler yasak",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü (EC) 648/2004 Ek III/IV kapsamında konsantrasyon aralığı beyanı zorunlu. Blauer Engel DE-UZ 194: biyolojik olarak kolayca parçalanabilir ve en az %50 yenilenebilir hammaddeden üretilmesi zorunlu.",
+      "risk_level": "low",
+      "market_note": "Tam INCI adı TR veya DE sayfasında kamuya açıklanmamış; yalnızca sınıf ve konsantrasyon beyan edilmektedir.",
+      "source_name": "Blauer Engel DE-UZ 194",
+      "source_url": "https://www.blauer-engel.de/de/produktwelt/handgeschirrspuelmittel-und-reiniger-fuer-harte-oberflaechen"
+    },
+    {
+      "name": "Amphoteric Surfactant (Amfoter Tensid) — <%5",
+      "function": "Köpük arttırıcı / ikincil tensid. Büyük olasılıkla Cocamidopropyl Betaine (CAPB) — Ecocert/Blauer Engel onaylı en yaygın amfoter tensid.",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": true,
+      "legal_status": "REACH tescilli. Saf CAPB güvenli; üretim kaynaklı amidoamine/DMAPA safsızlıkları kontakt alerjen olabilir. CIR 2014: formüle edilmiş ürünlerde hassaslaştırıcı değil.",
+      "risk_level": "low",
+      "market_note": "CAPB varsayımsal; tam INCI açıklanmamış.",
+      "source_name": "PubMed — Cocamidopropyl betaine safety 2024",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11187029/"
+    },
+    {
+      "name": "Sodium Chloride (Sodyum Klorür)",
+      "function": "Viskozite düzenleyici / kıvam artırıcı. Sofra tuzu bazlı, doğal.",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü kapsamında beyan yükümlülüğü yok; GRAS.",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "ECHA — Sodium Chloride",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.028.726"
+    },
+    {
+      "name": "Lactic Acid (Laktik Asit)",
+      "function": "pH düzenleyici / asitleyici. Fermantasyon kökenli, doğal.",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Gıda ve Kozmetik mevzuatında güvenli; REACH tescilli.",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "ECHA — Lactic Acid",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.005.628"
+    },
+    {
+      "name": "Lavandula Angustifolia (Lavanta) Flower/Leaf Oil",
+      "function": "Koku verici / doğal esans. Ana bileşenleri: Linalool (%25–38), Linalyl Acetate (%25–45), 1,8-Cineol, Camphor.",
+      "iarc_group": "IARC tarafından değerlendirilmemiş; Linalool IARC Grup 3 dışı (yeterli veri yok)",
+      "edc": "bilinen EDC etkisi yok; ancak bazı lavanta bileşenleri (Linalool) zayıf östrojenik aktivite gösteren çalışmalar sınırlı ve tartışmalı",
+      "allergen": true,
+      "legal_status": "Linalool ve Linalyl Acetate: EU 2023/1545 kapsamında zorunlu alerjen listesinde. Lavanta özü/yağı da listede doğrudan yer alır. Rinse-off üründe >0.01% konsantrasyonda etiketlenmesi zorunlu (uygulama tarihi: Temmuz 2026). Linalool'un havayla oksidasyonu alerjenikliği artırır (PubMed PMID:18154552).",
+      "risk_level": "low",
+      "market_note": "Doğal esansiyel yağ; sentetik parfümden daha şeffaf profil. Ancak konsantrasyon belirsiz ve alerjen duyarlılığı olan kişiler için risk var.",
+      "source_name": "ECHA — Lavandula angustifolia ext. / EU 2023/1545",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.081.783"
+    },
+    {
+      "name": "Citrus / Lemon Essential Oil (Limon Esansı — Limonene)",
+      "function": "Koku verici / doğal esans. d-Limonene bakımından zengin (%40–70).",
+      "iarc_group": "d-Limonene: IARC Grup 3 (insanda kanserojen olarak sınıflandırılamaz — IARC Vol. 73, 1999)",
+      "edc": "bilinen EDC etkisi yok",
+      "allergen": true,
+      "legal_status": "Limonene: AB Kozmetik Tüzüğü Ek III eski 26 maddelik listede ve EU 2023/1545 genişletilmiş 82 maddelik listede. Rinse-off üründe >0.01% eşiğinde etiket zorunluluğu (Temmuz 2026).",
+      "risk_level": "low",
+      "market_note": "Greyfurt&Okaliptüs varyantındaki limonene kaynağıyla paralel risk profili.",
+      "source_name": "IARC Monograph Vol. 73 / EUR-Lex EU 2023/1545",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng"
+    },
+    {
+      "name": "Parfüm / Duftstoffe (Fragrance)",
+      "function": "Koku karışımı. Lavanta ve limon esansiyel yağlarının yanı sıra ek sentetik veya doğal koku bileşenleri içerebilir.",
+      "iarc_group": "Karışım — bireysel bileşenler değerlendirilmemiş",
+      "edc": "potansiyel — bazı parfüm bileşenleri şüpheli EDC; Ecocert/Blauer Engel onaylı formüllerde bilinen EDC içeren sentetik misk yasaktır",
+      "allergen": true,
+      "legal_status": "AB Kozmetik Tüzüğü kapsamında 'Parfum' olarak etiketlenebilir. EU 2023/1545 uyarınca alerjen bileşenlerin eşik üzerinde ayrıca beyanı zorunlu (Temmuz 2026 geçiş). Blauer Engel DE-UZ 194: Annex II listesindeki yasaklı parfüm maddeleri kullanılamaz.",
+      "risk_level": "med",
+      "market_note": "Doğal esansiyel yağ bazlı olduğu iddia edilse de parfüm karışımının tam bileşimi kamuya açıklanmamıştır.",
+      "source_name": "EU 2023/1545 / Blauer Engel DE-UZ 194",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng"
+    }
+  ],
+  "opaque_ingredients": [
+    {
+      "name": "Anyonik Tensid (%5–15)",
+      "concern": "Tam INCI adı açıklanmamış. Sodium Coco-Sulfate, Sodium Lauryl Sulfate, Lauryl Glucoside veya Decyl Glucoside olabilir. Güvenlik profili tensid tipine göre değişir."
+    },
+    {
+      "name": "Amfoter Tensid (<%5)",
+      "concern": "Tam INCI adı açıklanmamış. Muhtemelen Cocamidopropyl Betaine — impürite düzeyi ve hassaslaştırma riski belirsiz."
+    },
+    {
+      "name": "Parfüm / Fragrance",
+      "concern": "Lavanta ve limon esansiyel yağı dışında ek koku bileşenleri içerebilir. Linalool, Linalyl Acetate, Limonene gibi AB alerjenlerinin konsantrasyon düzeyi açıklanmamış."
+    }
+  ],
+  "key_risks": [
+    {
+      "title": "Linalool & Linalyl Acetate — Lavanta Yağı Alerjenleri",
+      "detail": "Lavanta yağının ana bileşenleri olan Linalool (%25–38) ve Linalyl Acetate (%25–45), EU 2023/1545 kapsamında zorunlu etiket alerjenlerindendir. Linalool havayla temas ettiğinde oksitlenir ve bu oksitlenmiş formun alerjenikliği çok daha yüksektir (PubMed PMID:18154552). Rinse-off ürünlerde >0.01% eşiğinde etiket zorunluluğu Temmuz 2026'dan itibaren geçerli; TR versiyonunda uyumluluk doğrulanamadı."
+    },
+    {
+      "title": "d-Limonene — Limon Esansiyel Yağı",
+      "detail": "d-Limonene IARC Grup 3 (insanlarda kanserojenlik sınıflandırılamaz) ve AB alerjen listesinde. Konsantrasyon belirsiz. Hava oksidasyonuyla limonene hidroperoksitleri oluşur ve bunlar güçlü kontakt alerjenlerdir."
+    },
+    {
+      "title": "Tam INCI Listesi Kamuya Açık Değil",
+      "detail": "Hem Rossmann TR hem Citrus Lavendel (DE varyantı) ürün sayfaları 'Duftstoffe', '%5–15 anyonik tensid', '<%5 amfoter tensid' gibi sınıf bazlı beyanlar yapıyor. Tam INCI isimleri yayımlanmıyor. AB Deterjan Tüzüğü (EC) 648/2004 Madde 11 şeffaflık yükümlülüğü açısından eksiklik."
+    },
+    {
+      "title": "Pazar Uyarısı: DE/TR Formül Farkı Doğrulanamadı",
+      "detail": "Eco Freude, Almanya merkezli Rossmann'ın özel markasıdır. DE'de Ecocert + Blauer Engel sertifikalı formül AB mevzuatına tabidir. TR versiyonunun aynı formülü taşıyıp taşımadığı üretici tarafından teyit edilmemiştir."
+    }
+  ],
+  "scoring": {
+    "carcinogen": {
+      "score": 27,
+      "max": 30,
+      "note": "d-Limonene IARC Grup 3 (sınıflandırılamaz). Diğer bilinen bileşenler kanserojen değil. -3 puan (limonene Grup 3 + belirsiz tensid)."
+    },
+    "edc": {
+      "score": 17,
+      "max": 20,
+      "note": "Blauer Engel/Ecocert kriterleri bilinen EDC içeren tensidleri yasak kılıyor. Bazı lavanta bileşenleri için zayıf östrojenik aktivite çalışmaları tartışmalı; normal kullanımda risk düşük. Parfüm bileşenleri tam bilinmiyor. -3 puan."
+    },
+    "natural_ratio": {
+      "score": 14,
+      "max": 20,
+      "note": "Üretici '100% doğal kökenli içerik' iddiasında; Ecocert ve Blauer Engel sertifikalı. INCI isimleri doğrulanamadı. -6 puan."
+    },
+    "legal": {
+      "score": 8,
+      "max": 15,
+      "note": "Blauer Engel, Ecocert, EU Ecolabel sertifikaları güçlü yasal uyum sinyali. EU 2023/1545 alerjen beyan zorunluluğu Temmuz 2026'da tam devreye giriyor; TR etiketi denetlenemedi. -7 puan."
+    },
+    "allergen_transparency": {
+      "score": 2,
+      "max": 10,
+      "note": "Lavanta yağı ve limon esansı alerjen bileşenler içermekte ancak konsantrasyonlar açıklanmamış. Linalool oksidasyonu riski göz ardı edilmiş. -8 puan."
+    },
+    "ingredient_transparency": {
+      "score": 3,
+      "max": 5,
+      "note": "Tensid sınıfları beyan edilmiş ancak INCI isimleri açıklanmamış. -2 puan."
+    }
+  },
+  "sources": [
+    {
+      "name": "Rossmann TR — Ürün Sayfası",
+      "url": "https://www.rossmann.com.tr/eco-freude-bulasik-deterjani-lavanta-limon-500-ml-p-sr21050025"
+    },
+    {
+      "name": "Blauer Engel — eco Freude Marke",
+      "url": "https://www.blauer-engel.de/de/marken/eco-freude"
+    },
+    {
+      "name": "Blauer Engel DE-UZ 194 Kriterien",
+      "url": "https://www.blauer-engel.de/de/produktwelt/handgeschirrspuelmittel-und-reiniger-fuer-harte-oberflaechen"
+    },
+    {
+      "name": "EU Regülasyon 2023/1545 — Alerjen Listesi",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng"
+    },
+    {
+      "name": "ECHA — Lavandula angustifolia ext.",
+      "url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.081.783"
+    },
+    {
+      "name": "ECHA — Linalool",
+      "url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.001.032"
+    },
+    {
+      "name": "PubMed — Linalool autoxidation lavender allergen (PMID:18154552)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18154552/"
+    },
+    {
+      "name": "PubMed — Limonene/Linalool allergy UK (PMID:24702129)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24702129/"
+    },
+    {
+      "name": "IARC Monograph Vol. 73 — d-Limonene (Grup 3)",
+      "url": "https://www.inchem.org/documents/iarc/vol73/73-11.html"
+    },
+    {
+      "name": "PubMed — Cocamidopropyl betaine safety 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11187029/"
+    },
+    {
+      "name": "ECHA — Lactic Acid",
+      "url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.005.628"
+    },
+    {
+      "name": "AB Deterjan Tüzüğü (EC) No 648/2004",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0648"
+    },
+    {
+      "name": "PubMed — Probabilistic risk assessment fragrance allergens EU 2023/1545",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40398361/"
+    }
+  ]
+}

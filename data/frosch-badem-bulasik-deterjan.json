@@ -1,0 +1,224 @@
+{
+  "slug": "frosch-badem-bulasik-deterjan",
+  "name": "Frosch Badem Özlü Bulaşık Deterjanı 750 ml",
+  "brand": "Frosch",
+  "brand_slug": "frosch",
+  "category": "bulasik-deterjani",
+  "category_label": "Bulaşık Deterjanı",
+  "score": 71,
+  "result": "acceptable",
+  "result_label": "Kabul Edilebilir",
+  "result_emoji": "🟡",
+  "top_issue": "SLES (Sodium Laureth Sulfate) ana yüzey aktifi olarak içeriğinde bulunmaktadır; etoksilasyon sürecinde 1,4-dioksan kontaminasyonu riski mevcuttur. Parfüm bileşenleri kısmen gizli.",
+  "perfume_transparency": "unclear",
+  "animal_content": "yok",
+  "ingredient_list_status": "kismi",
+  "market": "tr",
+  "market_warning": true,
+  "buy_url": "https://www.amazon.com.tr/dp/B0CCYV8D5F",
+  "buy_site": "Amazon TR",
+  "price": "₺131",
+  "in_stock": true,
+  "price_updated": "2026-05-02",
+  "image": "images/frosch-badem-bulasik-deterjan.jpg",
+  "analysis_date": "2026-05-02",
+  "ingredients": [
+    {
+      "name": "Anyonik Yüzey Aktif Maddeler %5-15 (Sodium Laureth Sulfate — SLES)",
+      "function": "Ana temizleyici tensid — kir, yağ giderimi, köpük oluşumu; SLES en yaygın elde yıkama bulaşık deterjanı bileşenidir",
+      "iarc_group": "SLES kendi başına kanserojen değil; ancak üretim süreci yan ürünü olan 1,4-dioksan IARC Grup 2B (olası insan kanserojen)",
+      "edc": "Düşük — SLES doğrudan endokrin bozucu değil. Etoksilasyon yan ürünü 1,4-dioksan bazı hayvan çalışmalarında endokrin etkiler göstermiştir.",
+      "allergen": false,
+      "legal_status": "AB ve Türkiye'de serbestçe kullanılabilir. REACH kapsamında kısıtlama yok. FDA ve EFSA güvenli kabul etmektedir. Kozmetik kullanımda CIR Panel 2020 revizyonuyla güvenli bulunmuştur.",
+      "risk_level": "low",
+      "market_note": "1,4-dioksan kontaminasyonu üretici kalite kontrolüne bağlıdır; Frosch AB üretim standartları yüksek üretici olarak bilinir ancak TR pazarı için bağımsız doğrulama bulunmamaktadır.",
+      "source_name": "PubMed — SLES safety assessment 2020",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/20634505/"
+    },
+    {
+      "name": "Amfoterik Yüzey Aktif Maddeler <%5 (Cocamidopropyl Betaine)",
+      "function": "Yumuşatıcı ikincil tensid — köpük kalitesini artırır, cilt uyumluluğunu geliştirir, anyonik tensidin tahriş edici etkisini azaltır",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok",
+      "allergen": true,
+      "legal_status": "Genel olarak güvenli; ticari kalitede DMAPA safsızlığı kontakt dermatit nedeni olabilir. Yüksek saflık gerektiren formülasyonlarda sensitizasyon riski minimumdur.",
+      "risk_level": "low",
+      "market_note": "DermNet NZ ve CIR Panel: Saf Cocamidopropyl Betaine'in kendisi alerjen değil; ticari üründeki DMAPA safsızlığı asıl alerjen. Frosch pH 5.5 dermatologca test edilmiş formülü bu riski minimize eder.",
+      "source_name": "DermNet NZ — Cocamidopropyl Betaine Kontakt Alerji",
+      "source_url": "https://dermnetnz.org/topics/contact-allergy-to-cocamidopropyl-betaine"
+    },
+    {
+      "name": "Non-iyonik Yüzey Aktif Maddeler (Coco Glucoside veya Alkohol Etoksilat)",
+      "function": "Hafif yüzey aktif madde — cilt uyumluluğu yüksek, biyobazlı kökenli",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok (alkil poliglikosit grubu için); alkol etoksilat için düşük düzeyde",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü biyobozunurluk şartını karşılar. Frosch TR sayfası 'Avrupa kaynaklı yüzey aktif maddeler' ifadesini kullanmaktadır.",
+      "risk_level": "safe",
+      "market_note": "Frosch ürün sayfasında 'without European surfactants' değil, 'use of European surfactants' beyanı bulunmaktadır — biyobazlı Avrupa kaynaklı tensid kullanımına işaret eder.",
+      "source_name": "Frosch BE Ürün Sayfası",
+      "source_url": "https://www.frosch.eco/be/en/products/dishwashing-detergents/dishwashing-liquid-almond.html"
+    },
+    {
+      "name": "Sodium Benzoate (Koruyucu)",
+      "function": "Antimikrobiyal koruyucu — asidik pH'da (pH 5.5) bakteriyel bozulmayı önler",
+      "iarc_group": "Sodium benzoate: IARC tarafından değerlendirilmemiş. C vitamini ile birleşiminde benzene dönüşüm riski var; ancak bu ürünlerde C vitamini bulunmaz.",
+      "edc": "Düşük — in vitro çalışmalarda zayıf östrojenik aktivite; konsantrasyon bağımlı, temizlik ürünü düzeyinde endişe verici değil",
+      "allergen": false,
+      "legal_status": "AB Kozmetik ve Deterjan Tüzüğü kapsamında onaylı koruyucu. FDA GRAS listesinde. Gıda katkısı E211 olarak onaylı.",
+      "risk_level": "safe",
+      "market_note": "Frosch ürünlerinde paraben yerine sodium benzoate tercih edilmesi olumlu bir seçimdir.",
+      "source_name": "PMC — Sodium Benzoate Safety Review",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9003278/"
+    },
+    {
+      "name": "Prunus Amygdalus Dulcis Oil (Tatlı Badem Yağı)",
+      "function": "Aktif cilt bakım bileşeni — ele nemlendirici, yüzey aktif maddelerin tahriş edici etkisini azaltır",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok",
+      "allergen": true,
+      "legal_status": "Bitkisel kökenli, hayvansal içerik yok. Vegan. Badem alerjisi olanlar için etiket uyarısı gerekebilir.",
+      "risk_level": "safe",
+      "market_note": "Bitkisel kaynaklı (Prunus amygdalus — tatlı badem ağacının meyve yağı). Badem fıstığı alerjisi ile çapraz reaktivite mümkündür; alerjik bireyler dikkatli olmalıdır.",
+      "source_name": "Frosch — Badem Deterjanı Ürün Tanımı",
+      "source_url": "https://www.frosch.eco/cz/en/products/dishwashing-detergents/dishwashing-balm-almond-milk.html"
+    },
+    {
+      "name": "Parfum",
+      "function": "Koku — badem aroması",
+      "iarc_group": "Koku bileşenleri IARC tarafından madde bazında değerlendirilmektedir; karışım olarak sınıflandırılmamıştır",
+      "edc": "Belirsiz — parfüm karışımının içeriği açıklanmamaktadır; sentetik misk riski dışlanamaz",
+      "allergen": true,
+      "legal_status": "AB Deterjan Tüzüğü 648/2004: Alerjen parfüm bileşenleri >0,01%'de etiketlenmeli. Frosch ürün sayfasında bireysel alerjen parfüm bileşeni listesi sunulmamaktadır.",
+      "risk_level": "low",
+      "market_note": "TR pazarında satılan ürün için alerjen parfüm bileşeni şeffaflığı doğrulanamadı. DE/BE sitelerinde de tam INCI bileşen listesi sadece dış veritabanı (detvo.werner-mertz.de) üzerinden erişilebilir.",
+      "source_name": "Frosch Ürün Sayfası — CZ",
+      "source_url": "https://www.frosch.eco/cz/en/products/dishwashing-detergents/dishwashing-balm-almond-milk.html"
+    },
+    {
+      "name": "Sodium Chloride (Tuz)",
+      "function": "Viskozite ayarlayıcı — deterjanın kıvamını artırır",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok",
+      "allergen": false,
+      "legal_status": "Güvenli",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "",
+      "source_url": ""
+    },
+    {
+      "name": "Lactic Acid (Laktik Asit)",
+      "function": "pH ayarlayıcı — ürünün pH'ını cilt dostu 5.5 seviyesinde tutmak için",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok",
+      "allergen": false,
+      "legal_status": "Güvenli. Doğal fermantasyon kökenli veya sentez yoluyla üretilir.",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "",
+      "source_url": ""
+    }
+  ],
+  "opaque_ingredients": [
+    {
+      "name": "Parfüm bileşenleri",
+      "note": "Frosch ürün sayfasında parfüm alerjen listesi (Avrupa Kozmetik Yönetmeliği Ek III kapsamında) açıklanmamaktadır. Tam INCI bilgisine yalnızca Werner & Mertz'in detvo.werner-mertz.de veritabanı üzerinden ulaşılabilmektedir — bu da bağımsız doğrulamayı zorlaştırmaktadır."
+    },
+    {
+      "name": "Non-iyonik tensid kimyası",
+      "note": "Alkil poliglikosit (APG, bitkisel bazlı, tercih edilir) mi yoksa alkol etoksilat (petrokimyasal, endişe düzeyi orta) mı olduğu belirtilmemiştir. 'Avrupa kaynaklı tensidler' ifadesi yeterli açıklama sağlamamaktadır."
+    }
+  ],
+  "key_risks": [
+    {
+      "title": "SLES ve 1,4-Dioksan Kontaminasyonu Riski",
+      "severity": "low",
+      "detail": "Sodium Laureth Sulfate (SLES) üretiminde kullanılan etoksilasyon süreci, IARC Grup 2B kanserojen olan 1,4-dioksan'ı yan ürün olarak ortaya çıkarabilir. Düzenleyici kurumlar (FDA, EFSA) makul üretim kalitesinde SLES'i güvenli bulmaktadır; ancak kalite kontrolü üretici bağımlıdır. Frosch AB standartlarıyla üretim yapan bir marka olmakla birlikte Türkiye pazarı için bağımsız test verisi mevcut değildir."
+    },
+    {
+      "title": "Parfüm Şeffaflığı Sınırlı",
+      "severity": "low",
+      "detail": "Ürün parfüm içerdiğini belirtmektedir ancak AB'nin zorunlu kıldığı alerjen parfüm bileşenleri listesi (26 alerjen) kamuoyuyla paylaşılmamaktadır. Parfüm duyarlılığı olan bireyler için risk değerlendirmesi yapılamaz."
+    },
+    {
+      "title": "TR-DE Pazar Farkı: İçerik Bilgisi Sınırlı",
+      "severity": "low",
+      "detail": "Frosch'un Almanya ve Belçika pazarları için yürüttüğü ürün sayfaları, Türkiye pazarına kıyasla daha fazla teknik bilgi sunmaktadır. Türkiye'deki ürünün içerik formülasyonunun DE ürünüyle birebir aynı olup olmadığı doğrulanamıştır. Ancak Frosch'un tek üretim tesisi (Werner & Mertz, Mainz) ve AB uyum çerçevesi nedeniyle formülasyonun büyük olasılıkla aynı olduğu değerlendirilmektedir."
+    }
+  ],
+  "scoring": {
+    "carcinogen": {
+      "score": 24,
+      "max": 30,
+      "note": "Bilinen kanserojen içermiyor. SLES kontaminant 1,4-dioksan riski kalite kontrolüne bağlı; iyi üretim pratikleriyle minimize edilebilir (-4). Parfüm içeriği bilinmiyor (-2)."
+    },
+    "edc": {
+      "score": 14,
+      "max": 20,
+      "note": "Paraben, ftalat yok — olumlu. SLES için doğrudan EDC etkisi yok. Parfüm bileşenleri bilinmiyor; misk içerip içermediği belirsiz (-3). Sodium benzoate zayıf östrojenik aktivite (düşük konsantrasyonda önemsiz)."
+    },
+    "natural_ratio": {
+      "score": 14,
+      "max": 20,
+      "note": "Prunus Amygdalus Dulcis Oil bitkisel ve değerli. Laktik asit doğal kökenli olabilir. Ancak SLES ve Cocamidopropyl Betaine petrokimyasal/yarı sentetik köken. EU Ecolabel sertifikası var (+pozitif)."
+    },
+    "legal": {
+      "score": 12,
+      "max": 15,
+      "note": "EU Ecolabel sertifikası güçlü yasal uyum göstergesi. AB Deterjan Tüzüğü uyumlu formül. Parfüm alerjen bileşen listesi kamuoyunda yayınlanmıyor (-3)."
+    },
+    "allergen_transparency": {
+      "score": 5,
+      "max": 10,
+      "note": "Badem yağı alerjisi riski belirtilmemiş. Parfüm bileşen listesi kamuoyunda yok. Sadece 'parfüm' genel beyanı var."
+    },
+    "ingredient_transparency": {
+      "score": 2,
+      "max": 5,
+      "note": "AB standart yüzde aralık formatı kullanılmış ancak INCI isimleri kamuoyuna açık değil. Tam liste sadece üretici veritabanı üzerinden erişilebilir."
+    }
+  },
+  "sources": [
+    {
+      "name": "Amazon TR — Frosch Badem Bulaşık Deterjanı Ürün Sayfası",
+      "url": "https://www.amazon.com.tr/dp/B0CCYV8D5F"
+    },
+    {
+      "name": "Frosch BE Ürün Sayfası — Dishwashing Liquid Almond",
+      "url": "https://www.frosch.eco/be/en/products/dishwashing-detergents/dishwashing-liquid-almond.html"
+    },
+    {
+      "name": "Frosch CZ Ürün Sayfası — Dishwashing Balm Almond Milk",
+      "url": "https://www.frosch.eco/cz/en/products/dishwashing-detergents/dishwashing-balm-almond-milk.html"
+    },
+    {
+      "name": "Rossmann TR — Frosch Badem Bulaşık Deterjanı",
+      "url": "https://www.rossmann.com.tr/frosch-bulasik-deterjani-badem-ozlu-750-ml-p-st23060144"
+    },
+    {
+      "name": "PubMed — SLES Güvenlik Değerlendirmesi (2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20634505/"
+    },
+    {
+      "name": "PMC — SLES ve SLS Ev Temizliğinde Güvenlik",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4651417/"
+    },
+    {
+      "name": "DermNet NZ — Cocamidopropyl Betaine Kontakt Dermatit",
+      "url": "https://dermnetnz.org/topics/contact-allergy-to-cocamidopropyl-betaine"
+    },
+    {
+      "name": "PMC — Sodium Benzoate Güvenlik ve Sinir Sistemi Etkileri",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9003278/"
+    },
+    {
+      "name": "AB Deterjan Tüzüğü (EC) No 648/2004",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32004R0648"
+    },
+    {
+      "name": "EU Ecolabel — Frosch Sertifika Referansı",
+      "url": "https://www.frosch.eco/be/en/products/dishwashing-detergents/dishwashing-liquid-almond.html"
+    }
+  ]
+}

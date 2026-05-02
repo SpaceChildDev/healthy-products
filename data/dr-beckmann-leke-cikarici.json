@@ -1,0 +1,165 @@
+{
+  "slug": "dr-beckmann-leke-cikarici",
+  "name": "Dr. Beckmann Leke Çıkarıcı Koltuk/Döşeme/Kumaş 400 ml",
+  "brand": "Dr. Beckmann",
+  "brand_slug": "dr-beckmann",
+  "category": "ozel-temizlik",
+  "category_label": "Özel Temizlik",
+  "score": 68,
+  "result": "acceptable",
+  "result_label": "Kabul Edilebilir",
+  "result_emoji": "🟡",
+  "top_issue": "Parfüm (fragrance) içeriyor: içeriği açıklanmayan koku karışımı potansiyel alerjenler barındırabilir. Anionic surfactant kimliği belirsiz.",
+  "perfume_transparency": "unclear",
+  "animal_content": "bilinmiyor",
+  "ingredient_list_status": "kismi",
+  "market": "tr",
+  "market_warning": false,
+  "buy_url": "https://www.rossmann.com.tr/dr-beckmann-leke-cikarici-koltuk-doseme-kumas-400-ml-p-st23010340",
+  "buy_site": "Rossmann TR",
+  "price": "₺399",
+  "in_stock": true,
+  "price_updated": "2026-05-02",
+  "image": "images/dr-beckmann-leke-cikarici.jpg",
+  "analysis_date": "2026-05-02",
+  "ingredients": [
+    {
+      "name": "Anyonik Yüzey Aktif Maddeler (<%5)",
+      "function": "Leke giderim — yağlı ve organik lekeleri emülsifiye eder",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Düşük (kimlik belirsiz; LAS türevinde balıklarda endokrin etkiler belgelenmiştir)",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü (EC) 648/2004 kapsamında etiket beyanı zorunlu; biyobozunurluk şart",
+      "risk_level": "low",
+      "market_note": "Kimyasal kimlik açıklanmamış. LAS veya SLES olması durumunda farklı çevresel profiller söz konusu.",
+      "source_name": "PubMed — LAS anionic surfactant endocrine disruption",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/?term=linear+alkylbenzene+sulfonate+LAS+endocrine+disruption"
+    },
+    {
+      "name": "Non-iyonik Yüzey Aktif Maddeler (<%5)",
+      "function": "Yüzey gerilimini düşürür, lekeleri yüzeyden uzaklaştırır",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Düşük (kimlik belirsiz)",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü (EC) 648/2004 kapsamında",
+      "risk_level": "low",
+      "market_note": "",
+      "source_name": "PubMed — nonionic surfactant safety",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/?term=nonionic+surfactants+alcohol+ethoxylates+environmental+safety"
+    },
+    {
+      "name": "Oksijen Bazlı Beyazlatıcı (Sodium Percarbonate / H2O2)",
+      "function": "Aktif oksijen ile renkli leke moleküllerini parçalar — klorin içermez",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok",
+      "allergen": false,
+      "legal_status": "ECHA kayıtlı; AB'de kısıtlama yok. Cilt ve göz tahrişi yapabilir (GHS07). Klorsuz beyazlatıcı olarak tercih edilir.",
+      "risk_level": "low",
+      "market_note": "Sodyum perkarbonat, hipoklorit bazlı ağartıcılara kıyasla önemli ölçüde daha güvenli profil sunar.",
+      "source_name": "ECHA — Sodium percarbonate",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.036.082"
+    },
+    {
+      "name": "Sodyum Benzoat (Sodium Benzoate)",
+      "function": "Koruyucu madde — mikrobiyel bozulmayı önler, ürün raf ömrünü uzatır",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Düşük — serbest halde benzoik aside dönüşebilir; C vitamini ile birleştiğinde benzen oluşumu riski (bu üründe C vitamini yok, risk minimal).",
+      "allergen": true,
+      "legal_status": "E211 gıda katkısı olarak onaylı; AB'de kısıtlama yok. Bazı bireylerde aşırı duyarlılık reaksiyonuna yol açabilir.",
+      "risk_level": "low",
+      "market_note": "Güvenli kullanım aralığında; ancak duyarlı bireylerde (astım, ürtiker) cilt temasında reaksiyon bildirilmiştir.",
+      "source_name": "PubMed — sodium benzoate preservative safety",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/?term=sodium+benzoate+preservative+safety+allergy"
+    },
+    {
+      "name": "Parfüm / Koku (Fragrances)",
+      "function": "Temizleme sonrası koku profili oluşturur",
+      "iarc_group": "Karışım — bireysel bileşenler bilinmiyor",
+      "edc": "Belirsiz — parfüm karışımları musk bileşikleri, ftalatlar veya diğer alerjenler içerebilir",
+      "allergen": true,
+      "legal_status": "AB Deterjan Tüzüğü kapsamında 0.01%'in üzerindeki alerjen parfüm bileşenlerinin listelenmesi zorunlu; ancak bileşen listesi erişilemez.",
+      "risk_level": "med",
+      "market_note": "Parfüm şeffaflığı eksik: hangi koku bileşenlerinin kullanıldığı açıklanmıyor. IFRA standartları ile uyumu bilinmiyor.",
+      "source_name": "PubMed — fragrance allergy contact dermatitis",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/?term=fragrance+allergy+contact+dermatitis+sensitization"
+    }
+  ],
+  "opaque_ingredients": [
+    {
+      "name": "Parfüm Bileşenleri",
+      "note": "Etiket yalnızca 'parfüm/fragrances' yazar. Hangi koku moleküllerinin kullanıldığı (linalool, geraniol, cinnamal vb. AB lisanslı alerjenler dahil) açıklanmıyor. Özellikle döşemeye uygulama sırasında inhalasyon ile maruziyet söz konusu olabilir."
+    },
+    {
+      "name": "Anyonik ve Non-iyonik Tensid Kimliği",
+      "note": "AB Deterjan Tüzüğü yüzde aralığı beyanını zorunlu kılar; kimyasal kimlik zorunlu değil. Bu ürün için de kimlik açıklanmıyor."
+    }
+  ],
+  "key_risks": [
+    {
+      "title": "Parfüm Bileşenlerinin Belirsizliği ve İnhalasyon Riski",
+      "severity": "med",
+      "detail": "Koltuk ve döşeme temizliğinde ürün sprey uygulanır ve kapalı alan içinde kullanılır. Parfüm bileşenleri (volatile organic compounds, VOC) inhalasyon yoluyla akciğerlere ulaşabilir. AB Kozmetik Tüzüğü kapsamında 26 alerjen parfüm bileşeninin %0.01 üzerindeki konsantrasyonlarda açıklanması zorunludur; ancak bu ürün için tam liste erişilemez. Astım ve solunum yolu duyarlılığı olan kişiler için ek dikkat önerilir."
+    },
+    {
+      "title": "Sodyum Benzoat — Koruyucu Kaynaklı Duyarlılık",
+      "severity": "low",
+      "detail": "Sodyum benzoat bazı bireylerde (astım, kronik ürtiker) aşırı duyarlılık reaksiyonuna neden olabilir. Döşeme temizliği sonrası yüzey teması ile maruziyet mümkündür. Konsantrasyon düşük (%5 altı), risk sınırlıdır."
+    },
+    {
+      "title": "Oksijen Bazlı Ağartıcı — Renk Hassasiyeti",
+      "severity": "low",
+      "detail": "Aktif oksijen bileşeni renkli döşeme ve koltuk kumaşlarında renk bozulmasına yol açabilir. Ürün ipek, kadife ve su geçirmez kumaşlarda kullanılmamalıdır. Halihazırda klorin bazlı ağartıcı içermemesi önemli avantaj."
+    },
+    {
+      "title": "Trikloretilen / Perkloretilen İÇERMİYOR — Olumlu Bulgu",
+      "severity": "low",
+      "detail": "Koltuk leke çıkarıcı ürünlerde tarihen kullanılan klorlu çözücüler (trikloretilen IARC Grup 1, tetrakloretilen IARC Grup 2A) bu ürünün formülünde yer almıyor. Oksijen bazlı formülasyon bu açıdan olumlu bir tercih."
+    }
+  ],
+  "scoring": {
+    "carcinogen":             {"score": 24, "max": 30, "note": "Klorlu çözücü yok. Oksijen bazlı ağartıcı kanserojen değil. Tensid ve parfüm kimliği belirsizliği nedeniyle puan kesintisi."},
+    "edc":                    {"score": 14, "max": 20, "note": "Bilinen güçlü EDC yok. Parfüm bileşenleri ve anyonik tensid kimliği belirsizliği nedeniyle tam puan verilemiyor."},
+    "natural_ratio":          {"score": 13, "max": 20, "note": "Sodyum perkarbonat yarı mineral; tensidler büyük olasılıkla petrokimyasal. Parfüm sentetik."},
+    "legal":                  {"score": 12, "max": 15, "note": "AB Deterjan Tüzüğü kapsamında. Parfüm alerjen beyanı eksik olabilir."},
+    "allergen_transparency":  {"score": 4,  "max": 10, "note": "Parfüm içeriyor ancak bileşenler açıklanmıyor. Sodyum benzoat duyarlılık kaydı var. Önemli eksiklik."},
+    "ingredient_transparency":{"score": 2,  "max":  5, "note": "Fonksiyon grupları beyan edilmiş; kimyasal kimlikler yok."}
+  },
+  "sources": [
+    {
+      "name": "Rossmann TR — Dr. Beckmann Leke Çıkarıcı Koltuk/Döşeme/Kumaş 400 ml ürün sayfası",
+      "url": "https://www.rossmann.com.tr/dr-beckmann-leke-cikarici-koltuk-doseme-kumas-400-ml-p-st23010340"
+    },
+    {
+      "name": "Dr. Beckmann UK — Upholstery Stain Remover 400ml ürün sayfası",
+      "url": "https://www.dr-beckmann.co.uk/products/upholstery-stain-remover-400ml/"
+    },
+    {
+      "name": "ECHA — Sodium percarbonate substance information",
+      "url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.036.082"
+    },
+    {
+      "name": "PubMed — Fragrance allergy contact dermatitis sensitization",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=fragrance+allergy+contact+dermatitis+sensitization"
+    },
+    {
+      "name": "PubMed — LAS anionic surfactant endocrine disruption",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=linear+alkylbenzene+sulfonate+LAS+endocrine+disruption"
+    },
+    {
+      "name": "PubMed — Sodium benzoate preservative safety allergy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=sodium+benzoate+preservative+safety+allergy"
+    },
+    {
+      "name": "IARC Monographs — Trichloroethylene (Grup 1), Tetrachloroethylene (Grup 2A)",
+      "url": "https://monographs.iarc.who.int/agents-classified-by-the-iarc/"
+    },
+    {
+      "name": "AB Deterjan Tüzüğü (EC) No 648/2004",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32004R0648"
+    },
+    {
+      "name": "Dr. Beckmann — Polster Flecken-Bürste Sicherheitsdatenblatt (Almanya SDS)",
+      "url": "https://cdn.bueromarkt-ag.de/downloads/sicherheitsdatenblaetter/8511-1.pdf"
+    }
+  ]
+}

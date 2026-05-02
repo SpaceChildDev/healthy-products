@@ -1,0 +1,248 @@
+{
+  "slug": "life-ekolojik-bulasik-makinesi-tableti",
+  "name": "Life Ekolojik Bulaşık Makinesi Tableti",
+  "brand": "Life",
+  "brand_slug": "life",
+  "category": "bulasik-makinesi",
+  "category_label": "Bulaşık Makinesi Tableti",
+  "score": 74,
+  "result": "acceptable",
+  "result_label": "Kabul Edilebilir",
+  "result_emoji": "🟡",
+  "top_issue": "İçerik listesi kamuoyuna açık değil; 'Ecomark' Türkiye sertifikası resmi EU Ecolabel ile eşdeğer değil ve bağımsız doğrulanamıyor. Polycarboxylates biyobozunurluk endişesi mevcut.",
+  "perfume_transparency": "none",
+  "animal_content": "yok",
+  "ingredient_list_status": "gizli",
+  "market": "tr",
+  "market_warning": true,
+  "buy_url": "https://www.amazon.com.tr/dp/B0B8VT5NY4",
+  "buy_site": "Amazon TR",
+  "price": "₺191",
+  "in_stock": true,
+  "price_updated": "2026-05-02",
+  "image": "images/life-ekolojik-bulasik-makinesi-tableti.jpg",
+  "analysis_date": "2026-05-02",
+  "ingredients": [
+    {
+      "name": "Sodium Carbonate (Soda Külü)",
+      "function": "Alkali tampon ve builder — suyun sertliğini giderir, pH'ı temizlik için uygun seviyeye (pH 10-11) çıkarır, yağ saponifikasyonuna yardımcı olur",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü (EC) 648/2004 kapsamında serbestçe kullanılabilir. Fosfat içermez; EU 259/2012 uyumlu. ECHA CLP: göz tahrişi (Cat. 2) kaydı var — son tüketicide sorun değil.",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "ECHA — Sodium Carbonate Madde Bilgisi",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.007.127"
+    },
+    {
+      "name": "Sodium Percarbonate (Sodyum Perkarbonat)",
+      "function": "Oksijenli beyazlatıcı — su ile temas ettiğinde H₂O₂ (hidrojen peroksit) ve soda külü açığa çıkarır; leke giderimi ve dezenfeksiyon sağlar",
+      "iarc_group": "IARC tarafından kanserojen olarak sınıflandırılmamış",
+      "edc": "Yok — çoklu SDS dokümanı endokrin bozucu bileşen içermediğini teyit ediyor",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü uyumlu. ECHA CLP: Akut toksisite Kat. 4 (oral, inhalasyon), cilt/göz tahrişi Kat. 2 — konsantre formda. Tablet içinde çözünmüş formda tüketici riski düşük.",
+      "risk_level": "low",
+      "market_note": "Sodyum perborat (EU EHS listesinde) yerine sodyum perkarbonat tercih edilmesi çevre açısından olumlu seçimdir.",
+      "source_name": "ECHA — Sodium Percarbonate (CAS 15630-89-4)",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.036.082"
+    },
+    {
+      "name": "TAED (Tetraacetylethylenediamine)",
+      "function": "Beyazlatıcı aktivatör — sodium percarbonate ile birleşerek daha düşük sıcaklıklarda (40-60°C) aktif perasetik asit oluşturur; leke etkinliğini artırır",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok — ECHA kayıt dosyasında endokrin bozucu aktivite gözlemlenmemiş",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü kapsamında izin verilen bileşen. ECHA kayıt dosyası (CAS 10543-57-4): cilt ve göz tahrişi Kat. 2. Tüketici dozunda son ürün güvenli.",
+      "risk_level": "safe",
+      "market_note": "Araştırmalar: TAED deri penetrasyonu sınırlı; sensitizasyon potansiyeli yok. Deterjan endüstrisinde standart, güvenli bleach aktivatörü.",
+      "source_name": "ECHA — TAED Kayıt Dosyası (CAS 10543-57-4)",
+      "source_url": "https://echa.europa.eu/registration-dossier/-/registered-dossier/14315"
+    },
+    {
+      "name": "Citric Acid (Sitrik Asit)",
+      "function": "Kireç önleyici (anti-limescale) ve pH dengeleyici — kalsiyum ve magnezyum iyonlarını şelatlayarak kireç birikimini engeller",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok",
+      "allergen": false,
+      "legal_status": "Gıda katkısı E330 olarak onaylı. AB Deterjan Tüzüğü kapsamında serbestçe kullanılabilir. Biyobozunur.",
+      "risk_level": "safe",
+      "market_note": "Fosfat yasağı (EU 259/2012) sonrası sektörde en yaygın fosfat alternatifi. Çevre dostu.",
+      "source_name": "ECHA — Citric Acid Madde Bilgisi",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.000.973"
+    },
+    {
+      "name": "Polycarboxylates (Poliakrilik Asit veya Türevleri)",
+      "function": "Builder / anti-redeposition ajanı — suyun sertliğini giderir, kirlerin yeniden yüzeye çökmesini engeller",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Düşük / Yok — doğrudan endokrin bozucu etkisi raporlanmamış",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü Ek VII: etiketleme zorunluluğu kapsamında. Biyobozunurluk endişesi: polycarboxylates hızlı biyobozunurluk kriterini karşılamaz — çevre birikimi mümkün. Eur-lex (EC 648/2004) değerlendirmesinde çamurla işlenmiş topraklarda birikim potansiyeli not edilmiştir.",
+      "risk_level": "low",
+      "market_note": "Poliakrilik polimerlerin çevresel birikimi nedeniyle EU Ecolabel sertifikalı ürünler bu bileşenin kullanımını kısıtlar veya yasaklar. Bu ürünün Ecomark sertifikasının polycarboxylate sınırlaması içerip içermediği doğrulanamıyor.",
+      "source_name": "EUR-Lex — EC 648/2004 Deterjan Tüzüğü",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32004R0648"
+    },
+    {
+      "name": "Non-iyonik Yüzey Aktif Maddeler (Alkil Poliglikosit veya Alkol Etoksilat)",
+      "function": "Yağ ve protein kirlerinin temizlenmesi için tensid; yüzey gerilimini düşürür",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Alkil poliglikosit için yok; alkol etoksilat için düşük düzeyde",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü biyobozunurluk şartını karşılar. Alkilpoliglikosit biyobazlı ve tercih edilen seçenektir.",
+      "risk_level": "safe",
+      "market_note": "Formülasyonun APG mi yoksa AE mi içerdiği belirtilmemiştir. 'Bitkisel kaynaklı' iddiası APG'yi işaret ediyor olabilir.",
+      "source_name": "ECHA — Polycarboxylates Madde Bilgisi",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.298.391"
+    },
+    {
+      "name": "Enzimler (Protease, Amylase, Lipase)",
+      "function": "Enzimatik leke giderimi — protein (et, süt), nişasta (karbonhidrat) ve yağ kirlerini parçalar; düşük sıcaklıkta etkinliği artırır",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok",
+      "allergen": true,
+      "legal_status": "AB Deterjan Tüzüğü kapsamında izin verilen ve AB Çevre Etiketi onaylı bileşen. Mesleki maruziyette (işçiler) alerjik astım riski belgelenmiştir (PMC kaynaklı); tüketici kullanımında risk son derece düşüktür.",
+      "risk_level": "safe",
+      "market_note": "Tüketici için enzim alerjisi çok düşük risk — ürün kapalı tablet formunda kullanılır, inhalasyon maruziyeti minimumdur.",
+      "source_name": "PMC — Occupational Allergy in Enzyme Detergent Industry",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4806342/"
+    },
+    {
+      "name": "PVA Film (Polivinil Alkol Sarım)",
+      "function": "Tabletin suda çözünen ambalajı — ek paketleme gerektirmez; suda çözünür, makineye doğrudan atılır",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok",
+      "allergen": false,
+      "legal_status": "PVA film biyobozunur ve çevre açısından tercih edilen ambalaj çözümü. ECHA kayıtlarında ciddi risk sınıflandırması yok.",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "ECHA — PVA (Polyvinyl Alcohol)",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.079.800"
+    }
+  ],
+  "opaque_ingredients": [
+    {
+      "name": "Tam içerik listesi",
+      "note": "Ürünün tam INCI veya kimyasal içerik listesi kamuoyuyla paylaşılmamaktadır. Amazon, Trendyol, Hepsiburada ve üretici web sitesi (lifebyfakir.com) yalnızca 'içermez' beyanları sunmaktadır (fosfat yok, paraben yok, SLES yok, klor yok). Pozitif içerik listesi hiçbir resmi kanalda yayınlanmamış; formülasyon şeffaflığı son derece düşük."
+    },
+    {
+      "name": "Tensid kimyası",
+      "note": "Non-iyonik yüzey aktif maddenin alkil poliglikosit (bitkisel, tercih edilir) mi yoksa alkol etoksilat (petrokimyasal) mi olduğu bilinmemektedir."
+    },
+    {
+      "name": "Ecomark sertifikasının kapsamı",
+      "note": "Türkiye'deki Ecomark / ecolabel.org/ecolabel.net sertifikasının EU Ecolabel Karar 2017/1216 kriterleriyle ne ölçüde örtüştüğü resmi olarak açıklanmamaktadır. Bu sertifika resmi AB etiketi değildir."
+    }
+  ],
+  "key_risks": [
+    {
+      "title": "İçerik Listesi Tamamen Gizli — Şeffaflık Yok",
+      "severity": "medium",
+      "detail": "Life by Fakir / Saruhan Kimya, bu ürün için hiçbir resmi kanalda tam kimyasal içerik listesi yayınlamamaktadır. AB Deterjan Tüzüğü (EC 648/2004) Ek VII zorunlu etiketleme kuralları kapsamında içerik şeffaflığı gerektirmektedir; ancak Türkiye pazarında bu zorunluluk uygulanmamaktadır. Tüketiciler hangi kimyasalların kullanıldığını doğrulayamaz."
+    },
+    {
+      "title": "Polycarboxylates — Çevresel Birikim Riski",
+      "severity": "low",
+      "detail": "Poliakrilik asit bazlı polycarboxylates hızlı biyobozunurluk kriterini karşılamaz (EC 648/2004 Annex III). Çamurla işlenmiş topraklarda birikim potansiyeli mevcuttur. Gerçek EU Ecolabel sertifikalı ürünler bu bileşeni sınırlar; Life by Fakir'in Türkiye Ecomark sertifikası için aynı sınırlamanın geçerli olup olmadığı bilinmemektedir."
+    },
+    {
+      "title": "Ecomark ≠ EU Ecolabel — 'Ekolojik' İddiası Tartışmalı",
+      "severity": "medium",
+      "detail": "Ürün 'Ekolojik' ve 'Ecomark' ibaresiyle pazarlanmaktadır. Ancak kullanılan Ecomark sertifikası Türkiye merkezli ecolabel.org/ecolabel.net'in bir sertifikasıdır ve resmi AB Çiçeği Etiketi (EU Ecolabel) değildir. Avrupa Birliği'nin resmi etiket veri tabanında (eu-ecolabel.eu) bu ürüne ait kayıt tespit edilememiştir. Nordic Swan, Blauer Engel veya Ecocert sertifikası da mevcut değildir. 'Ekolojik' pazarlama iddiası bağımsız olarak doğrulanamamaktadır."
+    }
+  ],
+  "scoring": {
+    "carcinogen": {
+      "score": 27,
+      "max": 30,
+      "note": "Bilinen kanserojen içermiyor. Klor yok (hipoklorit), fosfat yok. Sodium percarbonate ve TAED IARC dışında, risk sınıflandırması yok. İçerik listesinin gizli olması tam değerlendirmeyi engelliyor (-3)."
+    },
+    "edc": {
+      "score": 17,
+      "max": 20,
+      "note": "Paraben, ftalat, BPA, SLES, optik parlatıcı (stilben türevi) içermiyor. Parfüm ve koku bileşeni bulunmuyor (parfüm yok beyanı). Polycarboxylates düşük EDC endişesi (-2). İçerik gizliliği (-1)."
+    },
+    "natural_ratio": {
+      "score": 12,
+      "max": 20,
+      "note": "Sitrik asit, enzimler, bitkisel tensid (belirsiz) olumlu. Ancak polycarboxylates sentetik polimer; TAED sentetik kimyasal. 'Bitkisel kaynaklı' ve '100% doğal temizlik' iddiaları tam içerik olmadan doğrulanamıyor (-8)."
+    },
+    "legal": {
+      "score": 11,
+      "max": 15,
+      "note": "Fosfat içermemesi EU 259/2012 uyumu açısından olumlu. Türkiye Ecomark sertifikası mevcut. Ancak resmi AB Ecolabel yok, gerçek EU Ecolabel kriterleri (2017/1216) için uyumluluk bilinmiyor (-4)."
+    },
+    "allergen_transparency": {
+      "score": 7,
+      "max": 10,
+      "note": "Parfüm içermemesi olumlu — AB alerjen parfüm bileşeni riski yok. Enzim içeriği açıklanmamış; enzimlerin alerjenik potansiyeli var ancak tablet formunda tüketici riski düşük. Hayvansal içerik yok (vegan sertifikası). (-3 içerik gizliliği)."
+    },
+    "ingredient_transparency": {
+      "score": 0,
+      "max": 5,
+      "note": "Hiçbir resmi kanalda pozitif içerik listesi yayınlanmamıştır. Yalnızca 'içermez' beyanları mevcut. Tam şeffaflık sıfır."
+    }
+  },
+  "sources": [
+    {
+      "name": "Amazon TR — Life Ekolojik Bulaşık Makinesi Tableti",
+      "url": "https://www.amazon.com.tr/dp/B0B8VT5NY4"
+    },
+    {
+      "name": "Life by Fakir Resmi Web Sitesi — Ekolojik Bulaşık Tableti",
+      "url": "https://lifebyfakir.com/ekolojik-bulasik-makinesi-tablet-deterjani"
+    },
+    {
+      "name": "ecolabel.org — Life by Fakir Ekolojik Bulaşık Tableti",
+      "url": "https://www.ecolabel.org/urun/life-by-fakir-ekolojik-bulasik-makinasi-tableti/"
+    },
+    {
+      "name": "ekolojik.com — Life by Fakir Bulaşık Tableti Ürün Sayfası",
+      "url": "https://www.ekolojik.com/urun/life-by-fakir-ekolojik-bulasik-makinasi-tableti/18/"
+    },
+    {
+      "name": "Saruhan Kimya — Life by Fakir Marka Sayfası",
+      "url": "https://www.saruhankimya.com.tr/tr/markalarimiz/life-by-fakir/"
+    },
+    {
+      "name": "ECHA — Sodium Carbonate Madde Bilgisi",
+      "url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.007.127"
+    },
+    {
+      "name": "ECHA — Sodium Percarbonate (CAS 15630-89-4)",
+      "url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.036.082"
+    },
+    {
+      "name": "ECHA — TAED Kayıt Dosyası (CAS 10543-57-4)",
+      "url": "https://echa.europa.eu/registration-dossier/-/registered-dossier/14315"
+    },
+    {
+      "name": "ECHA — Polycarboxylates Madde Bilgisi",
+      "url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.298.391"
+    },
+    {
+      "name": "ECHA — Citric Acid Madde Bilgisi",
+      "url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.000.973"
+    },
+    {
+      "name": "EUR-Lex — AB Deterjan Tüzüğü (EC) 648/2004",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32004R0648"
+    },
+    {
+      "name": "EUR-Lex — Regulation (EU) No 259/2012 Fosfat Kısıtlaması",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:32012R0259"
+    },
+    {
+      "name": "EUR-Lex — EU Ecolabel Criteria for Dishwasher Detergents (2017/1216)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32017D1216&from=EN"
+    },
+    {
+      "name": "PMC — Occupational Allergy in Enzyme Detergent Industry",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4806342/"
+    },
+    {
+      "name": "Trendyol — Life By Fakir Ekolojik Vegan Bulaşık Tableti",
+      "url": "https://www.trendyol.com/life-by-fakir/ekolojik-vegan-bulasik-makinesi-tablet-deterjani-30-lu-p-78945172"
+    }
+  ]
+}

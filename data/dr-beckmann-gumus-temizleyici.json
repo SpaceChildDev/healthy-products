@@ -1,0 +1,136 @@
+{
+  "slug": "dr-beckmann-gumus-temizleyici",
+  "name": "Dr. Beckmann Gümüş Temizleyici Mendil 12'li",
+  "brand": "Dr. Beckmann",
+  "brand_slug": "dr-beckmann",
+  "category": "ozel-temizlik",
+  "category_label": "Özel Temizlik",
+  "score": 52,
+  "result": "concerning",
+  "result_label": "Dikkat Gerektiriyor",
+  "result_emoji": "🟠",
+  "top_issue": "Tiyoüre (thiourea) içermesi kuvvetle muhtemel: AB CLP Kategori 2 şüpheli kanserojen, tiroid endokrin bozucu. İçerik listesi ürün üzerinde açıklanmıyor.",
+  "perfume_transparency": "unclear",
+  "animal_content": "bilinmiyor",
+  "ingredient_list_status": "gizli",
+  "market": "tr",
+  "market_warning": true,
+  "buy_url": "https://www.rossmann.com.tr/dr-beckmann-gumus-temizleyici-mendil-12-li-p-st23120162",
+  "buy_site": "Rossmann TR",
+  "price": "₺89",
+  "in_stock": true,
+  "price_updated": "2026-05-02",
+  "image": "images/dr-beckmann-gumus-temizleyici.jpg",
+  "analysis_date": "2026-05-02",
+  "ingredients": [
+    {
+      "name": "Tiyoüre (Thiourea) — muhtemel aktif bileşen",
+      "function": "Gümüş sülfidi (kararma/is) çözücü kimyasal — gümüş yüzeylerden sülfür bileşiklerini uzaklaştırır",
+      "iarc_group": "IARC Grup 3 (sınıflandırılamaz) — ancak AB CLP'de Kategori 2 Şüpheli Kanserojen",
+      "edc": "Evet — tiroid hormon sentezini engeller; hayvan çalışmalarında hipotiroidizm ve tiroid tümörleri belgelenmiştir. ECHA kaydında endokrin bozucu profil mevcuttur.",
+      "allergen": false,
+      "legal_status": "AB CLP Tüzüğü (EC) 1272/2008 kapsamında Carc. Cat. 2 (H351); REACH kaydı mevcut (ECHA dossier 11868). ABD'de Prop 65 listesinde kanserojen olarak yer alır.",
+      "risk_level": "high",
+      "market_note": "Alman/AB pazarında Dr. Beckmann gümüş mendillerinin standart formülde tiyoüre içerdiği patent literatüründe belgelenmiştir (US5958854A). TR versiyonunun aynı formülü kullandığı kuvvetle muhtemeldir; ancak TR'de içerik etiketi görülememiştir.",
+      "source_name": "ECHA — Thiourea Registration Dossier + US Patent US5958854A",
+      "source_url": "https://echa.europa.eu/registration-dossier/-/registered-dossier/11868/7/8"
+    },
+    {
+      "name": "Non-iyonik Yüzey Aktif Madde (muhtemel)",
+      "function": "Islatma ve temizleme performansı — yüzey gerilimini düşürür",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Düşük (kimlik belirsiz)",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü (EC) No 648/2004 kapsamında",
+      "risk_level": "unknown",
+      "market_note": "",
+      "source_name": "Genel formülasyon bilgisi",
+      "source_url": "https://echa.europa.eu"
+    },
+    {
+      "name": "Nonwoven Substrat (mendil taşıyıcı)",
+      "function": "Polipropilen veya viskoz esaslı dokunmamış kumaş — kimyasal solüsyonu taşır",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Yok",
+      "allergen": false,
+      "legal_status": "Mekanik taşıyıcı; kimyasal risk taşımaz",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "Genel ürün tanımı",
+      "source_url": ""
+    },
+    {
+      "name": "Parfüm / Koku (bilinmiyor)",
+      "function": "Koku maskeleme — ürünün olası kimyasal kokusunu giderir",
+      "iarc_group": "Bilinmiyor",
+      "edc": "Belirsiz — parfüm karışımlarında potansiyel alerjenler mevcut olabilir",
+      "allergen": true,
+      "legal_status": "AB Kozmetik Tüzüğü (EC) 1223/2009 ve AB Deterjan Tüzüğü kapsamında listeleme zorunluluğu var; içerik etiketi mevcut değil",
+      "risk_level": "unknown",
+      "market_note": "",
+      "source_name": "AB Deterjan Tüzüğü alerjen listesi",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32004R0648"
+    }
+  ],
+  "opaque_ingredients": [
+    {
+      "name": "Tam içerik listesi",
+      "note": "Dr. Beckmann gümüş temizleyici mendil için Türkiye ve AB pazarlarında tüketici erişimine açık INCI listesi bulunamamıştır. Dr. Beckmann web sitesinin ingredients bölümü bu ürün için veri sunmamaktadır. Tiyoüre içerimi patent literatüründen çıkarılmaktadır."
+    }
+  ],
+  "key_risks": [
+    {
+      "title": "Tiyoüre — AB Şüpheli Kanserojen ve Tiroid Endokrin Bozucu",
+      "severity": "high",
+      "detail": "Gümüş temizleme ürünlerinde aktif madde olarak kullanılan tiyoüre (CH4N2S), AB CLP Tüzüğü kapsamında Kategori 2 Şüpheli Kanserojen (H351) olarak sınıflandırılmıştır. IARC Grup 3 statüsü, yetersiz insan verisi nedeniyle kesin sınıflandırma yapılamaması anlamına gelir — bu masumiyet anlamına gelmez. Hayvan çalışmaları tiroid bezinde büyüme ve tümör oluşumunu belgelemiştir. Tiroid fonksiyonunu engelleyen bu mekanizma, tiyoüreyi hem şüpheli kanserojen hem de endokrin bozucu kategorisine sokmaktadır. Cilt teması ve inhalasyon yoluyla maruziyet söz konusudur."
+    },
+    {
+      "title": "Tam İçerik Gizliliği",
+      "severity": "med",
+      "detail": "Ürün ambalajında veya üreticinin web sitesinde (dr-beckmann.com/ingredients) bu ürün için erişilebilir tam içerik listesi bulunamamıştır. AB Deterjan Tüzüğü (EC) 648/2004 tüketiciye içerik sorgulama hakkı tanısa da pratikte erişim kısıtlıdır. Türkiye'de bu düzenlemenin uygulanması daha da sınırlıdır."
+    },
+    {
+      "title": "Pazar Farkı: TR-DE Karşılaştırması Yapılamıyor",
+      "severity": "low",
+      "detail": "Dr. Beckmann Almanya sitesi ile Türkiye'deki ürün arasında formül farklılığı olup olmadığı kontrol edilememiştir. Almanya'da REACH kapsamında kayıtlı ürünlerin daha sıkı formülasyon kısıtlamalarına tabi olduğu bilinmektedir."
+    }
+  ],
+  "scoring": {
+    "carcinogen":             {"score": 12, "max": 30, "note": "Tiyoüre: AB CLP Carc. Cat.2 (H351). Gümüş temizleme ürünlerindeki temel aktif madde olması ve içerik gizliliği nedeniyle ciddi puan kesintisi."},
+    "edc":                    {"score": 8,  "max": 20, "note": "Tiyoüre tiroid fonksiyonunu engelleyen bilinen endokrin bozucu mekanizmaya sahip. ECHA dossier endokrin etkiyi belgelemektedir."},
+    "natural_ratio":          {"score": 12, "max": 20, "note": "Mendil substratı inert; aktif kimyasal bileşen sentetik ve toksik profilli."},
+    "legal":                  {"score": 10, "max": 15, "note": "Ürün AB'de satılabilir (yasak değil); ancak CLP etiketleme zorunlulukları ile içerik şeffaflığı eksik."},
+    "allergen_transparency":  {"score": 5,  "max": 10, "note": "Parfüm içerip içermediği belirsiz; içerik listesi yokluğu alerjen değerlendirmesini imkânsız kılıyor."},
+    "ingredient_transparency":{"score": 1,  "max":  5, "note": "İçerik listesi kamuya açık değil. Üretici web sitesinde bu ürün için veri yok."}
+  },
+  "sources": [
+    {
+      "name": "ECHA — Thiourea Registration Dossier (CAS 62-56-6)",
+      "url": "https://echa.europa.eu/registration-dossier/-/registered-dossier/11868/7/8"
+    },
+    {
+      "name": "US Patent US5958854A — Silver polish formulation containing thiourea (Reckitt & Colman, 1999)",
+      "url": "https://patents.google.com/patent/US5958854A/en"
+    },
+    {
+      "name": "IARC Monographs — Agents Classified (Thiourea — Grup 3, Vol.79, 2001)",
+      "url": "https://monographs.iarc.who.int/agents-classified-by-the-iarc/"
+    },
+    {
+      "name": "PubMed — Silver polish contact dermatitis (1989)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2972521/"
+    },
+    {
+      "name": "AB CLP Tüzüğü (EC) 1272/2008 — Thiourea Carc. Cat. 2",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008R1272"
+    },
+    {
+      "name": "Dr. Beckmann — Ingredients Data Sheet (genel sayfa, bu ürün için veri yok)",
+      "url": "https://www.dr-beckmann.com/ingredients/"
+    },
+    {
+      "name": "Rossmann TR — Dr. Beckmann Gümüş Temizleyici Mendil 12'li ürün sayfası",
+      "url": "https://www.rossmann.com.tr/dr-beckmann-gumus-temizleyici-mendil-12-li-p-st23120162"
+    }
+  ]
+}

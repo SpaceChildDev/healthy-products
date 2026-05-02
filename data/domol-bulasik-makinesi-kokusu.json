@@ -1,0 +1,169 @@
+{
+  "slug": "domol-bulasik-makinesi-kokusu",
+  "name": "Domol Bulaşık Makinesi Kokusu Yeşil Elma 60 Yıkama",
+  "brand": "Domol",
+  "brand_slug": "domol",
+  "category": "bulasik-makinesi-yardimcisi",
+  "category_label": "Bulaşık Makinesi Koku Giderici",
+  "score": 42,
+  "result": "risky",
+  "result_label": "Riskli",
+  "result_emoji": "🔴",
+  "top_issue": "Sentetik misk (Galaxolide/HHCB) içerdiği kuvvetle muhtemel: ANSES 2025'te üreme toksisitesi Kategori 1B sınıflaması önerdi; endokrin bozucu ve biyobirikim riski belgelenmiştir. Parfüm bileşenleri şeffaf değil.",
+  "perfume_transparency": "none",
+  "animal_content": "bilinmiyor",
+  "ingredient_list_status": "gizli",
+  "market": "tr",
+  "market_warning": true,
+  "buy_url": "https://www.rossmann.com.tr/domol-bulasik-makinesi-kokusu-60-yikama-yesil-elma-4-ml-p-sr25030135",
+  "buy_site": "Rossmann TR",
+  "price": "₺79",
+  "in_stock": true,
+  "price_updated": "2026-05-02",
+  "image": "images/domol-bulasik-makinesi-kokusu.jpg",
+  "analysis_date": "2026-05-02",
+  "ingredients": [
+    {
+      "name": "Parfum (Koku Karışımı — Yeşil Elma Aroması)",
+      "function": "Ana aktif bileşen — bulaşık makinesine yeşil elma kokusu verir; içeriği üretici tarafından gizli tutulmaktadır",
+      "iarc_group": "Sentetik misk bileşenleri için IARC değerlendirmesi yok; Galaxolide ANSES tarafından üreme toksini Kategori 1B adayı olarak önerilmiştir (2025)",
+      "edc": "KRİTİK: Galaxolide (HHCB) — östrojen aktivitesini değiştirir, androjen ve progesteron reseptörlerini bloke eder; ANSES harmonize CLP sınıflaması teklifi Ocak 2025'te ECHA'ya iletildi. Tonalide (AHTN) — benzer endokrin bozucu mekanizma. Her iki madde de biyobirikimcidir.",
+      "allergen": true,
+      "legal_status": "AB Deterjan Tüzüğü (EC) No 648/2004: >0,01% konsantrasyondaki alerjen parfüm bileşenleri etiketlenmek zorunda. Ürün etiketinde bireysel bileşenler belirtilmemektedir — şeffaflık eksikliği. Galaxolide için IFRA kısıtlama standartları uygulanmaktadır.",
+      "risk_level": "high",
+      "market_note": "Almanya'da Rossmann DE ürünleri AB Kozmetik Tüzüğü ve Deterjan Tüzüğü kapsamında etiketlenme zorunluluğuna tabidir; Türkiye pazarında aynı yasal zorunluluklar uygulanmıyor olabilir.",
+      "source_name": "ANSES — Galaxolide üreme toksini sınıflaması teklifi",
+      "source_url": "https://www.anses.fr/en/content/anses-proposes-classifying-galaxolide-toxic-reproduction-european-clp-regulation"
+    },
+    {
+      "name": "Galaxolide (HHCB) — Polisiklik Sentetik Misk [Tahmini]",
+      "function": "Uzun süreli koku kalıcılığı sağlayan sentetik misk — bulaşık makinesi koku ürünlerinin standart bileşeni",
+      "iarc_group": "IARC sınıflaması yok; ancak üreme toksisitesi için Kategori 1B harmonize CLP sınıflaması ECHA'ya önerilmiştir (ANSES, Ocak 2025)",
+      "edc": "YÜKSEK: Östrojen aktivitesini değiştirir; androjen ve progesteron bağlanmasını inhibe eder. Biyobirikimci (logKow ≈ 5,9). Su ekosistemlerinde kalıcı kirletici olarak saptanmıştır. Offspring'de vücut ağırlığı düşüklüğü belgelenmiştir.",
+      "allergen": false,
+      "legal_status": "ECHA sürekli izleme listesinde; ANSES CLP Kategori 1B üreme toksini sınıflaması önerisi ECHA'da 28 Mart 2025'e kadar kamuoyu görüşüne açıktı. IFRA kısıtlamalar uygulamaktadır. AB REACH Ek XVII'ye eklenmesi gündemdedir.",
+      "risk_level": "high",
+      "market_note": "Polisiklik misklerin biyobirikimi nedeniyle hassas popülasyonlarda (hamile, çocuk) önerilen kullanım konsantrasyonları giderek düşürülmektedir.",
+      "source_name": "ECHA — Galaxolide madde bilgi sayfası",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.013.588"
+    },
+    {
+      "name": "Etiloselüloz veya Benzeri Polimer Kaplama [Tahmini]",
+      "function": "4 ml'lik koku flakonunun aktif bileşeni için yavaş salınım kapsülü görevi görür — bulaşık yıkama sürecinde koku açığa çıkar",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Düşük",
+      "allergen": false,
+      "legal_status": "Genel olarak güvenli kabul edilmektedir",
+      "risk_level": "low",
+      "market_note": "",
+      "source_name": "PubMed — slow-release fragrance dishwasher",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/?term=slow+release+fragrance+capsule+dishwasher"
+    },
+    {
+      "name": "Alkoller (Çözücü Baz) [Tahmini]",
+      "function": "Parfüm bileşenlerinin taşıyıcı çözücüsü",
+      "iarc_group": "Etanol: IARC Grup 1 (alkollü içeceklerde — bu bağlamda geçerli değil); izopropanol: IARC Grup 3",
+      "edc": "Yok (konsantrasyon düzeyinde)",
+      "allergen": false,
+      "legal_status": "Koku ürünü bağlamında normal, güvenli kullanım",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "ECHA",
+      "source_url": "https://echa.europa.eu"
+    }
+  ],
+  "opaque_ingredients": [
+    {
+      "name": "Parfüm karışımının tüm bileşenleri",
+      "note": "Üretici (Domol/Rossmann) parfüm formülünü ticari sır olarak gizli tutmaktadır. Sentetik misk bileşenleri (Galaxolide, Tonalide) standart bulaşık makinesi koku ürünlerinde yaygın kullanılan maddelerdir; ürün bu kategoride olduğu için içeriğinde bulunması kuvvetle muhtemeldir. Doğrulama ancak üretici SDS/TDS belgeleriyle mümkündür."
+    },
+    {
+      "name": "Taşıyıcı / kapsül materyali",
+      "note": "4ml flakon içeriğinin koku dışında hangi yardımcı maddeler (stabilizatör, anti-denat, renklendirici) içerdiği belirtilmemiştir."
+    }
+  ],
+  "key_risks": [
+    {
+      "title": "Galaxolide (HHCB) — Üreme Toksini ve Endokrin Bozucu",
+      "severity": "high",
+      "detail": "ANSES, Ocak 2025'te Galaxolide'in (HHCB) Avrupa CLP Tüzüğü kapsamında üreme toksini Kategori 1B olarak harmonize sınıflandırılması için resmi teklifte bulunmuştur. ECHA'da kamuoyu görüşü Mart 2025'te tamamlanmıştır. Galaxolide östrojen aktivitesini değiştirmekte, androjen ve progesteron reseptörlerine bağlanmayı inhibe etmektedir. Biyobirikimcidir (logKow ~5.9) ve su ekosistemlerinde kalıcı kirleticidir. Bulaşık makinesi koku ürünlerinin temel bileşeni olarak standart formülasyonlarda yer almaktadır."
+    },
+    {
+      "title": "Parfüm Şeffaflığı Tamamen Yok — Kapalı Koku Formülü",
+      "severity": "high",
+      "detail": "Ürünün içerik listesi kamuoyuna açık değildir. Ne Rossmann TR ürün sayfasında ne de başka bir kanalda INCI listesi yayınlanmaktadır. AB Deterjan Tüzüğü (EC) No 648/2004 alerjen parfüm bileşenlerinin >0,01% konsantrasyonda etiketlenmesini zorunlu kılar; ancak bu zorunluluk Türkiye'de aynı biçimde uygulanmamaktadır. Tüketicinin koku bileşenlerine maruziyeti değerlendirilemez."
+    },
+    {
+      "title": "Isı ve Buhar Ortamında Sürekli Maruziyet",
+      "severity": "med",
+      "detail": "Bulaşık makinesi koku ürünü, yüksek ısı ve nem altında çalışan bir cihaza yerleştirilen konsantre parfüm kaynağıdır. Her yıkama döngüsünde parfüm bileşenleri buharlaşarak mutfak havasına karışır. Kapalı alanda sürekli solunum yoluyla maruziyet, deri temasına kıyasla daha yüksek birikim riski yaratır."
+    },
+    {
+      "title": "Biyobirikim ve Su Ekosistemi Riski",
+      "severity": "med",
+      "detail": "Polisiklik sentetik miskler (Galaxolide, Tonalide) atık su arıtma tesisleri tarafından tam olarak giderilememektedir. Balık dokularında biyobirikim, nehir ve deniz ekosistemlerinde kalıcı kirlilik olarak saptanmıştır. Ev kullanımında her yıkama döngüsünde atık suya karışır."
+    }
+  ],
+  "scoring": {
+    "carcinogen": {
+      "score": 22,
+      "max": 30,
+      "note": "Bilinen kanserojen madde içerdiğine dair kanıt yok. Ancak içerik listesi tamamen gizli olduğundan kanserojen varlığı doğrulanamaz (-5). Galaxolide için üreme toksisitesi Kategori 1B sınıflaması önerilmiştir (-3)."
+    },
+    "edc": {
+      "score": 4,
+      "max": 20,
+      "note": "Galaxolide (kuvvetle muhtemel içerik) için endokrin bozucu etki bilimsel kanıtlarla belgelenmiştir. ANSES CLP Kategori 1B teklifi aktif süreçtedir. Parfüm içeriğinin gizliliği nedeniyle diğer EDC'ler de değerlendirilemiyor."
+    },
+    "natural_ratio": {
+      "score": 5,
+      "max": 20,
+      "note": "Ürün tamamen sentetik parfüm bileşenlerinden oluşmaktadır. Doğal kökenli içerik iddiası yok. Sentetik misk ağırlıklı formül."
+    },
+    "legal": {
+      "score": 6,
+      "max": 15,
+      "note": "İçerik listesi kamuoyuyla paylaşılmıyor — AB Deterjan Tüzüğü şeffaflık gerekliliklerine kısmi uyumsuzluk. Türkiye pazarında AB standartları uygulanmayabiliyor. ANSES CLP teklifi sürecinde olan madde içeriyor."
+    },
+    "allergen_transparency": {
+      "score": 2,
+      "max": 10,
+      "note": "Alerjen parfüm bileşenleri listesi tamamen gizli. Hassas bireyler için risk değerlendirmesi yapılamıyor."
+    },
+    "ingredient_transparency": {
+      "score": 3,
+      "max": 5,
+      "note": "Sadece ürün kategorisi ve koku türü (yeşil elma) belirtilmekte; INCI listesi yok. Minimal bilgi."
+    }
+  },
+  "sources": [
+    {
+      "name": "Rossmann TR — Domol Bulaşık Makinesi Kokusu Ürün Sayfası",
+      "url": "https://www.rossmann.com.tr/domol-bulasik-makinesi-kokusu-60-yikama-yesil-elma-4-ml-p-sr25030135"
+    },
+    {
+      "name": "ANSES — Galaxolide Üreme Toksini CLP Sınıflaması Teklifi (Ocak 2025)",
+      "url": "https://www.anses.fr/en/content/anses-proposes-classifying-galaxolide-toxic-reproduction-european-clp-regulation"
+    },
+    {
+      "name": "ECHA — Galaxolide Madde Bilgi Sayfası",
+      "url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.013.588"
+    },
+    {
+      "name": "Safe Cosmetics — Sentetik Miskler Genel Bilgi",
+      "url": "https://www.safecosmetics.org/chemicals/synthetic-musks/"
+    },
+    {
+      "name": "Useforesight — HHCB (Galaxolide) Üreme Sağlığı Endişeleri",
+      "url": "https://www.useforesight.io/news/new-concerns-arise-over-hhcbs-impact-on-reproductive-health"
+    },
+    {
+      "name": "IFF — Galaxolide Ürün Bilgisi",
+      "url": "https://www.iff.com/scent/ingredients-compendium/galaxolide/"
+    },
+    {
+      "name": "AB Deterjan Tüzüğü (EC) No 648/2004",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32004R0648"
+    }
+  ]
+}

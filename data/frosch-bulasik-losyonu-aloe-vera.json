@@ -1,0 +1,318 @@
+{
+  "slug": "frosch-bulasik-losyonu-aloe-vera",
+  "name": "Frosch Bulaşık Losyonu Aloe Veralı",
+  "brand": "Frosch",
+  "brand_slug": "frosch",
+  "category": "bulasik-deterjani",
+  "category_label": "Sıvı El Bulaşık Losyonu",
+  "score": 63,
+  "result": "moderate",
+  "result_label": "Orta",
+  "result_emoji": "🟠",
+  "top_issue": "Propylene Glycol (çözücü) ve Sodium Benzoate (koruyucu) içeriklerinin rinse-off bulaşık ürününde gereğinden yüksek risk profili; PEG-4 Rapeseedamide'de 1,4-Dioksan safsızlık riski mevcut.",
+  "perfume_transparency": "unclear",
+  "animal_content": "yok",
+  "ingredient_list_status": "tam",
+  "market": "de",
+  "market_warning": false,
+  "market_note": "'Losyon' formatı, ürünün Türkiye pazarında da kullanılan uluslararası Frosch standardı formülüdür (frosch.eco/tr aynı INCI listesini gösteriyor). TR ile DE arasında formül farkı tespit edilmemiştir.",
+  "buy_url": "https://www.rossmann.com.tr/frosch-bulasik-losyonu-aloe-verali-750-ml-p-st23010342",
+  "buy_site": "Rossmann TR",
+  "price": "₺139",
+  "in_stock": true,
+  "price_updated": "2026-05-02",
+  "image": "images/frosch-bulasik-losyonu-aloe-vera.jpg",
+  "analysis_date": "2026-05-02",
+  "lotion_format_note": "Frosch 'dishwashing lotion' (losyon) formatı, standart sıvı bulaşık deterjanından daha yoğun, hafif losyon kıvamındadır. Aloe vera ekstresi sayesinde cildi yumuşatıcı etki iddia edilmektedir. Formül, klasik Frosch sıvı deterjan serisinden Propylene Glycol ve PEG-4 Rapeseedamide eklentisiyle ayrışmaktadır.",
+  "inci_list": "Aqua, Sodium Laureth Sulfate, Lauryl Glucoside, Cocamidopropyl Betaine, Sodium Lauryl Sulfate, Sodium Chloride, Sunfloweroyl Methylglucamide, Sodium Benzoate, Propylene Glycol, Lactic Acid, Parfum, Peg-4 Rapeseedamide, Glycerin, Aloe Barbadensis Leaf Juice Powder, Colorant",
+  "ingredients": [
+    {
+      "name": "Aqua (Su)",
+      "function": "Çözücü / taşıyıcı baz",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü (EC) 648/2004 kapsamında serbestçe kullanılabilir",
+      "risk_level": "safe",
+      "source_name": "ECHA — Water",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.028.902"
+    },
+    {
+      "name": "Sodium Laureth Sulfate (SLES)",
+      "function": "Birincil anyonik tensid / köpük yapıcı yüzey aktif madde",
+      "iarc_group": "IARC tarafından değerlendirilmemiş; 1,4-Dioksan safsızlığı IARC Grup 2B (insanda muhtemelen kanserojen olabilir)",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "REACH tescilli. CIR Final Report 2020: dermatolojik irritan ancak hassaslaştırıcı değil; onaylı konsantrasyonlarda güvenli. Etoksilasyon süreci 1,4-Dioksan izine yol açabilir; AB sınır değeri kozmetikte 10 ppm.",
+      "risk_level": "low",
+      "market_note": "Etoksilasyon kaynaklı 1,4-Dioksan içeriğinin üretici kalite güvencesiyle kontrol altında tutulması beklenir. Bitkileri koruma altındaki Blauer Engel standartlarının aksine, Frosch bu üründe SLES kullanmaktadır.",
+      "source_name": "PubMed — SLES CIR safety assessment (PMID:20634505)",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/20634505/"
+    },
+    {
+      "name": "Lauryl Glucoside",
+      "function": "İkincil anyonik/noniyonik tensid. Şeker (glikoz) ve hindistancevizi/yağlı asit kökenli; hafif ve biyobozunur.",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "CIR 2013: alkil glukozitler güvenli, düşük irritan profili (PubMed PMID:24174472). REACH tescilli.",
+      "risk_level": "safe",
+      "source_name": "PubMed — Alkyl glucoside safety (PMID:24174472)",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/24174472/"
+    },
+    {
+      "name": "Cocamidopropyl Betaine (CAPB)",
+      "function": "Amfoter tensid / köpük artırıcı, antistatik",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": true,
+      "legal_status": "REACH tescilli. CIR 2014: güvenli, formüle edilmiş üründe hassaslaştırıcı değil. Üretim kaynaklı amidoamine/DMAPA safsızlıkları kontakt alerjen olabilir.",
+      "risk_level": "low",
+      "source_name": "PubMed — CAPB safety 2024 (PMC11187029)",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11187029/"
+    },
+    {
+      "name": "Sodium Lauryl Sulfate (SLS)",
+      "function": "Anyonik tensid / köpük yapıcı. SLES'e göre daha güçlü irritan.",
+      "iarc_group": "IARC tarafından değerlendirilmemiş; kanserojen değil",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "REACH tescilli. CIR: güvenli, ancak cilt irritasyonu riski SLES'ten yüksektir. Rinse-off üründe yıkandığı için risk kabul edilebilir. PMC4651417: ev temizlik ürünlerinde güvenli kullanım.",
+      "risk_level": "low",
+      "source_name": "PMC — SLS safety in household cleaning (PMC4651417)",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4651417/"
+    },
+    {
+      "name": "Sodium Chloride (Sodyum Klorür)",
+      "function": "Viskozite düzenleyici / kıvam artırıcı",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "GRAS; AB mevzuatında serbestçe kullanılabilir.",
+      "risk_level": "safe",
+      "source_name": "ECHA — Sodium Chloride",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.028.726"
+    },
+    {
+      "name": "Sunfloweroyl Methylglucamide",
+      "function": "Noniyonik tensid / köpük kalitesi artırıcı. Ayçiçeği yağı asidi ve metilglukamin kökenli; biyobozunur.",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "REACH tescilli biyobazlı tensid. Alkil glukamidler grubuna ait; PubMed'de özel toksisite çalışması yok ancak yapısal analoğu (Coco Glucoside) güvenli sınıfta. Ecocert onaylı formüllerde tercih edilen yeşil tensid.",
+      "risk_level": "safe",
+      "source_name": "ECHA — Substance Information",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.105.713"
+    },
+    {
+      "name": "Sodium Benzoate (Sodyum Benzoat)",
+      "function": "Koruyucu / antimikrobiyal konservan (preservatif)",
+      "iarc_group": "IARC tarafından değerlendirilmemiş; benzoik asit bileşikleri kanserojen olarak sınıflandırılmamış",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Kozmetik Tüzüğü Ek V Liste (onaylı konservanlar) kapsamında maksimum %0.5 konsantrasyonda kullanılabilir. ECHA tescilli. CIR 2017 (PubMed PMID:29243541): güvenli. Asidik ortamda askorbik asitle birleşimi benzen oluşumuna yol açabilir — bu ürünün formülasyonunda Vitamin C içermediğinden düşük risk.",
+      "risk_level": "low",
+      "market_note": "Rinse-off ürünlerde benzen riski ihmal edilebilir. Yüksek dozda gıda tüketiminde metabolik etkiler bildirilmiş (PubMed PMID:25497115) — bulaşık deterjanında bu yol geçerli değil.",
+      "source_name": "ECHA — Sodium Benzoate / PubMed PMID:29243541",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.007.760"
+    },
+    {
+      "name": "Propylene Glycol (1,2-Propanediol)",
+      "function": "Çözücü / nemlendirici / kıvam düzenleyici",
+      "iarc_group": "IARC tarafından değerlendirilmemiş; kanserojen değil",
+      "edc": "şüpheli EDC değil; güçlü kanıt yok",
+      "allergen": false,
+      "legal_status": "REACH tescilli. CIR 2012 (PubMed PMID:23064775): kozmetik kullanımda güvenli, hassaslaştırıcı değil. Dermal irritan profili düşük. Oral LD50 ≥18 g/kg — çok düşük akut toksisite. AB SCCS: rinse-off ürünlerde onaylı. Hasarlı cilde uygulanmamalı.",
+      "risk_level": "low",
+      "market_note": "Bulaşık deterjanında rinse-off kullanımı (yıkanıp gidiyor) nedeniyle normal koşullarda ihmal edilebilir maruz kalım. Ancak cilt bariyeri bozuk kişilerde (egzama vb.) dermatolojik tepki olasılığı.",
+      "source_name": "PubMed — Propylene glycol CIR (PMID:23064775)",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/23064775/"
+    },
+    {
+      "name": "Lactic Acid (Laktik Asit)",
+      "function": "pH düzenleyici",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "GRAS; REACH tescilli; AB mevzuatında güvenli.",
+      "risk_level": "safe",
+      "source_name": "ECHA — Lactic Acid",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.005.628"
+    },
+    {
+      "name": "Parfum (Fragrance)",
+      "function": "Koku karışımı — bileşenler açıklanmamış",
+      "iarc_group": "Karışım — bireysel bileşenler değerlendirilmemiş",
+      "edc": "potansiyel — bazı sentetik parfüm bileşenleri şüpheli EDC",
+      "allergen": true,
+      "legal_status": "AB Kozmetik Tüzüğü kapsamında 'Parfum' olarak beyan edilebilir. EU 2023/1545 uyarınca eşik üzerindeki alerjen bileşenler ayrıca beyan edilmeli (Temmuz 2026 geçiş).",
+      "risk_level": "med",
+      "market_note": "Frosch parfümü için tam bileşim açıklanmamış. 'Hypoallergenic' iddiası var ancak alerjen bileşenlerin konsantrasyonları doğrulanamıyor.",
+      "source_name": "EU 2023/1545",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng"
+    },
+    {
+      "name": "PEG-4 Rapeseedamide",
+      "function": "Noniyonik tensid / emülgatör / viskozite düzenleyici. Kanola yağı türevi.",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "REACH tescilli. PEG (polietilen glikol) bileşikleri: CIR PubMed PMID:16011869 — hasarsız cilde güvenli. Etoksilasyon sürecinde oluşabilecek 1,4-Dioksan safsızlığı IARC Grup 2B; AB'de maksimum 10 ppm sınırı. Hasarlı cilde uygulanmamalı.",
+      "risk_level": "low",
+      "market_note": "PEG bileşiklerinde standart 1,4-Dioksan safsızlık riski; üretici kalite güvencesi ile kontrol edilmesi beklenir.",
+      "source_name": "PubMed — PEG safety assessment (PMID:16011869)",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/16011869/"
+    },
+    {
+      "name": "Glycerin (Gliserin)",
+      "function": "Nemlendirici / cilt yumuşatıcı / viskozite düzenleyici. Bitkisel kaynaklı.",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "GRAS; CIR: güvenli; REACH tescilli.",
+      "risk_level": "safe",
+      "source_name": "ECHA — Glycerin",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.000.263"
+    },
+    {
+      "name": "Aloe Barbadensis Leaf Juice Powder (Aloe Vera Ekstresi)",
+      "function": "Cilt bakım aktifi / nemlendirici. Aloe vera yaprak suyu tozu.",
+      "iarc_group": "Aloe vera gel (yaprak filtresi): IARC Grup 3 (insanda sınıflandırılamaz). Aloe vera tam yaprak özü: IARC Grup 2B (insanda muhtemelen kanserojen — oral yolla; bütün yaprak özü içerir, rinse-off ürünlerde bu yol geçerli değil).",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "INCI: Aloe Barbadensis Leaf Juice Powder. Bu ürün filtre edilmiş (gel) fraksiyonu kullandığı için IARC Grup 2B'deki tam yaprak özü riski geçerli değildir. Kozmetik ürünlerde onaylı kullanım. SCCS/1544/15 güvenli bulmuştur.",
+      "risk_level": "safe",
+      "market_note": "IARC sınıflandırması yalnızca oral alınan tam yaprak özü için geçerlidir. Cilt uygulamasında ve rinse-off üründe IARC Grup 2B riski geçerli sayılmaz.",
+      "source_name": "IARC Monograph Vol. 108 — Aloe vera",
+      "source_url": "https://monographs.iarc.fr/wp-content/uploads/2018/06/mono108-11.pdf"
+    },
+    {
+      "name": "Colorant (Gıda Onaylı Renklendirici)",
+      "function": "Ürüne görsel renk kazandıran boya. Frosch, gıda onaylı (food grade) renklendirici kullandığını beyan etmektedir.",
+      "iarc_group": "Belirtilmemiş — spesifik renklendirici adı açıklanmamış",
+      "edc": "belirsiz — renklendirici adı bilinmiyor",
+      "allergen": false,
+      "legal_status": "Gıda sınıfı renklendirici kullanımı AB gıda mevzuatı standartlarına uygundur. Spesifik adın açıklanmaması şeffaflık eksikliğidir.",
+      "risk_level": "unknown",
+      "market_note": "Frosch 'food grade colorant' beyanı yapıyor ancak spesifik CI numarası veya INCI adı belirtilmemiş.",
+      "source_name": "Frosch Ürün Sayfası",
+      "source_url": "https://www.frosch.eco/tr/en/products/dishwashing-detergents/aloe-vera-dishwashing-lotion.html"
+    }
+  ],
+  "key_risks": [
+    {
+      "title": "Propylene Glycol — Cilt Bariyeri Bozuk Kişiler İçin Risk",
+      "detail": "Propylene Glycol, rinse-off bulaşık deterjanlarında rutin olarak bulunmayan bir çözücüdür ve Frosch'u bu kategoride diğerlerinden ayıran bir içeriktir. CIR ve ECHA değerlendirmeleri normal cilt için güvenli bulmakta; ancak cilt bariyeri bozuk (egzama, dermatit, psoriazis) kişilerde dermatolojik irritasyon ve hassaslaştırma riski bildirilmiştir. Uzun süreli el teması söz konusu olan bulaşık yıkamada bu risk daha önemlidir."
+    },
+    {
+      "title": "SLES ve PEG-4 Rapeseedamide — 1,4-Dioksan Safsızlık Riski",
+      "detail": "Sodium Laureth Sulfate ve PEG-4 Rapeseedamide her ikisi de etoksilasyon sürecinden geçirilmiş bileşiklerdir. Etoksilasyon yan ürünü olan 1,4-Dioksan IARC Grup 2B (insanda muhtemelen kanserojen) olarak sınıflandırılmıştır. AB, kozmetik ve temizlik ürünlerinde 10 ppm sınırı belirlemiştir. Frosch SLES ve PEG-4 bileşiklerinin 1,4-Dioksan safsızlık değerlerini kamuoyuyla paylaşmamaktadır."
+    },
+    {
+      "title": "Parfüm Bileşenleri Bilinmiyor",
+      "detail": "Ürün 'hypoallergenic' (hipoalerjenik) olarak pazarlanmaktadır ancak parfüm karışımının içeriği açıklanmamıştır. EU 2023/1545 alerjen listesindeki bileşenlerin konsantrasyonları doğrulanamadığından bu iddia tam olarak desteklenememektedir."
+    },
+    {
+      "title": "Colorant (Renklendirici) — Belirsiz İçerik",
+      "detail": "INCI listesinde yalnızca 'Colorant' yazıyor; spesifik CI (Color Index) numarası veya adı belirtilmemiş. 'Gıda sınıfı' beyanı güven verici olmakla birlikte, şeffaflık açısından eksikliktir."
+    }
+  ],
+  "scoring": {
+    "carcinogen": {
+      "score": 22,
+      "max": 30,
+      "note": "SLES'te 1,4-Dioksan (IARC 2B) safsızlık riski; PEG-4'te benzer risk. Konsantrasyon bilinmiyor. Aloe vera gel fraksiyonu için IARC 3. -8 puan."
+    },
+    "edc": {
+      "score": 16,
+      "max": 20,
+      "note": "Propylene Glycol EDC değil ancak parfüm bileşenleri bilinmiyor. -4 puan (parfüm belirsizliği)."
+    },
+    "natural_ratio": {
+      "score": 11,
+      "max": 20,
+      "note": "Lauryl Glucoside, Sunfloweroyl Methylglucamide, Glycerin, Aloe Vera doğal kaynaklı. Ancak SLES, SLS, Propylene Glycol ve PEG bileşikleri petrokimya kökenli veya yoğun kimyasal işlem gerektiriyor. -9 puan."
+    },
+    "legal": {
+      "score": 10,
+      "max": 15,
+      "note": "EU Ecolabel sertifikası güçlü yasal uyum sinyali. Ancak SLES ve PEG'deki 1,4-Dioksan değerleri kamuya açık değil; renklendirici belirsiz. -5 puan."
+    },
+    "allergen_transparency": {
+      "score": 2,
+      "max": 10,
+      "note": "Parfüm tam açıklanmamış; 'hypoallergenic' iddiası doğrulanamıyor. EU 2023/1545 geçişi tamamlanmamış. -8 puan."
+    },
+    "ingredient_transparency": {
+      "score": 2,
+      "max": 5,
+      "note": "INCI listesi tam açıklanmış (+4) ancak renklendirici adı belirsiz (-2). Net +2 puan."
+    }
+  },
+  "sources": [
+    {
+      "name": "Frosch TR — Aloe Vera Bulaşık Losyonu Ürün Sayfası",
+      "url": "https://www.frosch.eco/tr/en/products/dishwashing-detergents/aloe-vera-dishwashing-lotion.html"
+    },
+    {
+      "name": "Frosch DE — Dishwashing Lotion Aloe Vera",
+      "url": "https://frosch.de/en/products-and-tips/dishwashing-lotion-aloe-vera.html"
+    },
+    {
+      "name": "Rossmann TR — Ürün Sayfası",
+      "url": "https://www.rossmann.com.tr/frosch-bulasik-losyonu-aloe-verali-750-ml-p-st23010342"
+    },
+    {
+      "name": "ECHA — Sodium Laureth Sulfate",
+      "url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.113.845"
+    },
+    {
+      "name": "PubMed — SLES CIR Final Report (PMID:20634505)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20634505/"
+    },
+    {
+      "name": "PMC — SLS safety household cleaning (PMC4651417)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4651417/"
+    },
+    {
+      "name": "PubMed — Alkyl glucoside safety CIR (PMID:24174472)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24174472/"
+    },
+    {
+      "name": "PubMed — CAPB safety 2024 (PMC11187029)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11187029/"
+    },
+    {
+      "name": "ECHA — Sodium Benzoate",
+      "url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.007.760"
+    },
+    {
+      "name": "PubMed — Sodium Benzoate safety CIR (PMID:29243541)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29243541/"
+    },
+    {
+      "name": "ECHA — Propylene Glycol (Propane-1,2-diol)",
+      "url": "https://echa.europa.eu/registration-dossier/-/registered-dossier/16001/7/4/1"
+    },
+    {
+      "name": "PubMed — Propylene Glycol CIR safety (PMID:23064775)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23064775/"
+    },
+    {
+      "name": "PubMed — PEG safety in cosmetics (PMID:16011869)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16011869/"
+    },
+    {
+      "name": "IARC Monograph Vol. 108 — Aloe vera",
+      "url": "https://monographs.iarc.fr/wp-content/uploads/2018/06/mono108-11.pdf"
+    },
+    {
+      "name": "EU Regülasyon 2023/1545 — Alerjen Listesi",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng"
+    },
+    {
+      "name": "AB Deterjan Tüzüğü (EC) No 648/2004",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0648"
+    }
+  ]
+}
