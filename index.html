@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sağlıklı Ürünler — Güvenlik Analizi</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .hero { padding: 40px 0 32px; }
+    .hero h1 { font-size: 2rem; font-weight: 800; margin-bottom: 8px; }
+    .hero p { color: var(--text-muted); font-size: 15px; max-width: 520px; }
+    .stats { display: flex; gap: 20px; flex-wrap: wrap; margin: 28px 0; }
+    .stat-box {
+      background: var(--bg2); border: 1px solid var(--border);
+      border-radius: var(--radius-sm); padding: 16px 24px; flex: 1; min-width: 120px;
+    }
+    .stat-num { font-size: 1.8rem; font-weight: 800; }
+    .stat-label { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+    .last-updated { font-size: 12px; color: var(--text-muted); margin-bottom: 20px; }
+    .no-results { color: var(--text-muted); text-align: center; padding: 60px 0; display: none; }
+    #search-input {
+      width: 100%; padding: 10px 16px; border-radius: var(--radius-sm);
+      border: 1px solid var(--border); background: var(--bg2); color: var(--text);
+      font-size: 14px; margin-bottom: 16px; outline: none;
+    }
+    #search-input:focus { border-color: var(--accent); }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container inner">
+    <span class="logo">sağlıklı<span>ürünler</span></span>
+    <span style="font-size:12px;color:var(--text-muted)">Bilimsel ürün güvenlik analizi</span>
+  </div>
+</header>
+
+<main class="container">
+  <div class="hero">
+    <h1>Ürün Güvenlik Analizi</h1>
+    <p>Deterjan, yumuşatıcı ve temizlik ürünlerinin içerikleri WHO, ECHA, IARC ve FDA kaynaklarıyla analiz edildi.</p>
+  </div>
+
+  <div class="stats">
+    <div class="stat-box">
+      <div class="stat-num" id="stat-total">5</div>
+      <div class="stat-label">Analiz Edilen Ürün</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num" style="color:var(--green)" id="stat-safe">1</div>
+      <div class="stat-label">🟢 Güvenli</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num" style="color:var(--yellow)" id="stat-acceptable">2</div>
+      <div class="stat-label">🟡 Kabul Edilebilir</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num" style="color:var(--orange)" id="stat-concerning">2</div>
+      <div class="stat-label">🟠 Kaygı Verici</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num" style="color:var(--red)" id="stat-risky">0</div>
+      <div class="stat-label">🔴 Riskli</div>
+    </div>
+  </div>
+
+  <p class="last-updated" style="font-size:12px;color:var(--text-muted);margin-bottom:16px">Son güncelleme: 2 Mayıs 2026</p>
+
+  <div class="search-wrap">
+    <input type="text" id="search-input" placeholder="Ürün veya marka ara…">
+  </div>
+
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">Tümü</button>
+    <button class="filter-btn" data-filter="camasir-deterjani">Çamaşır Deterjanı</button>
+    <button class="filter-btn" data-filter="camasir-yumusaticisi">Çamaşır Yumuşatıcısı</button>
+    <button class="filter-btn" data-filter="bulasik-deterjani">Bulaşık Deterjanı</button>
+    <button class="filter-btn" data-filter="safe">🟢 Güvenli</button>
+    <button class="filter-btn" data-filter="acceptable">🟡 Kabul Edilebilir</button>
+    <button class="filter-btn" data-filter="concerning">🟠 Kaygı Verici</button>
+    <button class="filter-btn" data-filter="risky">🔴 Riskli</button>
+    <button class="filter-btn" data-filter="frosch">Frosch</button>
+    <button class="filter-btn" data-filter="unibaby">Uni-Baby</button>
+    <button class="filter-btn" data-filter="u-green-clean">U Green Clean</button>
+    <button class="filter-btn" data-filter="eco-freude">Eco Freude</button>
+  </div>
+
+  <div class="product-grid" id="product-grid">
+
+    <!-- Uni-Baby Sensitive -->
+    <div class="product-card"
+         data-category="camasir-deterjani"
+         data-result="concerning"
+         data-brand="unibaby"
+         data-name="uni-baby sensitive çamaşır deterjanı">
+      <a href="products/unibaby-sensitive-camasir-deterjan.html">
+        <img class="card-image"
+             src="images/unibaby-sensitive-camasir-deterjan.jpg"
+             alt="Uni-Baby Sensitive Çamaşır Deterjanı"
+             onerror="this.style.background='var(--bg3)';this.removeAttribute('src')">
+        <div class="card-body">
+          <div class="card-brand">Uni-Baby</div>
+          <div class="card-title">Sensitive Çamaşır Deterjanı</div>
+          <span class="score-badge score-orange">🟠 66 / 100 — Kaygı Verici</span>
+          <div class="card-meta">
+            <span class="card-category">Çamaşır Deterjanı</span>
+            <span class="card-price"><span class="amount">₺399</span></span>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <!-- U Green Clean Sensitive -->
+    <div class="product-card"
+         data-category="camasir-yumusaticisi"
+         data-result="safe"
+         data-brand="u-green-clean"
+         data-name="u green clean sensitive parfümsüz yumuşatıcı">
+      <a href="products/u-green-clean-sensitive-yumusatici.html">
+        <img class="card-image"
+             src="images/u-green-clean-sensitive-yumusatici.jpg"
+             alt="U Green Clean Sensitive Yumuşatıcı"
+             onerror="this.style.background='var(--bg3)';this.removeAttribute('src')">
+        <div class="card-body">
+          <div class="card-brand">U Green Clean</div>
+          <div class="card-title">Sensitive Parfümsüz Bitkisel Yumuşatıcı</div>
+          <span class="score-badge score-green">🟢 95 / 100 — Güvenli</span>
+          <div class="card-meta">
+            <span class="card-category">Çamaşır Yumuşatıcısı</span>
+            <span class="card-price"><span class="amount">₺295</span></span>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <!-- Frosch Badem Sütlü -->
+    <div class="product-card"
+         data-category="camasir-yumusaticisi"
+         data-result="concerning"
+         data-brand="frosch"
+         data-name="frosch badem sütlü çamaşır yumuşatıcısı">
+      <a href="products/frosch-badem-sutlu-yumusatici.html">
+        <img class="card-image"
+             src="images/frosch-badem-sutlu-yumusatici.jpg"
+             alt="Frosch Badem Sütlü Yumuşatıcı"
+             onerror="this.style.background='var(--bg3)';this.removeAttribute('src')">
+        <div class="card-body">
+          <div class="card-brand">Frosch</div>
+          <div class="card-title">Badem Sütlü Çamaşır Yumuşatıcısı</div>
+          <span class="score-badge score-orange">🟠 52 / 100 — Kaygı Verici</span>
+          <div class="card-meta">
+            <span class="card-category">Çamaşır Yumuşatıcısı</span>
+            <span class="card-price"><span class="amount">₺299</span></span>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <!-- Eco Freude Bulaşık -->
+    <div class="product-card"
+         data-category="bulasik-deterjani"
+         data-result="acceptable"
+         data-brand="eco-freude"
+         data-name="eco freude bulaşık deterjanı okaliptus greyfurt">
+      <a href="products/eco-freude-bulasik-okaliptus-greyfurt.html">
+        <img class="card-image"
+             src="images/eco-freude-bulasik-okaliptus-greyfurt.jpg"
+             alt="Eco Freude Bulaşık Deterjanı"
+             onerror="this.style.background='var(--bg3)';this.removeAttribute('src')">
+        <div class="card-body">
+          <div class="card-brand">Eco Freude</div>
+          <div class="card-title">Bulaşık Deterjanı Okaliptus &amp; Greyfurt 500ml</div>
+          <span class="score-badge score-yellow">🟡 72 / 100 — Kabul Edilebilir</span>
+          <div class="card-meta">
+            <span class="card-category">Bulaşık Deterjanı</span>
+            <span class="card-price"><span class="amount">₺165</span></span>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <!-- Frosch Zero -->
+    <div class="product-card"
+         data-category="camasir-deterjani"
+         data-result="acceptable"
+         data-brand="frosch"
+         data-name="frosch zero çamaşır deterjanı">
+      <a href="products/frosch-zero-camasir-deterjan.html">
+        <img class="card-image"
+             src="images/frosch-zero-camasir-deterjan.jpg"
+             alt="Frosch Zero Çamaşır Deterjanı"
+             onerror="this.style.background='var(--bg3)';this.removeAttribute('src')">
+        <div class="card-body">
+          <div class="card-brand">Frosch</div>
+          <div class="card-title">Zero Çamaşır Deterjanı</div>
+          <span class="score-badge score-yellow">🟡 78 / 100 — Kabul Edilebilir</span>
+          <div class="card-meta">
+            <span class="card-category">Çamaşır Deterjanı</span>
+            <span class="card-price"><span class="amount">₺476</span></span>
+          </div>
+        </div>
+      </a>
+    </div>
+
+  </div>
+
+  <p class="no-results" id="no-results">Arama sonucu bulunamadı.</p>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Analizler yalnızca WHO, ECHA, IARC, FDA, EMA, PubMed ve AB Resmi Gazetesi kaynaklarına dayanmaktadır. Tıbbi tavsiye değildir.</p>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+<script>
+  // Search
+  const searchInput = document.getElementById('search-input');
+  const cards = document.querySelectorAll('.product-card');
+  const noResults = document.getElementById('no-results');
+
+  searchInput.addEventListener('input', () => {
+    const q = searchInput.value.toLowerCase().trim();
+    let visible = 0;
+    cards.forEach(card => {
+      const match = card.dataset.name.includes(q) || card.dataset.brand.includes(q);
+      card.style.display = (!q || match) ? '' : 'none';
+      if (!q || match) visible++;
+    });
+    noResults.style.display = visible === 0 ? 'block' : 'none';
+  });
+</script>
+</body>
+</html>

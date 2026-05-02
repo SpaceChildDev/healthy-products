@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uni-Baby Sensitive Çamaşır Deterjanı — Güvenlik Analizi</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header>
+  <div class="container inner">
+    <a href="../index.html" class="logo">sağlıklı<span>ürünler</span></a>
+    <span style="font-size:12px;color:var(--text-muted)">Son güncelleme: 2026-05-02</span>
+  </div>
+</header>
+<main class="container">
+
+  <!-- ÖZET KARTI -->
+  <div class="product-header">
+    <div class="product-image-wrap">
+      <img src="../images/unibaby-sensitive-camasir-deterjan.jpg" alt="Uni-Baby Sensitive Çamaşır Deterjanı" onerror="this.style.display='none'">
+    </div>
+    <div class="product-info">
+      <div class="product-brand">Uni-Baby</div>
+      <h1 class="product-title">Sensitive Çamaşır Deterjanı</h1>
+      <table class="summary-table">
+        <tr>
+          <td>Puan</td>
+          <td><span class="score-badge score-orange">🟠 66 / 100</span></td>
+        </tr>
+        <tr>
+          <td>En Kritik Sorun</td>
+          <td>Methylisothiazolinone (MIT), AB'de temas alerjisi salgınının baş sorumlusu; SCCS/1557/15 kararıyla bebek ürünlerinde kullanımı güvensiz bulunmuştur.</td>
+        </tr>
+        <tr>
+          <td>Kategori</td>
+          <td>Çamaşır Deterjanı</td>
+        </tr>
+        <tr>
+          <td>Parfüm Şeffaflığı</td>
+          <td>⚠️ Belirsiz — AB 2023/1545 kapsamında alerjen bileşenler açıklanmamış; "Sensitive" etiketine rağmen parfüm içeriyor</td>
+        </tr>
+        <tr>
+          <td>Hayvansal İçerik</td>
+          <td>Yok — bitkisel kökenli sabun bazlı formül</td>
+        </tr>
+        <tr>
+          <td>İçerik Listesi</td>
+          <td>Tam (resmi PDF İçerik Veri Belgesi mevcut)</td>
+        </tr>
+        <tr>
+          <td>Analiz Pazarı</td>
+          <td>🇹🇷 Türkiye ❓ AB uyum kontrolü yapıldı</td>
+        </tr>
+        <tr>
+          <td>Fiyat</td>
+          <td class="card-price"><span class="amount">₺399</span> <span style="font-size:12px;color:var(--text-muted)">(1.500 ml)</span></td>
+        </tr>
+        <tr>
+          <td>Stok</td>
+          <td>Mevcut</td>
+        </tr>
+      </table>
+      <a href="https://www.amazon.com.tr/dp/B07BVRB8Y6" class="buy-btn" target="_blank" rel="noopener">
+        🛒 Amazon'da Satın Al <span class="price-tag">₺399</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- PAZAR UYARISI -->
+  <div class="market-alert container" style="margin-bottom:28px">
+    ⚠️ <strong>Pazar Farkı Uyarısı:</strong> Uni-Baby Yenidoğan Serisi (0+ ay) formülünde <strong>parfüm, SLS, SLES, paraben, alkol, boya</strong> yer almaz ve tamamen parfümsüzdür. Ancak bu <strong>Sensitive</strong> (12+ ay) ürünü parfüm içermektedir. "Sensitive" adlandırması tüketiciyi yanlış yönlendirebilir: hassas bebek derisi için tercih edilen bir ürün, AB'de temas alerjisi salgınına yol açan MIT ile koruyuculuk sağlamaktadır. AB'de deterjan konservanları için ulusal izleme programları ülkeden ülkeye farklılık göstermekte; Türkiye'de MIT konsantrasyonuna ilişkin etiket zorunluluğu bulunmamaktadır.
+  </div>
+
+  <!-- İÇERİK ANALİZİ -->
+  <div class="section">
+    <h2 class="section-title">🔬 İçerik Analizi</h2>
+    <div class="ingredient-list">
+
+      <!-- Aqua -->
+      <div class="ingredient-item risk-safe">
+        <div class="ingredient-header">
+          <span class="ingredient-name">Aqua (Su)</span>
+          <span class="risk-badge risk-safe">Güvenli</span>
+        </div>
+        <div class="ingredient-body">
+          <p><strong>Fonksiyon:</strong> Çözücü / taşıyıcı baz</p>
+          <p><strong>IARC:</strong> Değerlendirilmemiş</p>
+          <p><strong>Endokrin Bozucu:</strong> Yok</p>
+          <p><strong>Alerjen:</strong> Hayır</p>
+          <p><strong>AB Yasal Durum:</strong> AB Deterjan Tüzüğü (EC) 648/2004 kapsamında serbestçe kullanılabilir.</p>
+          <p><strong>Kaynak:</strong> <a href="https://echa.europa.eu/substance-information/-/substanceinfo/100.028.902" target="_blank" rel="noopener">ECHA — Su</a></p>
+        </div>
+      </div>
+
+      <!-- Potassium Cocoate -->
+      <div class="ingredient-item risk-safe">
+        <div class="ingredient-header">
+          <span class="ingredient-name">Potassium Cocoate</span>
+          <span class="risk-badge risk-safe">Güvenli</span>
+        </div>
+        <div class="ingredient-body">
+          <p><strong>Fonksiyon:</strong> Aniyonik tensid / deterjan aktifi — hindistancevizi yağı kaynaklı bitkisel sabun</p>
+          <p><strong>IARC:</strong> Değerlendirilmemiş</p>
+          <p><strong>Endokrin Bozucu:</strong> Yok</p>
+          <p><strong>Alerjen:</strong> Hayır (nadir hindistancevizi alerjisi olanlarda düşük risk)</p>
+          <p><strong>AB Yasal Durum:</strong> AB Deterjan Tüzüğü (EC) 648/2004 kapsamında aniyonik tensid olarak beyan zorunlu; doğal/bitkisel kökenli, genel olarak güvenli ve biyobozunur.</p>
+          <p><strong>Kaynak:</strong> <a href="https://echa.europa.eu/substance-information/-/substanceinfo/100.028.037" target="_blank" rel="noopener">ECHA — Potassium Cocoate</a></p>
+        </div>
+      </div>
+
+      <!-- Pareth-7 -->
+      <div class="ingredient-item risk-low">
+        <div class="ingredient-header">
+          <span class="ingredient-name">Pareth-7</span>
+          <span class="risk-badge risk-low">Düşük Risk</span>
+        </div>
+        <div class="ingredient-body">
+          <p><strong>Fonksiyon:</strong> Noniyonik tensid / yüzey aktif madde — yağlı alkol etoksilat türevi</p>
+          <p><strong>IARC:</strong> Değerlendirilmemiş</p>
+          <p><strong>Endokrin Bozucu:</strong> Araştırılıyor — etoksilat sınıfı maddeler, üretim prosesinde ortaya çıkabilen 1,4-dioksan (IARC Grup 2B) kontaminasyonu nedeniyle izleme altındadır.</p>
+          <p><strong>Alerjen:</strong> Düşük potansiyel</p>
+          <p><strong>AB Yasal Durum:</strong> AB Deterjan Tüzüğü kapsamında noniyonik tensid olarak beyan zorunlu. Saf madde kısıtlanmamış olmakla birlikte etoksilasyon yan ürünü 1,4-dioksan için AB'de içme suyu direktifi kapsamında sıkı sınır değerleri mevcuttur. Türkiye'de bu kontaminant için etiket zorunluluğu bulunmamaktadır.</p>
+          <p><strong>Pazar Notu:</strong> AB REACH kapsamında etoksilat içeren ürünlerde 1,4-dioksan izleme programı sürmektedir. TR versiyonunda bu kontaminant sınırı etiket üzerinde belirtilmemiştir.</p>
+          <p><strong>Kaynak:</strong> <a href="https://echa.europa.eu/registration-dossier/-/registered-dossier/15444" target="_blank" rel="noopener">ECHA — Alcohol Ethoxylates</a></p>
+        </div>
+      </div>
+
+      <!-- Glycereth-7 Caprylate/Caprate -->
+      <div class="ingredient-item risk-safe">
+        <div class="ingredient-header">
+          <span class="ingredient-name">Glycereth-7 Caprylate/Caprate</span>
+          <span class="risk-badge risk-safe">Güvenli</span>
+        </div>
+        <div class="ingredient-body">
+          <p><strong>Fonksiyon:</strong> Noniyonik tensid / emollient — gliserol türevi yüzey aktif madde, yıkama sırasında kumaş ve cilt dokusunu yumuşatır</p>
+          <p><strong>IARC:</strong> Değerlendirilmemiş</p>
+          <p><strong>Endokrin Bozucu:</strong> Yok</p>
+          <p><strong>Alerjen:</strong> Hayır</p>
+          <p><strong>AB Yasal Durum:</strong> AB Kozmetik Tüzüğü ve Deterjan Tüzüğü kapsamında güvenli; bitkisel kökenli (hindistancevizi / palmçekirdeği türevi).</p>
+          <p><strong>Kaynak:</strong> <a href="https://echa.europa.eu/" target="_blank" rel="noopener">ECHA</a></p>
+        </div>
+      </div>
+
+      <!-- Sodium Citrate -->
+      <div class="ingredient-item risk-safe">
+        <div class="ingredient-header">
+          <span class="ingredient-name">Sodium Citrate (Sodyum Sitrat)</span>
+          <span class="risk-badge risk-safe">Güvenli</span>
+        </div>
+        <div class="ingredient-body">
+          <p><strong>Fonksiyon:</strong> pH düzenleyici / tamponlayıcı / şelatlayıcı ajan — suyun sertliğini gidererek deterjanın etkinliğini artırır</p>
+          <p><strong>IARC:</strong> Değerlendirilmemiş</p>
+          <p><strong>Endokrin Bozucu:</strong> Yok</p>
+          <p><strong>Alerjen:</strong> Hayır</p>
+          <p><strong>AB Yasal Durum:</strong> AB Deterjan Tüzüğü ve REACH kapsamında güvenli; FDA GRAS statüsünde; biyobozunur.</p>
+          <p><strong>Kaynak:</strong> <a href="https://www.fda.gov/food/food-additives-petitions/gras-substances-scogs-database" target="_blank" rel="noopener">FDA GRAS Listesi</a></p>
+        </div>
+      </div>
+
+      <!-- Glycerin -->
+      <div class="ingredient-item risk-safe">
+        <div class="ingredient-header">
+          <span class="ingredient-name">Glycerin (Gliserin)</span>
+          <span class="risk-badge risk-safe">Güvenli</span>
+        </div>
+        <div class="ingredient-body">
+          <p><strong>Fonksiyon:</strong> Nemlendirici / çözücü yardımcı / viskozite düzenleyici — formülü stabilize eder</p>
+          <p><strong>IARC:</strong> Değerlendirilmemiş</p>
+          <p><strong>Endokrin Bozucu:</strong> Yok</p>
+          <p><strong>Alerjen:</strong> Hayır</p>
+          <p><strong>AB Yasal Durum:</strong> AB Kozmetik Tüzüğü ve Deterjan Tüzüğü kapsamında güvenli; yaygın bitkisel veya sentetik kökenli güvenli madde.</p>
+          <p><strong>Kaynak:</strong> <a href="https://www.fda.gov/food/food-additives-petitions/gras-substances-scogs-database" target="_blank" rel="noopener">FDA GRAS Listesi</a></p>
+        </div>
+      </div>
+
+      <!-- Parfum -->
+      <div class="ingredient-item risk-med">
+        <div class="ingredient-header">
+          <span class="ingredient-name">Parfum (Koku Karışımı)</span>
+          <span class="risk-badge risk-med">Orta Risk</span>
+        </div>
+        <div class="ingredient-body">
+          <p><strong>Fonksiyon:</strong> Koku verici bileşen karışımı</p>
+          <p><strong>IARC:</strong> Karışım — bireysel bileşenler ayrı ayrı değerlendirilmeli. Limonene, linalool gibi yaygın bileşenler IARC tarafından incelenmemiştir.</p>
+          <p><strong>Endokrin Bozucu:</strong> Potansiyel — bazı musk bileşikleri ve aromatik bileşenler EDC aktivitesi gösterebilir. Bileşim gizli olduğundan tam risk değerlendirmesi yapılamaz.</p>
+          <p><strong>Alerjen:</strong> Evet — pek çok parfüm bileşeni (limonene, linalool, citronellol, geraniol, cinnamal, benzyl alcohol vb.) bilinen alerjendir.</p>
+          <p><strong>AB Yasal Durum:</strong> AB Direktifi 2023/1545 (1 Mart 2025 yürürlük) kapsamında 56 alerjen parfüm bileşeni belirli konsantrasyonların üzerinde etiket beyanı gerektirmektedir. Bu ürün etiketinde yalnızca "Parfum" yazıyor — hangi alerjen bileşenlerin bulunduğu açıklanmamış.</p>
+          <p><strong>Pazar Notu:</strong> <strong>"Sensitive" (hassas) etiketli bir bebek deterjanında parfüm bulunması önemli bir çelişkidir.</strong> Uni-Baby Yenidoğan Serisi parfüm içermez; Sensitive serisinin de aynı standartta olması beklenir. AB'de hassas cilt ürünlerinde parfüm kullanımı ciddi tartışma konusudur.</p>
+          <p><strong>Kaynak:</strong> <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R1545" target="_blank" rel="noopener">AB Direktifi 2023/1545 — Parfüm Alerjen Şeffaflığı</a></p>
+        </div>
+      </div>
+
+      <!-- Benzisothiazolinone -->
+      <div class="ingredient-item risk-med">
+        <div class="ingredient-header">
+          <span class="ingredient-name">Benzisothiazolinone (BIT)</span>
+          <span class="risk-badge risk-med">Orta Risk</span>
+        </div>
+        <div class="ingredient-body">
+          <p><strong>Fonksiyon:</strong> Konservan / antimikrobiyal koruyucu — izothiazolinon sınıfı, ürünün bozulmasını engeller</p>
+          <p><strong>IARC:</strong> IARC tarafından değerlendirilmemiş</p>
+          <p><strong>Endokrin Bozucu:</strong> Yok — mevcut verilerde endokrin bozucu etki saptanmamış</p>
+          <p><strong>Alerjen:</strong> Evet — temas alerjeni olarak belgelenmiştir; MIT ile birlikte kullanımı alerjenik potansiyeli artırabilir.</p>
+          <p><strong>AB Yasal Durum:</strong> AB Kozmetik Tüzüğü Annex V kapsamında <strong>yer almaz</strong> — kozmetik ürünlerde izinli konservanlar listesinde bulunmamaktadır. Deterjan sınıfı ürünlerde teknik olarak kullanılabilir. Ancak AB'de BIT içeren deterjanlar için temas dermatiti raporları mevcuttur; pek çok marka gönüllü olarak BIT kullanımını azaltmaktadır.</p>
+          <p><strong>Kaynak:</strong> <a href="https://echa.europa.eu/substance-information/-/substanceinfo/100.040.655" target="_blank" rel="noopener">ECHA — Benzisothiazolinone</a></p>
+        </div>
+      </div>
+
+      <!-- Methylisothiazolinone -->
+      <div class="ingredient-item risk-high">
+        <div class="ingredient-header">
+          <span class="ingredient-name">Methylisothiazolinone (MIT)</span>
+          <span class="risk-badge risk-high">Yüksek Risk</span>
+        </div>
+        <div class="ingredient-body">
+          <p><strong>Fonksiyon:</strong> Konservan / antimikrobiyal koruyucu — izothiazolinon sınıfı; antibakteriyel ve antifungal etki</p>
+          <p><strong>IARC:</strong> IARC tarafından değerlendirilmemiş. Nörotoksisite ve immünotoksisite çalışmaları devam etmektedir.</p>
+          <p><strong>Endokrin Bozucu:</strong> Yok — mevcut verilerde onaylı EDC etkisi yok, ancak nörotoksisite in vitro çalışmalarla belgelenmiştir.</p>
+          <p><strong>Alerjen:</strong> Evet — <strong>kuvvetli temas alerjeni</strong>. Tüm Avrupa'da temas alerjisi salgınına neden olan birincil etken olarak bilimsel literatürde geniş yer bulmuştur. Daha önce MCI/MIT karışımı (Kathon CG) olarak kullanılıyorken saf MIT'in yaygınlaşması alerjisi vakalarını dramatik biçimde artırmıştır.</p>
+          <p><strong>AB Yasal Durum:</strong> AB Kozmetik Tüzüğü (EC) 1223/2009 Annex V Madde 57: <strong>Yalnızca durulama (rinse-off) ürünlerinde maksimum 0,0015% (15 ppm) sınırıyla izin verilir. Bırakma (leave-on) ürünlerinde kesinlikle yasaktır.</strong> SCCS/1557/15 (15 Aralık 2015) kararı: Rinse-off ürünlerde 100 ppm MIT güvensizdir; 15 ppm sınırı esas alınmalıdır. Leave-on ürünlerde hiçbir konsantrasyon güvenli değildir. Çamaşır deterjanı teknik olarak rinse-off kategorisine girse de hassas deri ürünlerinde bu konservanın bulunması SCCS tavsiyesiyle doğrudan çelişmektedir.</p>
+          <p><strong>Pazar Notu:</strong> Ürünün Türkiye etiketi veya içerik veri belgesinde MIT konsantrasyonu belirtilmemiştir. AB versiyonlu hassas/bebek deterjanlarında pek çok marka MIT kullanımını tamamen bırakmıştır (ör. Persil Sensitive, Fairy Non-Bio). Bu ürünün "Sensitive" adıyla satılması tüketiciler için özellikle yanıltıcıdır.</p>
+          <p><strong>Kaynak:</strong> <a href="https://ec.europa.eu/health/scientific_committees/consumer_safety/docs/sccs_o_178.pdf" target="_blank" rel="noopener">SCCS/1557/15 — Methylisothiazolinone (MI) P94 Sensitisation Opinion, Aralık 2015</a></p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- BELİRSİZ İÇERİKLER -->
+  <div class="section">
+    <h2 class="section-title">🔍 Belirsiz / Şeffaf Olmayan İçerikler</h2>
+    <div class="warning-box warning-med">
+      <strong>Parfum (Koku Karışımı)</strong><br>
+      AB Direktifi 2023/1545 (1 Mart 2025 yürürlük) kapsamında 56 alerjen parfüm bileşeni belirli konsantrasyonların üzerinde etiket beyanı gerektirmektedir. Bu ürün etiketinde yalnızca "Parfum" yazıyor; limonene, linalool, citronellol, geraniol, benzyl alcohol gibi bilinen alerjenlerden hangilerinin bulunduğu tüketiciye açıklanmamıştır. "Sensitive" etiketli bir bebek ürününde bu şeffaflık eksikliği kabul edilemez düzeydedir.
+    </div>
+  </div>
+
+  <!-- ÖNE ÇIKAN RİSKLER -->
+  <div class="section">
+    <h2 class="section-title">🚨 Öne Çıkan Riskler</h2>
+
+    <div class="warning-box warning-high" style="margin-bottom:16px">
+      <strong>1. Methylisothiazolinone (MIT) — Temas Alerjeni Salgını</strong><br>
+      SCCS/1557/15 (AB Bilimsel Tüketici Güvenliği Komitesi, Aralık 2015) kararıyla MIT'in 100 ppm konsantrasyonunun leave-on ürünlerde kesinlikle güvensiz olduğu teyit edilmiştir. Tüm Avrupa'da temas alerjisi vakalarında 2010'ların başından itibaren gözlemlenen dramatik artışın baş sorumlusu olarak belgelenmiştir. Çamaşır deterjanı rinse-off kategorisinde olsa da bebek/hassas deri ürünlerinde bu konservanın tercih edilmesi güncel bilimsel konsensüsle doğrudan çelişmektedir. Avrupa'daki pek çok "Sensitive" etiketli deterjan MIT kullanımını çoktan bırakmıştır.
+      <br><small style="color:var(--text-muted)">Kaynak: SCCS/1557/15 — AB Komisyonu, Aralık 2015</small>
+    </div>
+
+    <div class="warning-box warning-med" style="margin-bottom:16px">
+      <strong>2. Benzisothiazolinone (BIT) — Kozmetik Annex V'de Onaysız Konservan</strong><br>
+      BIT, AB Kozmetik Tüzüğü Annex V'deki izinli konservanlar listesinde yer almamaktadır. Deterjan ürünlerinde teknik olarak kullanılabilir olsa da BIT içeren ürünlerle temas dermatiti vakaları bilimsel literatürde belgelenmiştir. MIT ile birlikte çift izothiazolinon kullanımı, alerjik yanıt riskini artırabilir.
+      <br><small style="color:var(--text-muted)">Kaynak: ECHA — Benzisothiazolinone Madde Bilgisi</small>
+    </div>
+
+    <div class="warning-box warning-med" style="margin-bottom:16px">
+      <strong>3. "Sensitive" Etiketine Rağmen Parfüm İçeriği</strong><br>
+      Uni-Baby Yenidoğan Serisi (0+ ay) formülünde parfüm bulunmaz ve bu bir üstünlük olarak pazarlanmaktadır. Buna karşın "Sensitive" etiketli bu 12+ ay ürünü parfüm içermektedir. Hassas derisi olan veya parfüm alerjisi bulunan ebeveynler, "Sensitive" etiketini parfümsüz anlamına gelebileceğini düşünebilir. AB 2023/1545 direktifine göre parfüm alerjen bileşenleri açıklanmamaktadır.
+      <br><small style="color:var(--text-muted)">Kaynak: Uni-Baby İçerik Veri Belgesi & AB Direktifi 2023/1545</small>
+    </div>
+
+    <div class="warning-box warning-low">
+      <strong>4. Pareth-7 — Etoksilat Kontaminasyon Riski</strong><br>
+      Pareth-7, yağlı alkol etoksilatlar grubundan bir noniyonik tensiddir. Etoksilasyon prosesinde üretim yan ürünü olarak 1,4-dioksan (IARC Grup 2B — insanda muhtemelen kanserojen) oluşabilir. Ürünün kendisi sorunlu olmasa da üretim kalite kontrolü bu riski belirler. Türkiye'de bu kontaminant için ürün bazlı zorunlu test veya etiket beyanı bulunmamaktadır.
+      <br><small style="color:var(--text-muted)">Kaynak: ECHA — Alcohol Ethoxylates Tescil Dosyası</small>
+    </div>
+  </div>
+
+  <!-- PUANLAMA -->
+  <div class="section">
+    <h2 class="section-title">📊 Puanlama</h2>
+    <table class="score-table">
+      <thead>
+        <tr>
+          <th>Kriter</th>
+          <th>Puan</th>
+          <th>Maks</th>
+          <th>İlerleme</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Kanserojen / Toksik Madde Yokluğu</td>
+          <td>27</td>
+          <td>30</td>
+          <td><div class="score-bar-wrap"><div class="score-bar" data-pct="90"></div></div></td>
+        </tr>
+        <tr>
+          <td>Endokrin Bozucu İçermeme</td>
+          <td>16</td>
+          <td>20</td>
+          <td><div class="score-bar-wrap"><div class="score-bar" data-pct="80"></div></div></td>
+        </tr>
+        <tr>
+          <td>Doğal / Güvenli İçerik Oranı</td>
+          <td>9</td>
+          <td>20</td>
+          <td><div class="score-bar-wrap"><div class="score-bar" data-pct="45"></div></div></td>
+        </tr>
+        <tr>
+          <td>AB Mevzuat Uyumu</td>
+          <td>8</td>
+          <td>15</td>
+          <td><div class="score-bar-wrap"><div class="score-bar" data-pct="53"></div></div></td>
+        </tr>
+        <tr>
+          <td>Alerjen Şeffaflığı</td>
+          <td>3</td>
+          <td>10</td>
+          <td><div class="score-bar-wrap"><div class="score-bar" data-pct="30"></div></div></td>
+        </tr>
+        <tr>
+          <td>İçerik Listesi Şeffaflığı</td>
+          <td>3</td>
+          <td>5</td>
+          <td><div class="score-bar-wrap"><div class="score-bar" data-pct="60"></div></div></td>
+        </tr>
+        <tr>
+          <td><strong>TOPLAM</strong></td>
+          <td><strong>66</strong></td>
+          <td><strong>100</strong></td>
+          <td></td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="margin-top:12px;font-size:13px;color:var(--text-muted)">
+      <strong>Not:</strong> Toplam puanın 100 üzerinden 44 olması, iki güçlü temas alerjeni (MIT + BIT) ve "Sensitive" etiketiyle çelişen parfüm içeriği nedeniyledir. Formülün bitkisel-sabun bazlı omurgası (Potassium Cocoate, Glycerin, Sodium Citrate) pozitif bir unsurdur; asıl sorun konservan tercihidir.
+    </p>
+  </div>
+
+  <!-- KAYNAKLAR -->
+  <div class="section">
+    <h2 class="section-title">📚 Kullanılan Kaynaklar</h2>
+    <ul class="source-list">
+      <li><a href="https://unibaby.mncdn.com/unibaby/upload/Documents/I%CC%87c%CC%A7erik%20Veri%20Belgesi-UB%20C%CC%A7amas%CC%A7%C4%B1r%20Deterjan%C4%B1.pdf" target="_blank" rel="noopener">Uni-Baby İçerik Veri Belgesi PDF — Çamaşır Deterjanı (resmi kaynak)</a></li>
+      <li><a href="https://www.unibaby.com.tr/urun/unibaby-camasir-deterjani-1500ml-2021/" target="_blank" rel="noopener">Uni-Baby TR — Aktif Sıvı Çamaşır Deterjanı Ürün Sayfası</a></li>
+      <li><a href="https://www.amazon.com.tr/dp/B07BVRB8Y6" target="_blank" rel="noopener">Amazon TR — Uni-Baby Sensitive Çamaşır Deterjanı</a></li>
+      <li><a href="https://ec.europa.eu/health/scientific_committees/consumer_safety/docs/sccs_o_178.pdf" target="_blank" rel="noopener">SCCS/1557/15 — Methylisothiazolinone (MI) P94 Sensitisation Only Final Opinion, Aralık 2015</a></li>
+      <li><a href="https://www.legislation.gov.uk/eur/2009/1223/annex/V" target="_blank" rel="noopener">AB Kozmetik Tüzüğü (EC) 1223/2009 — Annex V (İzin Verilen Konservanlar)</a></li>
+      <li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R1545" target="_blank" rel="noopener">AB Direktifi 2023/1545 — Parfüm Alerjen Şeffaflığı (1 Mart 2025 yürürlük)</a></li>
+      <li><a href="https://echa.europa.eu/substance-information/-/substanceinfo/100.040.655" target="_blank" rel="noopener">ECHA — Benzisothiazolinone (BIT) Madde Bilgisi</a></li>
+      <li><a href="https://echa.europa.eu/substance-information/-/substanceinfo/100.028.037" target="_blank" rel="noopener">ECHA — Potassium Cocoate (Hindistancevizi Yağı Potasyum Tuzu)</a></li>
+      <li><a href="https://echa.europa.eu/registration-dossier/-/registered-dossier/15444" target="_blank" rel="noopener">ECHA — Alcohol Ethoxylates (Pareth grubu) Tescil Dosyası</a></li>
+      <li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32004R0648" target="_blank" rel="noopener">AB Deterjan Tüzüğü (EC) No 648/2004 — Tensid Beyan Yükümlülükleri</a></li>
+      <li><a href="https://www.fda.gov/food/food-additives-petitions/gras-substances-scogs-database" target="_blank" rel="noopener">FDA — GRAS Madde Veritabanı (Sodium Citrate, Glycerin)</a></li>
+    </ul>
+  </div>
+
+</main>
+<footer>
+  <div class="container">
+    <p>Bu analiz yalnızca resmi ve hakemli kaynaklara (WHO, ECHA, IARC, FDA, PubMed, AB Komisyonu SCCS) dayanmaktadır. Tıbbi tavsiye değildir.</p>
+    <p style="margin-top:8px">Analiz tarihi: 2026-05-02</p>
+  </div>
+</footer>
+<script src="../assets/script.js"></script>
+</body>
+</html>

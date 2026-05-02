@@ -1,0 +1,237 @@
+{
+  "slug": "frosch-badem-sutlu-yumusatici",
+  "name": "Frosch Badem Sütlü Çamaşır Yumuşatıcısı",
+  "brand": "Frosch",
+  "brand_slug": "frosch",
+  "category": "camasir-yumusaticisi",
+  "category_label": "Çamaşır Yumuşatıcısı",
+  "score": 52,
+  "result": "concerning",
+  "result_label": "Kaygı Verici",
+  "result_emoji": "🟠",
+  "top_issue": "Dihydrogenated Tallow Hydroxyethylmonium Methosulfate (DHTDMAMS) bir quaternary ammonium bileşiği olup üreme toksisitesi, biyobirikim ve alerjenik potansiyel açısından ciddi endişe taşımaktadır.",
+  "perfume_transparency": "unclear",
+  "animal_content": "bilinmiyor",
+  "ingredient_list_status": "tam",
+  "market": "tr",
+  "market_warning": true,
+  "buy_url": "https://www.amazon.com.tr/dp/B0GV9626K9",
+  "buy_site": "Amazon TR",
+  "price": "₺299",
+  "in_stock": true,
+  "price_updated": "2026-05-02",
+  "image": "images/frosch-badem-sutlu-yumusatici.jpg",
+  "analysis_date": "2026-05-02",
+  "ingredients": [
+    {
+      "name": "Aqua (Su)",
+      "function": "Çözücü / taşıyıcı baz",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü (EC) 648/2004 kapsamında serbestçe kullanılabilir",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "ECHA",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.028.902"
+    },
+    {
+      "name": "Dihydrogenated Tallow Hydroxyethylmonium Methosulfate (DHTDMAMS)",
+      "function": "Kationik tensid / kumaş yumuşatıcı aktif madde (Quaternary Ammonium Compound - QAC)",
+      "iarc_group": "IARC tarafından değerlendirilmemiş; QAC sınıfı 2023 itibarıyla 'endişe verici madde sınıfı' olarak tanımlanmıştır",
+      "edc": "potansiyel — QAC bileşikleri sınıfı endokrin bozucu etkiler için araştırma altındadır",
+      "allergen": true,
+      "legal_status": "AB Deterjan Tüzüğü (EC) 648/2004 Ek IV kapsamında kationik tensid olarak beyan edilmesi zorunlu. ECHA SVHC listesinde değil ancak QAC grubu çevre ve sağlık riski açısından AB değerlendirmesi sürecindedir.",
+      "risk_level": "high",
+      "market_note": "DE etiketinde '5-15% kationische Tenside' olarak genel beyan edilmiş; TR INCI listesi daha detaylıdır. DHTDMAMS sığır (tallow/donyağı) kökenli olabilir — DE versiyonu 'vegan' iken TR etiketinde vegan iddiası doğrulanmamıştır.",
+      "source_name": "PubMed / Environmental Science & Technology",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/?term=quaternary+ammonium+compounds+reproductive+toxicity"
+    },
+    {
+      "name": "Isopropyl Alcohol (İzopropil Alkol)",
+      "function": "Çözücü / viskozite düzenleyici",
+      "iarc_group": "Grup 3 — insanda kanserojen olarak sınıflandırılamaz (IARC Monograph 71)",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü kapsamında beyan zorunluluğu yok; REACH tescilli madde",
+      "risk_level": "low",
+      "market_note": "",
+      "source_name": "IARC Monographs Vol. 71",
+      "source_url": "https://monographs.iarc.who.int/list-of-classifications"
+    },
+    {
+      "name": "Dipropylene Glycol",
+      "function": "Çözücü / nemlendirici / koku taşıyıcı",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok — FDA ve ECHA güvenli değerlendirmiştir",
+      "allergen": false,
+      "legal_status": "AB Kozmetik Tüzüğü ve Deterjan Tüzüğü altında güvenli, beyan zorunluluğu yok",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "ECHA",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.003.836"
+    },
+    {
+      "name": "Lactic Acid (Laktik Asit)",
+      "function": "pH düzenleyici",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü kapsamında güvenli; biyolojik kökenli asit",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "FDA GRAS",
+      "source_url": "https://www.fda.gov/food/food-additives-petitions/gras-substances-scogs-database"
+    },
+    {
+      "name": "Calcium Chloride (Kalsiyum Klorür)",
+      "function": "Elektrolit / stabilizatör / viskozite düzenleyici",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü ve REACH kapsamında güvenli",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "ECHA",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.030.146"
+    },
+    {
+      "name": "Parfum (Parfüm / Koku Karışımı)",
+      "function": "Koku verici",
+      "iarc_group": "Karışım — bileşenler ayrı ayrı değerlendirilmeli",
+      "edc": "potansiyel — bazı parfüm bileşenleri (musk bileşikleri, limonene, linalool vb.) endokrin bozucu veya alerjen olabilir",
+      "allergen": true,
+      "legal_status": "AB Direktifi 2023/1545 kapsamında 56 alerjen parfüm bileşeninin 0,01% üzerinde konsantrasyonlarda beyan edilmesi zorunludur. Bu ürünün etiketinde bireysel parfüm bileşenleri belirtilmemiştir — şeffaflık eksikliği.",
+      "risk_level": "med",
+      "market_note": "DE etiketinde 'Duftstoffe' olarak genel beyan mevcut. TR etiketinde de yalnızca 'Parfum' yazıyor; hangi 56 AB zorunlu alerjen bileşeninin bulunduğu açıklanmamış.",
+      "source_name": "AB Resmi Gazetesi / EU 2023/1545",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R1545"
+    },
+    {
+      "name": "Vegetable Oil (Bitkisel Yağ)",
+      "function": "Yumuşatıcı / kumaş kondisyoner yardımcısı",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "Güvenli; AB Deterjan Tüzüğü kapsamında doğal kökenli madde",
+      "risk_level": "safe",
+      "market_note": "Kaynak bitki türü belirtilmemiş — şeffaflık eksikliği (palm yağı mı, ayçiçek yağı mı bilinmiyor).",
+      "source_name": "ECHA",
+      "source_url": "https://echa.europa.eu/"
+    },
+    {
+      "name": "Prunus Amygdalus Dulcis Oil (Tatlı Badem Yağı)",
+      "function": "Kumaş yumuşatıcı / kondisyoner / cilt dostu katkı",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": true,
+      "legal_status": "AB Kozmetik Tüzüğü ve Deterjan Tüzüğü kapsamında güvenli. Ancak badem alerjisi olan kişiler için risk mevcuttur — alerjen beyanı gerekebilir.",
+      "risk_level": "low",
+      "market_note": "DE etiketinde 'Mandelöl' olarak genel beyan edilmiş — TR ile aynı aktif madde.",
+      "source_name": "ECHA / EU Cosmetics Regulation",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.029.879"
+    }
+  ],
+  "opaque_ingredients": [
+    {
+      "name": "Parfum",
+      "reason": "Koku karışımının bileşenleri açıklanmamış. AB 2023/1545 kapsamında belirtilmesi zorunlu 56 alerjen parfüm bileşeninin hangileri bulunduğu bilinmiyor.",
+      "risk": "med"
+    },
+    {
+      "name": "Vegetable Oil",
+      "reason": "Kaynak bitki türü (palm, ayçiçek, soya vb.) belirtilmemiş. Sürdürülebilirlik ve alerji açısından belirsizlik mevcut.",
+      "risk": "low"
+    }
+  ],
+  "key_risks": [
+    {
+      "title": "Quaternary Ammonium Bileşiği (QAC) — DHTDMAMS",
+      "detail": "Kumaş yumuşatıcılardaki en yaygın aktif madde tipi olan kationik tensidler (QAC'lar), 2023 yılında yayımlanan kapsamlı bilimsel derlemelerle (Chemosphere, Environmental Science & Technology) 'endişe verici madde sınıfı' olarak tanımlanmıştır. Üreme toksisitesi (fare ve sıçan çalışmaları), mitokondriyal toksisite ve çevresel biyobirikim riskleri belgelenmiştir. DHTDMAMS özellikle donyağı (tallow) kökenli olabilir.",
+      "level": "high",
+      "source": "PubMed PMID:36334292 — QAC 2023 review"
+    },
+    {
+      "title": "Parfüm Bileşen Şeffaflığı Eksikliği",
+      "detail": "AB Direktifi 2023/1545 (yürürlük tarihi 1 Mart 2025) kapsamında 56 alerjen parfüm bileşeni ürün etiketinde belirtilmek zorundadır. Bu ürünün etiketinde yalnızca 'Parfum' yazıyor; hangi bileşenlerin bulunduğu açıklanmamış. Limonene, linalool, citronellol, geraniol gibi yaygın alerjenler gizli kalıyor.",
+      "level": "med",
+      "source": "EU 2023/1545 — Regulation on fragrance allergens"
+    },
+    {
+      "title": "Hayvansal İçerik Belirsizliği — Pazar Farkı",
+      "detail": "Almanya versiyonu 'Frei von tierischen Inhaltsstoffen' (hayvansal içerik yok) ve 'vegan' olduğunu beyan ederken, Türkiye etiketinde bu iddia bulunmamaktadır. DHTDMAMS adındaki 'Tallow' (donyağı) ibaresi hayvansal köken işaret etmektedir. Bu durum önemli bir pazar farkına işaret etmektedir.",
+      "level": "med",
+      "source": "Frosch TR sitesi vs. frosch.de karşılaştırması"
+    }
+  ],
+  "scoring": {
+    "carcinogen": {
+      "score": 27,
+      "max": 30,
+      "note": "İzopropil alkol IARC Grup 3 (sınıflandırılamaz), diğer maddeler kanserojen sınıfta değil. QAC kanserojen değil ancak genel toksisite endişesi var. -3 puan."
+    },
+    "edc": {
+      "score": 12,
+      "max": 20,
+      "note": "DHTDMAMS (QAC) sınıfı endokrin bozucu potansiyel taşıyor. Parfümün gizli bileşenleri potansiyel EDC içerebilir. -8 puan."
+    },
+    "natural_ratio": {
+      "score": 8,
+      "max": 20,
+      "note": "Aqua, Laktik Asit, Kalsiyum Klorür, Badem Yağı, Bitkisel Yağ doğal/güvenli. DHTDMAMS sentetik QAC, Parfüm karışımı belirsiz. Yaklaşık %50 sorunlu içerik. -12 puan."
+    },
+    "legal": {
+      "score": 10,
+      "max": 15,
+      "note": "AB Deterjan Tüzüğü kapsamında beyan yükümlülükleri karşılanıyor görünüyor. Ancak 2023/1545 direktifine göre parfüm alerjen şeffaflığı eksik. -5 puan."
+    },
+    "allergen_transparency": {
+      "score": 4,
+      "max": 10,
+      "note": "Parfüm bileşenleri açıklanmamış. Badem yağı (ağaç kuruyemişi alerjisi riski) etiketlendi. -6 puan."
+    },
+    "ingredient_transparency": {
+      "score": 3,
+      "max": 5,
+      "note": "INCI listesi verilmiş ancak bitkisel yağın kaynağı ve parfüm bileşenleri gizli. -2 puan."
+    }
+  },
+  "sources": [
+    {
+      "name": "Frosch TR Ürün Sayfası — Badem Sütlü Çamaşır Yumuşatıcısı",
+      "url": "https://www.frosch.eco/tr/tr/ueruenler/deterjanlar-ve-camasir-bakimi/badem-sutlu-camasir-yumusaticisi.html"
+    },
+    {
+      "name": "Frosch DE Ürün Sayfası — Sensitiv-Weichspüler Mandelmilch",
+      "url": "https://frosch.de/de/produkte-und-tipps/sensitiv-weichspueler-mandelmilch.html"
+    },
+    {
+      "name": "Amazon TR Ürün Sayfası",
+      "url": "https://www.amazon.com.tr/dp/B0GV9626K9"
+    },
+    {
+      "name": "PubMed — QAC Reproductive & Developmental Toxicity Review (2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=quaternary+ammonium+compounds+reproductive+toxicity"
+    },
+    {
+      "name": "PubMed — Quaternary Ammonium Compounds: A Chemical Class of Emerging Concern (2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36334292/"
+    },
+    {
+      "name": "AB Resmi Gazetesi — Direktif 2023/1545 (Parfüm Alerjen Şeffaflığı)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R1545"
+    },
+    {
+      "name": "AB Deterjan Tüzüğü (EC) No 648/2004",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32004R0648"
+    },
+    {
+      "name": "ECHA — Dihydrogenated Tallow Hydroxyethylmonium Methosulfate",
+      "url": "https://echa.europa.eu/"
+    },
+    {
+      "name": "IARC Monographs — Isopropyl Alcohol (Grup 3)",
+      "url": "https://monographs.iarc.who.int/list-of-classifications"
+    }
+  ]
+}

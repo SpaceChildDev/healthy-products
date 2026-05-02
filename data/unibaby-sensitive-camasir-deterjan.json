@@ -1,0 +1,223 @@
+{
+  "slug": "unibaby-sensitive-camasir-deterjan",
+  "name": "Uni-Baby Sensitive Çamaşır Deterjanı",
+  "brand": "Uni-Baby",
+  "brand_slug": "unibaby",
+  "category": "camasir-deterjani",
+  "category_label": "Çamaşır Deterjanı",
+  "score": 66,
+  "result": "concerning",
+  "result_label": "Kaygı Verici",
+  "result_emoji": "🟠",
+  "top_issue": "Methylisothiazolinone (MIT) AB Kozmetik Tüzüğü Annex V kapsamında yalnızca durulama (rinse-off) ürünlerinde 0,0015% sınırıyla izin verilirken, bırakma (leave-on) etiketli ürünlerde yasaklanmıştır; SCCS/1557/15 kararıyla 100 ppm konsantrasyonun tüm ürün kategorileri için güvensiz olduğu teyit edilmiş güçlü bir temas alerjenidir.",
+  "perfume_transparency": "unclear",
+  "animal_content": "yok",
+  "ingredient_list_status": "tam",
+  "market": "tr",
+  "market_warning": true,
+  "buy_url": "https://www.amazon.com.tr/dp/B07BVRB8Y6",
+  "buy_site": "Amazon TR",
+  "price": "₺399",
+  "in_stock": true,
+  "price_updated": "2026-05-02",
+  "image": "images/unibaby-sensitive-camasir-deterjan.jpg",
+  "analysis_date": "2026-05-02",
+  "ingredients": [
+    {
+      "name": "Aqua (Su)",
+      "function": "Çözücü / taşıyıcı baz",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü (EC) 648/2004 kapsamında serbestçe kullanılabilir",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "ECHA",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.028.902"
+    },
+    {
+      "name": "Potassium Cocoate",
+      "function": "Aniyonik tensid / deterjan aktifi — hindistancevizi yağı kaynaklı sabun",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü (EC) 648/2004 kapsamında aniyonik tensid olarak beyan zorunlu; doğal kökenli, genel olarak güvenli kabul edilir",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "ECHA",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.028.037"
+    },
+    {
+      "name": "Pareth-7",
+      "function": "Noniyonik tensid / yüzey aktif madde — yağ alkol etoksilat",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "araştırılıyor — etoksilat sınıfı 1,4-dioksan kontaminasyon riski nedeniyle izleme altında",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü (EC) 648/2004 kapsamında noniyonik tensid olarak beyan zorunlu; etoksilasyon prosesinde üretilen 1,4-dioksan kontaminantı AB'de endişe konusudur ancak saf maddenin kendisi kısıtlanmamıştır",
+      "risk_level": "low",
+      "market_note": "AB'de etoksilat kaynaklı 1,4-dioksan izleme programı sürmektedir. TR versiyonunda bu kontaminant için sınır belirsiz.",
+      "source_name": "ECHA — Alcohol Ethoxylates",
+      "source_url": "https://echa.europa.eu/registration-dossier/-/registered-dossier/15444"
+    },
+    {
+      "name": "Glycereth-7 Caprylate/Caprate",
+      "function": "Noniyonik tensid / emollient — gliserol türevi yüzey aktif madde",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Kozmetik Tüzüğü ve Deterjan Tüzüğü kapsamında güvenli; bitkisel kökenli",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "ECHA",
+      "source_url": "https://echa.europa.eu/"
+    },
+    {
+      "name": "Sodium Citrate",
+      "function": "pH düzenleyici / tamponlayıcı / şelatlayıcı ajan",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü ve REACH kapsamında güvenli; FDA GRAS statüsünde",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "FDA GRAS",
+      "source_url": "https://www.fda.gov/food/food-additives-petitions/gras-substances-scogs-database"
+    },
+    {
+      "name": "Glycerin (Gliserin)",
+      "function": "Nemlendirici / çözücü yardımcı / viskozite düzenleyici",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Kozmetik Tüzüğü ve Deterjan Tüzüğü kapsamında güvenli; bitkisel veya sentetik kökenli",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "FDA GRAS",
+      "source_url": "https://www.fda.gov/food/food-additives-petitions/gras-substances-scogs-database"
+    },
+    {
+      "name": "Parfum (Koku Karışımı)",
+      "function": "Koku verici bileşen karışımı",
+      "iarc_group": "Karışım — bileşenler ayrı ayrı değerlendirilmeli",
+      "edc": "potansiyel — bazı parfüm bileşenleri (musk bileşikleri, limonene, linalool, cinnamal vb.) endokrin bozucu veya alerjen olabilir",
+      "allergen": true,
+      "legal_status": "AB Direktifi 2023/1545 kapsamında 56 alerjen parfüm bileşeninin 0,01% üzerinde konsantrasyonlarda etiket beyanı zorunludur. Ürün etiketinde bireysel parfüm bileşenleri belirtilmemiş — şeffaflık eksikliği. Üstelik bu ürün 'Sensitive' (hassas) etiketiyle satılmakta; Yenidoğan serisi ise tamamen parfümsüz.",
+      "risk_level": "med",
+      "market_note": "Ürün 'Sensitive' adıyla pazarlanmasına karşın parfüm içermektedir. Uni-Baby Yenidoğan serisi parfüm içermez — bu fark tüketiciler için yanıltıcı olabilir.",
+      "source_name": "AB Resmi Gazetesi — Direktif 2023/1545",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R1545"
+    },
+    {
+      "name": "Benzisothiazolinone (BIT)",
+      "function": "Konservan / antimikrobiyal koruyucu — izothiazolinon sınıfı",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok — mevcut verilerde endokrin bozucu etki saptanmamış",
+      "allergen": true,
+      "legal_status": "AB Kozmetik Tüzüğü Annex V kapsamında değildir (kozmetik ürünlerde izinli konservan listesinde yer almaz). Deterjan Tüzüğü kapsamında konservan olarak kullanılabilir ancak temas alerjeni olarak belgelenmiştir. SCCS BIT'i kozmetik ürünlerde onaylamamıştır.",
+      "risk_level": "med",
+      "market_note": "BIT, AB Kozmetik Tüzüğü Annex V'de listelenmemekte olup kozmetiklerde izinli bir konservan değildir. Deterjan sınıfı üründe kullanımı teknik olarak mümkündür ancak temas alerjeni riski mevcuttur.",
+      "source_name": "ECHA — Benzisothiazolinone",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.040.655"
+    },
+    {
+      "name": "Methylisothiazolinone (MIT)",
+      "function": "Konservan / antimikrobiyal koruyucu — izothiazolinon sınıfı",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok — mevcut verilerde endokrin bozucu etki saptanmamış ancak nörotoksisite çalışmaları devam etmekte",
+      "allergen": true,
+      "legal_status": "AB Kozmetik Tüzüğü (EC) 1223/2009 Annex V Madde 57: Yalnızca durulama (rinse-off) ürünlerinde maksimum 0,0015% (15 ppm) konsantrasyona izin verilir. Bırakma (leave-on) ürünlerinde yasaktır. SCCS/1557/15 (Aralık 2015) kararıyla rinse-off ürünlerde 100 ppm konsantrasyonun güvensiz olduğu teyit edilmiştir. Bir çamaşır deterjanı teknik olarak 'rinse-off' kategorisine girer ancak SCCS rinse-off ürünler için bile 15 ppm sınırını temel almaktadır.",
+      "risk_level": "high",
+      "market_note": "SCCS/1557/15 belgesi MIT'in 100 ppm konsantrasyonunun leave-on ürünlerde kesinlikle güvensiz, rinse-off ürünlerde ise 15 ppm sınırı altında kabul edilebilir olduğunu belirtmektedir. Çamaşır deterjanları rinse-off kategorisine girse de bebek ürününde bu koruyucunun kullanımı 'Sensitive' etiketiyle çelişmektedir. Tüm Avrupa'da temas alerjisi salgınına neden olan ana etken olarak belgelenmiştir.",
+      "source_name": "SCCS/1557/15 — AB Bilimsel Tüketici Güvenliği Komitesi",
+      "source_url": "https://ec.europa.eu/health/scientific_committees/consumer_safety/docs/sccs_o_178.pdf"
+    }
+  ],
+  "opaque_ingredients": [
+    {
+      "term": "Parfum",
+      "warning": "Koku karışımının bileşenleri açıklanmamış. AB Direktifi 2023/1545 kapsamında belirtilmesi zorunlu 56 alerjen parfüm bileşeninin hangileri bulunduğu bilinmiyor. 'Sensitive' etiketiyle pazarlanan bebek deterjanında parfüm bulunması önemli bir çelişkidir.",
+      "risk_level": "med"
+    }
+  ],
+  "key_risks": [
+    "Methylisothiazolinone (MIT): AB genelinde temas alerjisi salgınının baş sorumlusu; SCCS/1557/15 kararıyla bebek/hassas ürünlerde kullanımı güvensiz bulunmuştur",
+    "Benzisothiazolinone (BIT): Temas alerjeni; AB Kozmetik Tüzüğü Annex V'de yer almayan, kozmetiklerde onaysız konservan",
+    "Parfüm içeriğinde şeffaflık eksikliği: 'Sensitive' etiketine rağmen koku karışımı kullanılmış, bileşenler açıklanmamış",
+    "Pareth-7 etoksilat türevi: Üretim sürecinde 1,4-dioksan kontaminasyon riski izleme altında",
+    "Pazar uyarısı: TR versiyonu ile AB mevzuatı uyumu — MIT konsantrasyonu etikette belirtilmemiş"
+  ],
+  "scoring": {
+    "carcinogen": {
+      "score": 27,
+      "max": 30,
+      "note": "Bilinen kanserojen içerik yok. Pareth-7'den kaynaklı 1,4-dioksan kontaminasyon potansiyeli (IARC Grup 2B) nedeniyle -3 puan."
+    },
+    "edc": {
+      "score": 16,
+      "max": 20,
+      "note": "MIT ve BIT için onaylı EDC etkisi yok. Parfümün gizli bileşenleri potansiyel EDC içerebilir. -4 puan."
+    },
+    "natural_ratio": {
+      "score": 9,
+      "max": 20,
+      "note": "Aqua, Potassium Cocoate (bitkisel kökenli), Glycerin, Sodium Citrate doğal/güvenli. MIT ve BIT sentetik ve sorunlu konservanlar. Yaklaşık %40 sorunlu/sentetik içerik. -11 puan."
+    },
+    "legal": {
+      "score": 8,
+      "max": 15,
+      "note": "MIT Annex V kapsamında rinse-off ürünlerde izin verilen bir konservan olsa da SCCS/1557/15'e göre önerilen 15 ppm sınırı aşılıp aşılmadığı bilinmiyor. BIT kozmetik Annex V'de yer almıyor. Parfüm şeffaflık eksikliği (2023/1545). -7 puan."
+    },
+    "allergen_transparency": {
+      "score": 3,
+      "max": 10,
+      "note": "MIT ve BIT bilinen temas alerjenleri; açıkça listede yer alıyor bu pozitif. Ancak parfüm bileşenleri gizli, 'Sensitive' etiketiyle çelişen içerikler var. -7 puan."
+    },
+    "ingredient_transparency": {
+      "score": 3,
+      "max": 5,
+      "note": "INCI listesi PDF belgesi olarak sunulmuş. Konsantrasyonlar belirtilmemiş, parfüm bileşenleri gizli. -2 puan."
+    }
+  },
+  "sources": [
+    {
+      "name": "Uni-Baby İçerik Veri Belgesi PDF — Çamaşır Deterjanı",
+      "url": "https://unibaby.mncdn.com/unibaby/upload/Documents/I%CC%87c%CC%A7erik%20Veri%20Belgesi-UB%20C%CC%A7amas%CC%A7%C4%B1r%20Deterjan%C4%B1.pdf"
+    },
+    {
+      "name": "Uni-Baby TR Ürün Sayfası",
+      "url": "https://www.unibaby.com.tr/urun/unibaby-camasir-deterjani-1500ml-2021/"
+    },
+    {
+      "name": "Amazon TR Ürün Sayfası",
+      "url": "https://www.amazon.com.tr/dp/B07BVRB8Y6"
+    },
+    {
+      "name": "SCCS/1557/15 — Methylisothiazolinone (MI) P94 Sensitisation Opinion (Aralık 2015)",
+      "url": "https://ec.europa.eu/health/scientific_committees/consumer_safety/docs/sccs_o_178.pdf"
+    },
+    {
+      "name": "AB Kozmetik Tüzüğü (EC) 1223/2009 — Annex V (İzin Verilen Konservanlar)",
+      "url": "https://www.legislation.gov.uk/eur/2009/1223/annex/V"
+    },
+    {
+      "name": "AB Direktifi 2023/1545 — Parfüm Alerjen Şeffaflığı",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R1545"
+    },
+    {
+      "name": "ECHA — Benzisothiazolinone Madde Bilgisi",
+      "url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.040.655"
+    },
+    {
+      "name": "ECHA — Potassium Cocoate (Fatty acids, coco, potassium salts)",
+      "url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.028.037"
+    },
+    {
+      "name": "AB Deterjan Tüzüğü (EC) No 648/2004",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32004R0648"
+    },
+    {
+      "name": "FDA GRAS — Sodium Citrate, Glycerin",
+      "url": "https://www.fda.gov/food/food-additives-petitions/gras-substances-scogs-database"
+    }
+  ]
+}

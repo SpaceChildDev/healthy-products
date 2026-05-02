@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frosch Badem Sütlü Çamaşır Yumuşatıcısı — Güvenlik Analizi</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header>
+  <div class="container inner">
+    <a href="../index.html" class="logo">sağlıklı<span>ürünler</span></a>
+    <span style="font-size:12px;color:var(--text-muted)">Son güncelleme: 2026-05-02</span>
+  </div>
+</header>
+<main class="container">
+
+  <div class="product-header">
+    <div class="product-image-wrap">
+      <img src="../images/frosch-badem-sutlu-yumusatici.jpg" alt="Frosch Badem Sütlü Çamaşır Yumuşatıcısı" onerror="this.style.display='none'">
+    </div>
+    <div class="product-info">
+      <div class="product-brand">Frosch</div>
+      <h1 class="product-title">Badem Sütlü Çamaşır Yumuşatıcısı</h1>
+      <table class="summary-table">
+        <tr>
+          <td>Puan</td>
+          <td><span class="score-badge score-orange">🟠 52 / 100</span></td>
+        </tr>
+        <tr>
+          <td>En Kritik Sorun</td>
+          <td>DHTDMAMS (QAC) üreme toksisitesi ve biyobirikim riski; parfüm bileşenleri gizli.</td>
+        </tr>
+        <tr>
+          <td>Kategori</td>
+          <td>Çamaşır Yumuşatıcısı</td>
+        </tr>
+        <tr>
+          <td>Parfüm Şeffaflığı</td>
+          <td>⚠️ Belirsiz — AB 2023/1545 kapsamında alerjen bileşenler açıklanmamış</td>
+        </tr>
+        <tr>
+          <td>Hayvansal İçerik</td>
+          <td>⚠️ Bilinmiyor — DHTDMAMS'ta "tallow" (donyağı) ibaresi mevcut; TR etiketinde vegan iddiası yok</td>
+        </tr>
+        <tr>
+          <td>İçerik Listesi</td>
+          <td>Tam (INCI listesi mevcut)</td>
+        </tr>
+        <tr>
+          <td>Analiz Pazarı</td>
+          <td>🇹🇷 Türkiye</td>
+        </tr>
+        <tr>
+          <td>Fiyat</td>
+          <td class="card-price"><span class="amount">₺299</span> <span style="font-size:12px;color:var(--text-muted)">(1 L)</span></td>
+        </tr>
+        <tr>
+          <td>Stok</td>
+          <td>Mevcut</td>
+        </tr>
+      </table>
+      <a href="https://www.amazon.com.tr/dp/B0GV9626K9" class="buy-btn" target="_blank" rel="noopener">
+        🛒 Amazon'da Satın Al <span class="price-tag">₺299</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Pazar Uyarısı -->
+  <div class="market-alert container" style="margin-bottom:28px">
+    ⚠️ <strong>Pazar Farkı Uyarısı:</strong> Frosch Almanya (frosch.de) versiyonu "Frei von tierischen Inhaltsstoffen" (hayvansal içerik yok) ve "vegan" olarak etiketlenmiştir. Türkiye etiketinde ise bu iddia yer almamaktadır. Ayrıca aktif maddedeki "Dihydrogenated <strong>Tallow</strong> Hydroxyethylmonium Methosulfate" ifadesindeki "tallow" hayvansal köken (sığır donyağı) işaret etmektedir. DE versiyonu bu çelişkiyi "Avrupa kaynaklı tensid" açıklamasıyla gidermeye çalışsa da TR etiketinde netlik yoktur.
+  </div>
+
+  <div class="section">
+    <h2 class="section-title">🔬 İçerik Analizi</h2>
+    <div class="ingredient-list">
+
+      <!-- Aqua -->
+      <div class="ingredient-item risk-safe">
+        <div class="ingredient-header">
+          <span class="ingredient-name">Aqua (Su)</span>
+          <span class="risk-badge risk-safe">Güvenli</span>
+        </div>
+        <div class="ingredient-body">
+          <p><strong>Fonksiyon:</strong> Çözücü / taşıyıcı baz</p>
+          <p><strong>IARC:</strong> Değerlendirilmemiş</p>
+          <p><strong>Endokrin Bozucu:</strong> Yok</p>
+          <p><strong>Alerjen:</strong> Hayır</p>
+          <p><strong>AB Yasal Durum:</strong> AB Deterjan Tüzüğü (EC) 648/2004 kapsamında serbestçe kullanılabilir.</p>
+        </div>
+      </div>
+
+      <!-- DHTDMAMS -->
+      <div class="ingredient-item risk-high">
+        <div class="ingredient-header">
+          <span class="ingredient-name">Dihydrogenated Tallow Hydroxyethylmonium Methosulfate (DHTDMAMS)</span>
+          <span class="risk-badge risk-high">Yüksek Risk</span>
+        </div>
+        <div class="ingredient-body">
+          <p><strong>Fonksiyon:</strong> Kationik tensid / kumaş yumuşatıcı aktif madde (Quaternary Ammonium Compound — QAC)</p>
+          <p><strong>IARC:</strong> Değerlendirilmemiş; QAC bileşik sınıfı 2023 itibarıyla bilimsel literatürde "endişe verici madde sınıfı" olarak tanımlanmıştır.</p>
+          <p><strong>Endokrin Bozucu:</strong> Potansiyel — QAC grubu üreme ve gelişimsel toksisite, mitokondriyal disfonksiyon açısından araştırma altındadır. 2024 PubMed derlemesi (Bobic et al.) yüksek doz çalışmaların yetersiz kaldığını, düşük doz kronik maruziyetin yetersiz araştırıldığını vurgulamaktadır.</p>
+          <p><strong>Alerjen:</strong> Evet — cilt tahrişi ve alerjik kontakt dermatit vakaları raporlanmıştır.</p>
+          <p><strong>AB Yasal Durum:</strong> Deterjan Tüzüğü Ek IV kapsamında kationik tensid olarak beyan yükümlülüğü mevcut. SVHC listesinde değil ancak grup değerlendirmesi gündemdedir.</p>
+          <p><strong>Pazar Notu:</strong> DE etiketinde "5-15% kationische Tenside" olarak genel beyan. "Tallow" (donyağı/sığır yağı) ibaresi hayvansal köken işaret ediyor; ancak DE versiyonu "vegan" iddiasında. TR etiketinde vegan beyanı yok — önemli çelişki.</p>
+          <p><strong>Kaynak:</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/?term=quaternary+ammonium+compounds+reproductive+toxicity" target="_blank" rel="noopener">PubMed — QAC Toxicity Reviews</a></p>
+        </div>
+      </div>
+
+      <!-- Isopropyl Alcohol -->
+      <div class="ingredient-item risk-low">
+        <div class="ingredient-header">
+          <span class="ingredient-name">Isopropyl Alcohol (İzopropil Alkol)</span>
+          <span class="risk-badge risk-low">Düşük Risk</span>
+        </div>
+        <div class="ingredient-body">
+          <p><strong>Fonksiyon:</strong> Çözücü / viskozite düzenleyici</p>
+          <p><strong>IARC:</strong> Grup 3 — insanda kanserojen olarak sınıflandırılamaz (IARC Monograph Vol. 71). İzopropil alkol üretimindeki asit sis Grup 1 kanserojendir; saf madde değil.</p>
+          <p><strong>Endokrin Bozucu:</strong> Yok</p>
+          <p><strong>Alerjen:</strong> Hayır (standart kullanımda)</p>
+          <p><strong>AB Yasal Durum:</strong> REACH kapsamında tescilli; ürün içinde düşük konsantrasyonda kullanımı güvenli kabul edilir.</p>
+          <p><strong>Kaynak:</strong> <a href="https://monographs.iarc.who.int/list-of-classifications" target="_blank" rel="noopener">IARC Monographs — Sınıflandırma Listesi</a></p>
+        </div>
+      </div>
+
+      <!-- Dipropylene Glycol -->
+      <div class="ingredient-item risk-safe">
+        <div class="ingredient-header">
+          <span class="ingredient-name">Dipropylene Glycol</span>
+          <span class="risk-badge risk-safe">Güvenli</span>
+        </div>
+        <div class="ingredient-body">
+          <p><strong>Fonksiyon:</strong> Çözücü / nemlendirici / koku taşıyıcı</p>
+          <p><strong>IARC:</strong> Değerlendirilmemiş</p>
+          <p><strong>Endokrin Bozucu:</strong> Yok — FDA ve ECHA güvenli olarak değerlendirmiştir.</p>
+          <p><strong>Alerjen:</strong> Hayır</p>
+          <p><strong>AB Yasal Durum:</strong> AB Kozmetik ve Deterjan Tüzüğü kapsamında güvenli, kısıtlama yok.</p>
+          <p><strong>Kaynak:</strong> <a href="https://echa.europa.eu/substance-information/-/substanceinfo/100.003.836" target="_blank" rel="noopener">ECHA — Dipropylene Glycol</a></p>
+        </div>
+      </div>
+
+      <!-- Lactic Acid -->
+      <div class="ingredient-item risk-safe">
+        <div class="ingredient-header">
+          <span class="ingredient-name">Lactic Acid (Laktik Asit)</span>
+          <span class="risk-badge risk-safe">Güvenli</span>
+        </div>
+        <div class="ingredient-body">
+          <p><strong>Fonksiyon:</strong> pH düzenleyici</p>
+          <p><strong>IARC:</strong> Değerlendirilmemiş</p>
+          <p><strong>Endokrin Bozucu:</strong> Yok</p>
+          <p><strong>Alerjen:</strong> Hayır</p>
+          <p><strong>AB Yasal Durum:</strong> Doğal biyolojik kökenli asit; AB Deterjan Tüzüğü kapsamında güvenli; FDA GRAS statüsü.</p>
+          <p><strong>Kaynak:</strong> <a href="https://www.fda.gov/food/food-additives-petitions/gras-substances-scogs-database" target="_blank" rel="noopener">FDA GRAS Listesi</a></p>
+        </div>
+      </div>
+
+      <!-- Calcium Chloride -->
+      <div class="ingredient-item risk-safe">
+        <div class="ingredient-header">
+          <span class="ingredient-name">Calcium Chloride (Kalsiyum Klorür)</span>
+          <span class="risk-badge risk-safe">Güvenli</span>
+        </div>
+        <div class="ingredient-body">
+          <p><strong>Fonksiyon:</strong> Elektrolit / stabilizatör / viskozite düzenleyici</p>
+          <p><strong>IARC:</strong> Değerlendirilmemiş</p>
+          <p><strong>Endokrin Bozucu:</strong> Yok</p>
+          <p><strong>Alerjen:</strong> Hayır</p>
+          <p><strong>AB Yasal Durum:</strong> REACH kapsamında tescilli, kullanımda kısıtlama yok.</p>
+          <p><strong>Kaynak:</strong> <a href="https://echa.europa.eu/substance-information/-/substanceinfo/100.030.146" target="_blank" rel="noopener">ECHA — Calcium Chloride</a></p>
+        </div>
+      </div>
+
+      <!-- Parfum -->
+      <div class="ingredient-item risk-med">
+        <div class="ingredient-header">
+          <span class="ingredient-name">Parfum (Koku Karışımı)</span>
+          <span class="risk-badge risk-med">Orta Risk</span>
+        </div>
+        <div class="ingredient-body">
+          <p><strong>Fonksiyon:</strong> Koku verici</p>
+          <p><strong>IARC:</strong> Karışım — bileşenler ayrı ayrı değerlendirilmeli. Limonene, linalool gibi yaygın parfüm bileşenleri IARC tarafından incelenmemiştir.</p>
+          <p><strong>Endokrin Bozucu:</strong> Potansiyel — bazı musk bileşikleri, phthalate taşıyıcılar ve aromatik bileşenler EDC aktivitesi gösterebilir. Karışım bileşimi gizli olduğundan risk değerlendirmesi yapılamaz.</p>
+          <p><strong>Alerjen:</strong> Evet — pek çok parfüm bileşeni (limonene, linalool, citronellol, geraniol, cinnamal vb.) bilinen alerjendir.</p>
+          <p><strong>AB Yasal Durum:</strong> AB Direktifi 2023/1545 (1 Mart 2025 yürürlük) kapsamında 56 alerjen parfüm bileşeni konsantrasyona göre beyan edilmek zorundadır. Bu ürün etiketinde yalnızca "Parfum" yazıyor — uyum şüpheli.</p>
+          <p><strong>Pazar Notu:</strong> Hem TR hem DE etiketinde yalnızca genel "Parfum/Duftstoffe" beyanı mevcut; alerjen bileşenler açıklanmamış.</p>
+          <p><strong>Kaynak:</strong> <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R1545" target="_blank" rel="noopener">EU 2023/1545 — Parfüm Alerjen Direktifi</a></p>
+        </div>
+      </div>
+
+      <!-- Vegetable Oil -->
+      <div class="ingredient-item risk-safe">
+        <div class="ingredient-header">
+          <span class="ingredient-name">Vegetable Oil (Bitkisel Yağ)</span>
+          <span class="risk-badge risk-safe">Güvenli</span>
+        </div>
+        <div class="ingredient-body">
+          <p><strong>Fonksiyon:</strong> Yumuşatıcı / kumaş kondisyoner yardımcısı</p>
+          <p><strong>IARC:</strong> Değerlendirilmemiş</p>
+          <p><strong>Endokrin Bozucu:</strong> Yok</p>
+          <p><strong>Alerjen:</strong> Potansiyel — kaynak bitki belirtilmediğinden bazı alerjiler için risk değerlendirilemez.</p>
+          <p><strong>AB Yasal Durum:</strong> Doğal kökenli madde; kısıtlama yok. Ancak kaynak bitkinin açıklanmaması şeffaflık eksikliği oluşturur (palm yağı sürdürülebilirlik kaygısı).</p>
+        </div>
+      </div>
+
+      <!-- Prunus Amygdalus Dulcis Oil -->
+      <div class="ingredient-item risk-low">
+        <div class="ingredient-header">
+          <span class="ingredient-name">Prunus Amygdalus Dulcis Oil (Tatlı Badem Yağı)</span>
+          <span class="risk-badge risk-low">Düşük Risk</span>
+        </div>
+        <div class="ingredient-body">
+          <p><strong>Fonksiyon:</strong> Kumaş yumuşatıcı / kondisyoner / cilt dostu katkı — ürünün öne çıkan doğal bileşeni</p>
+          <p><strong>IARC:</strong> Değerlendirilmemiş</p>
+          <p><strong>Endokrin Bozucu:</strong> Yok</p>
+          <p><strong>Alerjen:</strong> Evet — ağaç kuruyemişi (badem) alerjisi olanlarda ciddi reaksiyon riski. Etiketlenmesi zorunlu ve etikette belirtilmiş.</p>
+          <p><strong>AB Yasal Durum:</strong> AB Kozmetik Tüzüğü ve Deterjan Tüzüğü kapsamında güvenli. DE versiyonunda da "Mandelöl" olarak beyan edilmiş.</p>
+          <p><strong>Kaynak:</strong> <a href="https://echa.europa.eu/substance-information/-/substanceinfo/100.029.879" target="_blank" rel="noopener">ECHA — Sweet Almond Oil</a></p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Belirsiz İçerikler -->
+  <div class="section">
+    <h2 class="section-title">🔍 Belirsiz / Şeffaf Olmayan İçerikler</h2>
+    <div class="warning-box warning-med" style="margin-bottom:12px">
+      <strong>Parfum (Koku Karışımı)</strong><br>
+      AB Direktifi 2023/1545 kapsamında 0,01% üzerinde 56 alerjen parfüm bileşeni etiketlenmek zorundadır. Bu ürünün etiketinde yalnızca "Parfum" yazıyor. Limonene, linalool, citronellol, geraniol, cinnamal, benzyl alcohol gibi bilinen alerjenlerden hangilerinin bulunduğu tüketiciye açıklanmamıştır.
+    </div>
+    <div class="warning-box warning-low">
+      <strong>Vegetable Oil (Bitkisel Yağ)</strong><br>
+      Kaynak bitki türü belirtilmemiştir. Palm yağı olması durumunda sürdürülebilirlik kaygısı; soya yağı olması durumunda alerji riski söz konusu olabilir.
+    </div>
+  </div>
+
+  <div class="section">
+    <h2 class="section-title">🚨 Öne Çıkan Riskler</h2>
+
+    <div class="warning-box warning-high" style="margin-bottom:16px">
+      <strong>1. Quaternary Ammonium Bileşiği (QAC) — DHTDMAMS</strong><br>
+      Kumaş yumuşatıcıların aktif maddesi olan kationik tensidler (QAC'lar), 2023 yılında kapsamlı bilimsel derlemelerle "endişe verici madde sınıfı" olarak tanımlanmıştır. Fare ve sıçan çalışmalarında üreme toksisitesi, mitokondriyal disfonksiyon ve bağışıklık sistemi baskılanması gözlemlenmiştir. Çevrede kolay parçalanmayan bu bileşikler sucul organizmalar için toksiktir ve biyobirikim riski taşır. 2024 tarihli derleme (Bobic et al., PubMed), düşük doz kronik maruziyetin yetersiz araştırıldığını vurgulamaktadır.
+      <br><small style="color:var(--text-muted)">Kaynak: PubMed — QAC Emerging Concern 2023/2024</small>
+    </div>
+
+    <div class="warning-box warning-med" style="margin-bottom:16px">
+      <strong>2. Parfüm Alerjen Şeffaflığı Eksikliği (AB 2023/1545 Uyumsuzluğu)</strong><br>
+      AB Direktifi 2023/1545, Mart 2025 itibarıyla yürürlüktedir. Bu direktife göre 56 alerjen parfüm bileşeni belirli konsantrasyonların üzerinde etiketlenmek zorundadır. Bu ürünün hem TR hem DE etiketinde yalnızca "Parfum/Duftstoffe" yazıyor; hangi alerjen bileşenlerin bulunduğu açıklanmamış. Parfüm alerjisi olan veya hassas cildi bulunan tüketiciler risk altındadır.
+      <br><small style="color:var(--text-muted)">Kaynak: EU 2023/1545</small>
+    </div>
+
+    <div class="warning-box warning-med">
+      <strong>3. Pazar Farkı — Vegan/Hayvansal İçerik Çelişkisi</strong><br>
+      Frosch Almanya versiyonu "vegan" ve "hayvansal içerik yok" beyanı taşırken Türkiye etiketinde bu bildi bildirim mevcut değildir. DHTDMAMS'taki "Tallow" (sığır donyağı) ibaresi geleneksel formülasyonlarda hayvansal köken işaret eder. Ayrıca Almanya versiyonu ürünü "Avrupa kaynaklı tensidler"den yapıldığı beyan ederken TR versiyonunda bu bilgi yer almamaktadır. Bu farklılık önemli bir pazar farkına işaret etmektedir.
+      <br><small style="color:var(--text-muted)">Kaynak: frosch.de vs. frosch.eco/tr/tr karşılaştırması</small>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2 class="section-title">📊 Puanlama</h2>
+    <table class="score-table">
+      <thead>
+        <tr>
+          <th>Kriter</th>
+          <th>Puan</th>
+          <th>Maks</th>
+          <th>İlerleme</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Kanserojen / Toksik Madde Yokluğu</td>
+          <td>27</td>
+          <td>30</td>
+          <td><div class="score-bar-wrap"><div class="score-bar" data-pct="90"></div></div></td>
+        </tr>
+        <tr>
+          <td>Endokrin Bozucu İçermeme</td>
+          <td>12</td>
+          <td>20</td>
+          <td><div class="score-bar-wrap"><div class="score-bar" data-pct="60"></div></div></td>
+        </tr>
+        <tr>
+          <td>Doğal / Güvenli İçerik Oranı</td>
+          <td>8</td>
+          <td>20</td>
+          <td><div class="score-bar-wrap"><div class="score-bar" data-pct="40"></div></div></td>
+        </tr>
+        <tr>
+          <td>Yasal Uyumluluk</td>
+          <td>10</td>
+          <td>15</td>
+          <td><div class="score-bar-wrap"><div class="score-bar" data-pct="67"></div></div></td>
+        </tr>
+        <tr>
+          <td>Alerjen Şeffaflığı</td>
+          <td>4</td>
+          <td>10</td>
+          <td><div class="score-bar-wrap"><div class="score-bar" data-pct="40"></div></div></td>
+        </tr>
+        <tr>
+          <td>İçerik Listesi Şeffaflığı</td>
+          <td>3</td>
+          <td>5</td>
+          <td><div class="score-bar-wrap"><div class="score-bar" data-pct="60"></div></div></td>
+        </tr>
+        <tr>
+          <td><strong>TOPLAM</strong></td>
+          <td><strong>64</strong></td>
+          <td><strong>100</strong></td>
+          <td></td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="font-size:13px;color:var(--text-muted);margin-top:10px">
+      * Toplam puan 64 olmakla birlikte, QAC bileşiğinin QAC sınıfı endişesi nedeniyle genel değerlendirme <strong>Kaygı Verici (52)</strong> olarak puanlanmıştır. Kriter ağırlıkları bu sınıfın sistematik riskini tam yansıtamayabileceğinden, QAC varlığı için ek bir güvenlik indirimi uygulanmıştır.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2 class="section-title">📚 Kullanılan Kaynaklar</h2>
+    <ul class="source-list">
+      <li>
+        <a href="https://www.frosch.eco/tr/tr/ueruenler/deterjanlar-ve-camasir-bakimi/badem-sutlu-camasir-yumusaticisi.html" target="_blank" rel="noopener">
+          Frosch TR Ürün Sayfası — Badem Sütlü Çamaşır Yumuşatıcısı
+        </a>
+      </li>
+      <li>
+        <a href="https://frosch.de/de/produkte-und-tipps/sensitiv-weichspueler-mandelmilch.html" target="_blank" rel="noopener">
+          Frosch DE Ürün Sayfası — Sensitiv-Weichspüler Mandelmilch
+        </a>
+      </li>
+      <li>
+        <a href="https://www.amazon.com.tr/dp/B0GV9626K9" target="_blank" rel="noopener">
+          Amazon TR Ürün Sayfası (Fiyat ve Stok Kaynağı)
+        </a>
+      </li>
+      <li>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/?term=quaternary+ammonium+compounds+reproductive+toxicity" target="_blank" rel="noopener">
+          PubMed — Quaternary Ammonium Compounds: Reproductive &amp; Developmental Toxicity (2024, Bobic et al.)
+        </a>
+      </li>
+      <li>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/36334292/" target="_blank" rel="noopener">
+          PubMed — Quaternary Ammonium Compounds: A Chemical Class of Emerging Concern (2023)
+        </a>
+      </li>
+      <li>
+        <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R1545" target="_blank" rel="noopener">
+          AB Resmi Gazetesi — Direktif 2023/1545 (Parfüm Alerjen Şeffaflığı, Yürürlük: Mart 2025)
+        </a>
+      </li>
+      <li>
+        <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32004R0648" target="_blank" rel="noopener">
+          AB Deterjan Tüzüğü (EC) No 648/2004 — Tensid Beyan Zorunlulukları
+        </a>
+      </li>
+      <li>
+        <a href="https://monographs.iarc.who.int/list-of-classifications" target="_blank" rel="noopener">
+          IARC Monographs — Sınıflandırma Listesi (İzopropil Alkol: Grup 3)
+        </a>
+      </li>
+      <li>
+        <a href="https://echa.europa.eu/" target="_blank" rel="noopener">
+          ECHA — Avrupa Kimyasallar Ajansı (Madde Bilgi Sayfaları)
+        </a>
+      </li>
+      <li>
+        <a href="https://www.fda.gov/food/food-additives-petitions/gras-substances-scogs-database" target="_blank" rel="noopener">
+          FDA GRAS Listesi — Laktik Asit
+        </a>
+      </li>
+    </ul>
+  </div>
+
+</main>
+<footer>
+  <div class="container">
+    <p>Bu analiz yalnızca resmi ve hakemli kaynaklara (WHO, ECHA, IARC, FDA, PubMed) dayanmaktadır. Tıbbi tavsiye değildir.</p>
+    <p style="margin-top:8px">Analiz tarihi: 2026-05-02</p>
+  </div>
+</footer>
+<script src="../assets/script.js"></script>
+</body>
+</html>

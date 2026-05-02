@@ -1,0 +1,242 @@
+{
+  "slug": "frosch-zero-camasir-deterjan",
+  "name": "Frosch Zero Çamaşır Deterjanı",
+  "brand": "Frosch",
+  "brand_slug": "frosch",
+  "category": "camasir-deterjani",
+  "category_label": "Çamaşır Deterjanı",
+  "score": 78,
+  "result": "acceptable",
+  "result_label": "Kabul Edilebilir",
+  "result_emoji": "🟡",
+  "top_issue": "Enzim kaynaklı mesleki alerji riski mevcuttur; parfüm ve koruyucu içermemesi güçlü bir artıdır.",
+  "perfume_transparency": "none",
+  "animal_content": "yok",
+  "ingredient_list_status": "kismi",
+  "market": "tr",
+  "market_warning": true,
+  "buy_url": "https://www.amazon.com.tr/dp/B08219LCHB",
+  "buy_site": "Amazon TR",
+  "price": "₺476",
+  "in_stock": true,
+  "price_updated": "2026-05-02",
+  "image": "images/frosch-zero-camasir-deterjan.jpg",
+  "analysis_date": "2026-05-02",
+  "ingredients": [
+    {
+      "name": "Non-iyonik Yüzey Aktif Maddeler (%5-15)",
+      "function": "Yüzey aktif madde (tensid) — kir ve yağ giderim, köpük oluşumu",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Düşük — nonilfenoletoksilat bazlı türevler (NPEO) potansiyel endokrin bozucu olup AB'de kısıtlanmıştır; Frosch'un biyobazlı alkol etoksilat kullandığı belirtilmektedir",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü (EC) No 648/2004 kapsamında etiket beyanı zorunlu; biyobozunur olması şart",
+      "risk_level": "low",
+      "market_note": "AB Tüzüğü etoksilatların biyobozunurluğunu zorunlu kılar; NPEO türevleri AB'de kısıtlıdır (REACH Ek XVII)",
+      "source_name": "PubMed — nonionic surfactants aquatic toxicity",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/?term=nonionic+surfactants+alcohol+ethoxylates+environmental+safety"
+    },
+    {
+      "name": "Sabun (Soap)",
+      "function": "Anyonik yüzey aktif madde — biyobazlı, yağ asidi tuzları; kir giderimi",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü kapsamında; tam biyobozunur, doğal kökenli",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "PubMed — soap anionic surfactant skin",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/?term=soap+anionic+surfactant+skin+irritation+biodegradation"
+    },
+    {
+      "name": "Anyonik Yüzey Aktif Maddeler (<%5)",
+      "function": "Yüzey aktif madde — kir giderimi, yıkama performansı artırımı",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "Düşük — LAS (lineer alkilbenzensülfonat) türevleri için çevresel endokrin etkisi çalışmalarda belgelenmiştir",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü kapsamında etiket beyanı zorunlu; biyobozunur olması şart",
+      "risk_level": "low",
+      "market_note": "LAS türevleri için PubMed'de balıklarda fizyolojik/endokrin bozucu etkiler raporlanmıştır; düşük konsantrasyonda (<5%) kullanım riski azaltır",
+      "source_name": "PubMed — LAS endocrine disruption",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/?term=linear+alkylbenzene+sulfonate+LAS+endocrine+disruption"
+    },
+    {
+      "name": "Proteaz (Protease)",
+      "function": "Enzim — protein lekelerini (kan, et, süt) parçalar",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": true,
+      "legal_status": "AB Deterjan Tüzüğü kapsamında; mesleki maruziyette alerjen olarak bilinir, kapsüllenmiş formda ürüne eklenir",
+      "risk_level": "low",
+      "market_note": "Tüketici kullanımında düşük risk; mesleki maruziyette (fabrika, tekstil işçileri) IgE aracılı sensitizasyon ve astım riski belgelenmiştir",
+      "source_name": "PubMed — protease amylase enzyme detergent allergy",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/?term=protease+amylase+enzyme+detergent+allergy"
+    },
+    {
+      "name": "Amilaz (Amylase)",
+      "function": "Enzim — nişasta bazlı lekeleri (unlu mamul, sos) parçalar",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": true,
+      "legal_status": "AB Deterjan Tüzüğü kapsamında; tüketici ürünlerinde güvenli kullanım için kapsüllenmiş form tercih edilir",
+      "risk_level": "low",
+      "market_note": "Mesleki maruziyette allergik sensitizasyon riski; tüketici kullanımında 2004 yılı çalışması sensitizasyon saptamamıştır",
+      "source_name": "PubMed — protease amylase enzyme detergent allergy",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/?term=protease+amylase+enzyme+detergent+allergy"
+    },
+    {
+      "name": "Pektat Liyaz (Pectate Lyase)",
+      "function": "Enzim — meyve ve sebze bazlı pektin lekelerini parçalar",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü kapsamında; biyoteknolojik enzim, güvenli profil",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/?term=pectate+lyase+detergent+enzyme"
+    },
+    {
+      "name": "Selülaz (Cellulase)",
+      "function": "Enzim — pamuklu kumaşların yenilenmiş görünümünü sağlar, tüylenmeyi azaltır",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü kapsamında",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/?term=cellulase+detergent+enzyme+safety"
+    },
+    {
+      "name": "Mananaz (Mannanase)",
+      "function": "Enzim — bitkisel zamk ve sakız bazlı lekeleri (ice cream, chocolate) parçalar",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü kapsamında",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/?term=mannanase+laundry+enzyme+safety"
+    },
+    {
+      "name": "Üre (Urea)",
+      "function": "Kumaş yumuşatıcı ve nemlendirici — doğal kökenli, keratolotik ajan",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "GRAS (Generally Recognized as Safe); gıda katkısı ve kozmetik kullanımı FDA onaylı; AB'de kısıtlama yok",
+      "risk_level": "safe",
+      "market_note": "Dermatolojik çalışmalar ürenin cilt bariyerini iyileştirdiğini ve atopik dermatit belirtilerini azalttığını göstermektedir",
+      "source_name": "PubMed — urea skin moisturizing dermatology",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/?term=urea+skin+moisturizing+safety+dermatology"
+    }
+  ],
+  "opaque_ingredients": [
+    {
+      "name": "Non-iyonik Yüzey Aktif Madde kimyasal kimliği",
+      "note": "Etiket yalnızca 'non-ionic surfactants' yüzde aralığını açıklar; alkol etoksilat mı, alkil poliglukozit mi (APG) olduğu belirtilmemiştir. APG biyobazlı ve güvenli; NPEO ise AB'de kısıtlıdır."
+    },
+    {
+      "name": "Anyonik Yüzey Aktif Madde kimyasal kimliği",
+      "note": "Etiket yalnızca '<%5 anionic surfactants' yazar; bu LAS mı, SLES mi, sabun mı olduğu bilinmemektedir. Sabun ayrıca listelenmekte olup anyonik pay muhtemelen küçük."
+    }
+  ],
+  "key_risks": [
+    {
+      "title": "Enzim Kaynaklı Mesleki Alerji Riski",
+      "severity": "low",
+      "detail": "Proteaz ve amilaz içeren deterjanlar, üretim ve profesyonel temizlik işçilerinde mesleki astım ve IgE aracılı sensitizasyona yol açabilir. Tüketici kullanımında bu risk, kapsüllenmiş enzim formülasyonu sayesinde son derece düşüktür. PubMed'de belgelenmiştir."
+    },
+    {
+      "title": "Yüzey Aktif Madde Kimliğinin Belirsizliği (Etiket Şeffaflığı Eksikliği)",
+      "severity": "low",
+      "detail": "AB Deterjan Tüzüğü (EC) No 648/2004 non-iyonik ve anyonik tensidlerin yüzde aralığının beyan edilmesini zorunlu kılar; ancak kimyasal kimliğin açık açıklanması tüm üreticilerde standart değildir. Frosch marka imajına rağmen spesifik tensid kimliği netleştirilmemiştir."
+    },
+    {
+      "title": "Pazar Farkı Uyarısı: TR Sitesinde Çamaşır Kategorisi Yok",
+      "severity": "low",
+      "detail": "Frosch Türkiye web sitesi (frosch.eco/tr/tr) çamaşır deterjanı kategorisini içermemektedir. Ürün Amazon TR üzerinden satılmakta, ancak marka sitesinde bilgi bulunmamaktadır. İçerik bilgisi Amazon ürün sayfasındaki AB formatı etiketten elde edilmiştir."
+    }
+  ],
+  "frosch_zero_claim": {
+    "title": "Frosch Zero İddiası Ne Anlama Geliyor?",
+    "detail": "Frosch Zero serisi 'sıfır parfüm, sıfır boya (renklendirici), sıfır koruyucu madde' prensibini benimser. Amazon ürün sayfası bunu doğrulamaktadır: 'parfüm, boya ve koruyucu içermeyen formül'. Frosch'un ana şirketi Werner & Mertz, 'Cradle to Cradle' (C2C) sertifikasyonuna sahip olduğunu belirtmektedir. Ancak Amazon TR ürün sayfasında ve Frosch TR sitesinde resmi sertifika bağlantısı bulunamamıştır.",
+    "removed_substances": ["parfüm / koku maddesi", "sentetik boya / renklendirici", "koruyucu maddeler (preservative)", "optik parlatıcı (beyan edilmemekte)", "fosfat (beyan edilmemekte)"],
+    "certifications_found": ["Cradle to Cradle (Werner & Mertz markası için, ürün bazlı doğrulanamamıştır)", "Vegan formül (Amazon TR beyanı)", "Mikroplastik içermez (Amazon TR beyanı)", "Dermatolojik olarak test edilmiş (Amazon TR beyanı)"]
+  },
+  "scoring": {
+    "carcinogen": {
+      "score": 28,
+      "max": 30,
+      "note": "Bilinen kanserojen madde içermiyor. IARC değerlendirmesi olmayan maddeler kullanılıyor. 1,4-dioksan (SLES kontaminantı) riski, anyonik tensid kimliği belirsiz olduğundan 2 puan düşürüldü."
+    },
+    "edc": {
+      "score": 15,
+      "max": 20,
+      "note": "Parfüm, paraben ve ftalat içermiyor — olumlu. Non-iyonik tensid kimliği belirsiz; NPEO türevleri AB'de kısıtlı endokrin bozucu. Anyonik tensid kimliği de belirsiz."
+    },
+    "natural_ratio": {
+      "score": 16,
+      "max": 20,
+      "note": "Sabun biyobazlı, üre doğal kökenli, enzimler biyoteknolojik. Non-iyonik ve anyonik tensidler petrokimyasal kaynaklı olabilir."
+    },
+    "legal": {
+      "score": 14,
+      "max": 15,
+      "note": "AB Deterjan Tüzüğü (EC) No 648/2004 gerekliliklerine uygun etiketleme yapılıyor. Tensid yüzde aralıkları beyan edilmiş. Kimyasal kimlik eksikliği tam şeffaflık sağlanamamasına yol açıyor."
+    },
+    "allergen_transparency": {
+      "score": 9,
+      "max": 10,
+      "note": "Parfüm içermediği açıkça belirtilmiş — büyük avantaj. Enzim alerjenitesi belirtilmemiş (kapsüllenmiş kullanım bekleniyor)."
+    },
+    "ingredient_transparency": {
+      "score": 3,
+      "max": 5,
+      "note": "AB standart format kullanılmış (yüzde aralıkları + fonksiyon grupları). Ancak kimyasal isimler belirtilmemiş; Türkiye web sitesinde ürün hiç yer almıyor."
+    }
+  },
+  "sources": [
+    {
+      "name": "Amazon TR — Frosch Zero Çamaşır Deterjanı Ürün Sayfası",
+      "url": "https://www.amazon.com.tr/dp/B08219LCHB"
+    },
+    {
+      "name": "PubMed — Non-iyonik yüzey aktif madde akuatik toksisite",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=nonionic+surfactants+alcohol+ethoxylates+environmental+safety"
+    },
+    {
+      "name": "PubMed — LAS ve endokrin bozucu etki",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=linear+alkylbenzene+sulfonate+LAS+endocrine+disruption"
+    },
+    {
+      "name": "PubMed — Deterjan enzimleri (proteaz, amilaz) alerji",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=protease+amylase+enzyme+detergent+allergy"
+    },
+    {
+      "name": "PubMed — Üre dermatolojik güvenlik",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=urea+skin+moisturizing+safety+dermatology"
+    },
+    {
+      "name": "PubMed — Deterjan parfüm alerjisi ve sensitizasyon",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=fragrance+allergy+detergent+sensitization"
+    },
+    {
+      "name": "PubMed — Sabun ve anyonik yüzey aktif maddeler cilt irritasyonu",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=soap+anionic+surfactant+skin+irritation+biodegradation"
+    },
+    {
+      "name": "PubMed — SLES güvenlik değerlendirmesi",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=sodium+laureth+sulfate+toxicity+safety"
+    },
+    {
+      "name": "AB Deterjan Tüzüğü (EC) No 648/2004",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32004R0648"
+    },
+    {
+      "name": "Frosch TR resmi sitesi",
+      "url": "https://www.frosch.eco/tr/tr/"
+    }
+  ]
+}

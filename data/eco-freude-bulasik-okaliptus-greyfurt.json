@@ -1,0 +1,233 @@
+{
+  "slug": "eco-freude-bulasik-okaliptus-greyfurt",
+  "name": "Eco Freude Bulaşık Deterjanı Okaliptus & Greyfurt",
+  "brand": "Eco Freude",
+  "brand_slug": "eco-freude",
+  "category": "bulasik-deterjani",
+  "category_label": "Sıvı El Bulaşık Deterjanı",
+  "score": 72,
+  "result": "acceptable",
+  "result_label": "Kabul Edilebilir",
+  "result_emoji": "🟡",
+  "top_issue": "Limonene ve Linalool içeren greyfurt/okaliptüs esansiyel yağları AB alerjen listesinde (EU 2023/1545); rinse-off üründe >0.01% eşiğinde etiketleme zorunluluğu var. Formülasyon tam INCI listesi kamuya açık değil.",
+  "perfume_transparency": "unclear",
+  "animal_content": "yok",
+  "ingredient_list_status": "kismi",
+  "market": "de",
+  "market_warning": true,
+  "buy_url": "https://www.rossmann.com.tr/eco-freude-bulasik-deterjani-okaliptus-greyfurt-500-ml-p-sr21050026",
+  "buy_site": "Rossmann TR",
+  "price": "₺165",
+  "in_stock": true,
+  "price_updated": "2026-05-02",
+  "image": "images/eco-freude-bulasik-okaliptus-greyfurt.jpg",
+  "analysis_date": "2026-05-02",
+  "ingredients": [
+    {
+      "name": "Aqua (Su)",
+      "function": "Çözücü / taşıyıcı baz",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü (EC) 648/2004 kapsamında serbestçe kullanılabilir",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "ECHA",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.028.902"
+    },
+    {
+      "name": "Anionic Surfactant (Anyonik Tensid) — %5–15",
+      "function": "Yüzey aktif madde / yağ çözücü temizleyici. Muhtemelen Sodium Coco-Sulfate veya Sodium Lauryl Sulfate (Blauer Engel/Ecocert kriterleri doğrultusunda biyobozunur bitki kaynaklı olması gerekir).",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok — Blauer Engel DE-UZ 194 kriterleri uyarınca EDC içeren tensidler yasak",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü (EC) 648/2004 Ek III/IV kapsamında beyan zorunluluğu var. Blauer Engel DE-UZ 194: biyolojik olarak kolay parçalanabilir olması ve en az %50 yenilenebilir hammaddeden üretilmesi zorunlu.",
+      "risk_level": "low",
+      "market_note": "Tam INCI adı (örn. Sodium Coco-Sulfate) Rossmann TR veya DE sayfasında kamuya açıklanmamış; yalnızca konsantrasyon aralığı beyan edilmektedir.",
+      "source_name": "Blauer Engel DE-UZ 194",
+      "source_url": "https://www.blauer-engel.de/de/produktwelt/handgeschirrspuelmittel-und-reiniger-fuer-harte-oberflaechen"
+    },
+    {
+      "name": "Amphoteric Surfactant (Amfoter Tensid) — <%5",
+      "function": "Köpük arttırıcı / ikincil yüzey aktif madde. Muhtemelen Cocamidopropyl Betaine (CAPB) — Ecocert/Blauer Engel onaylı en yaygın amfoter tensid.",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": true,
+      "legal_status": "REACH tescilli. Saf CAPB güvenli; üretim kaynaklı amidoamine/DMAPA safsızlıkları kontakt alerjen olabilir. CIR 2014: güvenli, formüle edilmiş ürünlerde hassaslaştırıcı değil.",
+      "risk_level": "low",
+      "market_note": "CAPB varsayımsal; tam INCI açıklanmamış.",
+      "source_name": "PubMed — Cocamidopropyl betaine safety 2024",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11187029/"
+    },
+    {
+      "name": "Aqua, Sodium Chloride (Sodyum Klorür)",
+      "function": "Viskozite düzenleyici / kıvam artırıcı. Tuz bazlı doğal kıvam düzenleyici.",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü kapsamında beyan yükümlülüğü yok; GRAS (genel olarak güvenli kabul edilen)",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "ECHA",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.028.726"
+    },
+    {
+      "name": "Lactic Acid (Laktik Asit)",
+      "function": "pH düzenleyici / asitleyici. Doğal fermantasyon kökenli.",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Gıda ve Kozmetik mevzuatında güvenli; REACH tescilli",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "ECHA",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.005.628"
+    },
+    {
+      "name": "Citrus Paradisi (Grapefruit) Peel Oil / Greyfurt Kabuğu Uçucu Yağı",
+      "function": "Koku verici / doğal esans. d-Limonene bakımından zengin (%40–60 oranında).",
+      "iarc_group": "d-Limonene: IARC Grup 3 (insanda kanserojen olarak sınıflandırılamaz — hayvan modelindeki etki insanlara uyarlanamaz, IARC Vol. 73, 1999)",
+      "edc": "bilinen EDC etkisi yok",
+      "allergen": true,
+      "legal_status": "Limonene: AB Kozmetik Tüzüğü Ek III'te zorunlu beyan alerjen (eski liste, 26 madde). EU 2023/1545 ile genişletilen 82 maddelik listede de yer alıyor. Rinse-off üründe >0.01% konsantrasyonda etiketlenmesi zorunlu (uygulama: Temmuz 2026). Greyfurt kabuğu yağı EU 2023/1545 kapsamında doğrudan listede bulunmakta.",
+      "risk_level": "low",
+      "market_note": "DE ürününde AB mevzuatı gereği limonene etikette beyan edilmiş olabilir; TR versiyonunda INCI listesi yayımlanmadığından kontrol edilememektedir.",
+      "source_name": "IARC Monograph Vol. 73 / EUR-Lex EU 2023/1545",
+      "source_url": "https://www.inchem.org/documents/iarc/vol73/73-11.html"
+    },
+    {
+      "name": "Eucalyptus Globulus Leaf Oil / Okaliptüs Yaprağı Uçucu Yağı",
+      "function": "Koku verici / antibakteriyal yardımcı. Ana bileşeni 1,8-Cineol (%60–80); limonene ve linalool da içerir.",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "bilinen EDC etkisi yok",
+      "allergen": true,
+      "legal_status": "EU 2023/1545 kapsamında zorunlu alerjen listesinde yer alıyor. Rinse-off üründe >0.01% eşiğini aşarsa etiketlenmesi zorunlu (uygulama: Temmuz 2026). IFRA 49. Baskı: ürün formülasyonunda maks. %0.58 kullanım sınırı.",
+      "risk_level": "low",
+      "market_note": "Okaliptüs yağı bebek/küçük çocuklar için temas yoluyla risk taşıyabilir (nörotoksisite — oral/inhalasyon yoluyla, ciltle temasla ihtilafsız). Bulaşık deterjanı normal kullanımda risk düşük.",
+      "source_name": "CIR Safety Assessment 2023 / IFRA / EU 2023/1545",
+      "source_url": "https://journals.sagepub.com/doi/full/10.1177/10915818231164354"
+    },
+    {
+      "name": "Duftstoffe / Parfüm (Fragrance)",
+      "function": "Koku karışımı. Greyfurt ve okaliptüs esansiyel yağlarının yanı sıra ek koku bileşenleri içerebilir.",
+      "iarc_group": "Karışım — bireysel bileşenler değerlendirilmemiş",
+      "edc": "potansiyel — bazı parfüm bileşenleri şüpheli EDC; ancak Ecocert/Blauer Engel onaylı formüllerde bilinen EDC içeren sentetik misk yasaktır",
+      "allergen": true,
+      "legal_status": "AB Kozmetik Tüzüğü kapsamında 'Parfum' veya 'Fragrance' olarak etiketlenebilir. EU 2023/1545 uyarınca alerjen bileşenlerin eşik üzerinde ayrıca beyanı zorunlu (Temmuz 2026 geçiş). Blauer Engel DE-UZ 194: Annex II listesindeki yasaklı parfüm maddeleri kullanılamaz.",
+      "risk_level": "med",
+      "market_note": "Doğal esansiyel yağ bazlı olduğu iddia edilse de parfüm karışımının tam bileşimi kamuya açıklanmamıştır. Alerjen şeffaflığı eksik.",
+      "source_name": "EU 2023/1545 / Blauer Engel DE-UZ 194",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng"
+    }
+  ],
+  "opaque_ingredients": [
+    {
+      "name": "Anyonik Tensid (%5–15)",
+      "concern": "Tam INCI adı açıklanmamış. Sodium Coco-Sulfate, Sodium Lauryl Sulfate, Lauryl Glucoside veya Decyl Glucoside olabilir. Güvenlik profili tensid tipine göre değişir."
+    },
+    {
+      "name": "Amfoter Tensid (<%5)",
+      "concern": "Tam INCI adı açıklanmamış. Muhtemelen Cocamidopropyl Betaine — impürite düzeyi ve hassaslaştırma riski belirsiz."
+    },
+    {
+      "name": "Parfüm / Fragrance",
+      "concern": "Greyfurt ve okaliptüs esansiyel yağı dışında ek koku bileşenleri içerebilir. Limonene, Linalool gibi AB alerjenlerinin konsantrasyon düzeyi açıklanmamış."
+    }
+  ],
+  "key_risks": [
+    {
+      "title": "Alerjen Esansiyel Yağlar — Limonene & Linalool",
+      "detail": "Greyfurt kabuğu yağı ve okaliptüs yağı, AB alerjen listesindeki Limonene ve Linalool bileşenlerini içerir. EU 2023/1545 uyarınca bu maddeler rinse-off ürünlerde %0.01 üzerinde ise etikette ayrıca beyan edilmesi gerekmektedir. TR versiyonunda bu beyanın yapılıp yapılmadığı doğrulanamamıştır."
+    },
+    {
+      "title": "Tam INCI Listesi Kamuya Açık Değil",
+      "detail": "Hem Rossmann TR hem DE ürün sayfaları 'Duftstoffe', '%5–15 anyonik tensid', '<%5 amfoter tensid' gibi kategori bazlı beyanlar yapıyor. Tam INCI isimleri yayımlanmıyor. Bu durum AB Deterjan Tüzüğü (EC) 648/2004 Madde 11 şeffaflık yükümlülüğü açısından eksiklik oluşturmaktadır."
+    },
+    {
+      "title": "Pazar Uyarısı: DE/TR Formül Farkı Doğrulanamadı",
+      "detail": "Eco Freude Almanya kökenli bir Rossmann özel markasıdır. TR versiyonunun DE ile aynı formülü taşıyıp taşımadığı üretici tarafından açıklanmamıştır. DE versiyonu AB mevzuatına tabi iken TR versiyonu aynı standartları karşılamak zorunda değildir."
+    }
+  ],
+  "scoring": {
+    "carcinogen": {
+      "score": 28,
+      "max": 30,
+      "note": "d-Limonene IARC Grup 3 (sınıflandırılamaz, insanlarda risk kanıtı yok). Diğer bileşenler kanserojen sınıfında değil. -2 puan (limonene Grup 3)."
+    },
+    "edc": {
+      "score": 17,
+      "max": 20,
+      "note": "Blauer Engel/Ecocert kriterleri bilinen EDC içeren tensidleri yasak kılıyor. Parfüm bileşenleri bilinmiyor. -3 puan (parfüm belirsizliği)."
+    },
+    "natural_ratio": {
+      "score": 14,
+      "max": 20,
+      "note": "Üretici '100% doğal kökenli içerik' iddiasında bulunuyor; Ecocert ve EU Ecolabel sertifikalı. Ancak tam INCI listesi doğrulanamadı. -6 puan (doğrulanamayan iddialar)."
+    },
+    "legal": {
+      "score": 8,
+      "max": 15,
+      "note": "Blauer Engel, EU Ecolabel, Ecocert sertifikaları yasal uyum açısından güçlü sinyal. Ancak EU 2023/1545 alerjen beyan zorunluluğu Temmuz 2026'da yürürlüğe girecek; TR etiketi denetlenemedi. -7 puan (alerjen beyanı eksikliği riski, pazar muafiyeti)."
+    },
+    "allergen_transparency": {
+      "score": 3,
+      "max": 10,
+      "note": "Limonene ve Linalool içeren esansiyel yağlar mevcut ancak konsantrasyonları açıklanmamış. Tam alerjen beyanı yok. -7 puan."
+    },
+    "ingredient_transparency": {
+      "score": 2,
+      "max": 5,
+      "note": "Tensid sınıfları beyan edilmiş ancak INCI isimleri açıklanmamış. -3 puan."
+    }
+  },
+  "sources": [
+    {
+      "name": "Rossmann TR Ürün Sayfası",
+      "url": "https://www.rossmann.com.tr/eco-freude-bulasik-deterjani-okaliptus-greyfurt-500-ml-p-sr21050026"
+    },
+    {
+      "name": "Rossmann DE Ürün Sayfası",
+      "url": "https://www.rossmann.de/de/haushalt-eco-freude-spuelmittel-grapefruit-eukalyptus/p/4305615834719"
+    },
+    {
+      "name": "Blauer Engel — eco Freude Spülmittel Grapefruit Eukalyptus",
+      "url": "https://www.blauer-engel.de/de/produkte/eco-freude-spuelmittel-grapefruit-eukalyptus"
+    },
+    {
+      "name": "Blauer Engel DE-UZ 194 Kriterien (Handgeschirrspülmittel)",
+      "url": "https://www.blauer-engel.de/de/produktwelt/handgeschirrspuelmittel-und-reiniger-fuer-harte-oberflaechen"
+    },
+    {
+      "name": "EU Regülasyon 2023/1545 — Alerjen Listesi",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1545/oj/eng"
+    },
+    {
+      "name": "IARC Monograph Vol. 73 — d-Limonene (Grup 3)",
+      "url": "https://www.inchem.org/documents/iarc/vol73/73-11.html"
+    },
+    {
+      "name": "CIR Safety Assessment — Decyl Glucoside ve Alkil Glukozitler (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24174472/"
+    },
+    {
+      "name": "PubMed — Cocamidopropyl Betaine Güvenlik Değerlendirmesi 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11187029/"
+    },
+    {
+      "name": "CIR — Eucalyptus globulus Güvenlik Değerlendirmesi 2023",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/10915818231164354"
+    },
+    {
+      "name": "ECHA — Lactic Acid",
+      "url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.005.628"
+    },
+    {
+      "name": "AB Deterjan Tüzüğü (EC) No 648/2004",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0648"
+    },
+    {
+      "name": "EWG — Sodium Coco-Sulfate",
+      "url": "https://www.ewg.org/cleaners/substances/5530-SODIUMCOCOSULFATE/"
+    }
+  ]
+}

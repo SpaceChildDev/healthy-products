@@ -1,0 +1,155 @@
+{
+  "slug": "u-green-clean-sensitive-yumusatici",
+  "name": "U Green Clean Sensitive Parfümsüz Bitkisel Yumuşatıcı",
+  "brand": "U Green Clean",
+  "brand_slug": "u-green-clean",
+  "category": "camasir-yumusaticisi",
+  "category_label": "Çamaşır Yumuşatıcısı",
+  "score": 95,
+  "result": "safe",
+  "result_label": "Güvenli",
+  "result_emoji": "🟢",
+  "top_issue": "Sitrik asit yüksek konsantrasyonda göz ve solunum irritanı olabilir; ancak kullanım koşullarında risk ihmal edilebilir düzeydedir.",
+  "perfume_transparency": "none",
+  "animal_content": "yok",
+  "ingredient_list_status": "kismi",
+  "market": "tr",
+  "market_warning": true,
+  "buy_url": "https://www.amazon.com.tr/dp/B08N6HQXTD",
+  "buy_site": "Amazon TR",
+  "price": "₺295",
+  "in_stock": true,
+  "price_updated": "2026-05-02",
+  "image": "images/u-green-clean-sensitive-yumusatici.jpg",
+  "analysis_date": "2026-05-02",
+  "ingredients": [
+    {
+      "name": "Aqua (Su)",
+      "function": "Çözücü / taşıyıcı baz",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü (EC 648/2004) kapsamında açıklama zorunluluğu yok; herhangi bir kısıtlama bulunmuyor",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "ECHA — Substance Registry",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.028.902"
+    },
+    {
+      "name": "Citric Acid (Sitrik Asit) — Organik, %5-15",
+      "function": "pH düzenleyici / çamaşır liflerini yumuşatıcı şelant; kireç giderici",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü (EC 648/2004) kapsamında serbestçe kullanılabilir; biyolojik olarak parçalanabilir; etiket bildirimi ≥%10 konsantrasyonda zorunlu — ürün bu eşiği karşılıyor",
+      "risk_level": "low",
+      "market_note": "Yüksek konsantrasyonda (saf hâlde) CLP'ye göre Göz İritan Kategori 2 (H319) ve STOT SE 3 (H335) sınıflandırması var; ürün içindeki seyreltilmiş formda risk ihmal edilebilir düzeydedir.",
+      "source_name": "ECHA — Citric Acid Substance Information",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.000.973"
+    },
+    {
+      "name": "Alkyl Polyglucoside / APG (Şeker Sürfaktanı — Bitkisel Noniyon) — <%5",
+      "function": "Yüzey aktif madde (sürfaktan); çamaşır liflerinden statik elektriği giderme, yumuşatma",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "AB Deterjan Tüzüğü (EC 648/2004) uyumlu; hızla biyolojik olarak parçalanır; ECHA kayıt dosyasında herhangi bir kısıtlama veya uyarı yok; AB Ecolabel ve Nordic Swan tarafından tercih edilen yeşil sürfaktan sınıfında",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "ECHA — Alkyl Polyglucoside Substance Information",
+      "source_url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.128.345"
+    },
+    {
+      "name": "Xanthan Gum (Ksantan Gum)",
+      "function": "Koyulaştırıcı / reoloji düzenleyici; formülün viskozitesini stabilize eder",
+      "iarc_group": "IARC tarafından değerlendirilmemiş",
+      "edc": "yok",
+      "allergen": false,
+      "legal_status": "Gıda katkı maddesi olarak E415 kodu ile AB'de onaylı; EFSA 2017 ve 2023 yeniden değerlendirmelerinde güvenli bulundu; deterjan formülasyonunda herhangi bir kısıtlama yok",
+      "risk_level": "safe",
+      "market_note": "",
+      "source_name": "EFSA — Re-evaluation of Xanthan Gum (E415) as a food additive (PubMed PMC7009887)",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32625570/"
+    }
+  ],
+  "opaque_ingredients": [],
+  "key_risks": [
+    "Sitrik asit, ham/konsantre formda göz irritanı (H319) ve solunum irritanı (H335) olarak sınıflandırılmaktadır; ancak seyreltilmiş son ürün formunda bu risk pratikte önemsizdir.",
+    "ECOGARANTIE sertifikası Belçika merkezli Certisys tarafından verilmekte olup bir AB/Avrupa sertifikasıdır. Türkiye AB'ye üye olmadığından, bu sertifika Türkiye pazarında yasal bir zorunluluk doğurmaz; markanın gönüllü olarak sertifika standartlarına uyduğuna dair bağımsız denetim söz konusudur.",
+    "İçerik listesindeki yüzdeler tam değil, aralık olarak belirtilmiştir (%5-15 ve <%5); bu AB Deterjan Tüzüğü'nün asgari gereklilikleriyle uyumludur."
+  ],
+  "scoring": {
+    "carcinogen": {
+      "score": 28,
+      "max": 30,
+      "note": "Hiçbir bileşen IARC tarafından kanserojen olarak sınıflandırılmamış. Sitrik asit yüksek konsantrasyonda irritan etkili olduğundan 2 puan kırılmıştır."
+    },
+    "edc": {
+      "score": 20,
+      "max": 20,
+      "note": "Hiçbir bileşen bilinen veya şüpheli endokrin bozucu listesinde yer almıyor. APG'nin üreme/gelişim toksisitesi araştırmaları olumsuz sonuç vermiş (endokrin etkisi saptanmamış)."
+    },
+    "natural_ratio": {
+      "score": 19,
+      "max": 20,
+      "note": "Tüm bileşenler bitkisel veya doğal kökenli: organik sitrik asit, şeker türevi sürfaktan, mikrobiyal fermantasyon ürünü ksantan gum ve su. 1 puan kesin yüzde bilgisi verilmemesinden kesilmiştir."
+    },
+    "legal": {
+      "score": 14,
+      "max": 15,
+      "note": "ECOGARANTIE sertifikası ve AB Deterjan Tüzüğü uyumu mevcut. Türkiye'de AB regülasyonu doğrudan bağlayıcı olmadığından 1 puan eksilmiştir."
+    },
+    "allergen_transparency": {
+      "score": 10,
+      "max": 10,
+      "note": "Parfüm yok, boya yok, bilinen alerjen yok. IFRA/AB alerjen listesindeki hiçbir madde içerikte yer almıyor. Hassas ciltler için açıkça tasarlanmış formül."
+    },
+    "ingredient_transparency": {
+      "score": 4,
+      "max": 5,
+      "note": "İçerik listesi kısa ve okunabilir, ancak su için kesin oran verilmemiş; yüzdeler aralık olarak sunulmuş."
+    }
+  },
+  "sources": [
+    {
+      "name": "ECHA — Citric Acid Substance Information",
+      "url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.000.973"
+    },
+    {
+      "name": "ECHA — Alkyl Polyglucoside (APG) Substance Information",
+      "url": "https://echa.europa.eu/substance-information/-/substanceinfo/100.128.345"
+    },
+    {
+      "name": "EFSA / PubMed — Re-evaluation of Xanthan Gum E415 (2017)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32625570/"
+    },
+    {
+      "name": "EFSA / PubMed — Xanthan Gum E415 infant follow-up (2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37151988/"
+    },
+    {
+      "name": "ECHA — Citric Acid Registration Dossier",
+      "url": "https://echa.europa.eu/registration-dossier/-/registered-dossier/15451"
+    },
+    {
+      "name": "EUR-Lex — AB Deterjan Tüzüğü EC 648/2004",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32004R0648"
+    },
+    {
+      "name": "IARC Monographs — Sınıflandırma Listesi",
+      "url": "https://monographs.iarc.who.int/list-of-classifications/"
+    },
+    {
+      "name": "Certisys — ECOGARANTIE Sertifikası",
+      "url": "https://www.certisys.eu/en/labels-and-certifications/biogarantie-ecogarantie/"
+    },
+    {
+      "name": "U Green Clean — Resmi Site",
+      "url": "https://www.ugreenclean.com/"
+    },
+    {
+      "name": "Amazon TR — Ürün Sayfası",
+      "url": "https://www.amazon.com.tr/dp/B08N6HQXTD"
+    }
+  ]
+}

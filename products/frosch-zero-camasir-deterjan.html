@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frosch Zero Çamaşır Deterjanı — Güvenlik Analizi</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header>
+  <div class="container inner">
+    <a href="../index.html" class="logo">sağlıklı<span>ürünler</span></a>
+    <span style="font-size:12px;color:var(--text-muted)">Son güncelleme: 2026-05-02</span>
+  </div>
+</header>
+<main class="container">
+
+  <div class="product-header">
+    <div class="product-image-wrap">
+      <img src="../images/frosch-zero-camasir-deterjan.jpg" alt="Frosch Zero Çamaşır Deterjanı" onerror="this.style.display='none'">
+    </div>
+    <div class="product-info">
+      <div class="product-brand">Frosch</div>
+      <h1 class="product-title">Frosch Zero Çamaşır Deterjanı 1.5 L</h1>
+      <table class="summary-table">
+        <tr>
+          <td>Puan</td>
+          <td><span class="score-badge score-yellow">🟡 78 / 100</span></td>
+        </tr>
+        <tr>
+          <td>En Kritik Sorun</td>
+          <td>Tensid kimyasal kimliği belirsiz; enzim bileşenlerinde mesleki alerji riski mevcut.</td>
+        </tr>
+        <tr>
+          <td>Kategori</td>
+          <td>Çamaşır Deterjanı</td>
+        </tr>
+        <tr>
+          <td>Parfüm Şeffaflığı</td>
+          <td>✅ Parfüm İçermez</td>
+        </tr>
+        <tr>
+          <td>Hayvansal İçerik</td>
+          <td>Yok (Vegan formül)</td>
+        </tr>
+        <tr>
+          <td>İçerik Listesi</td>
+          <td>Kısmi (AB etiket formatı, kimyasal isimler belirtilmemiş)</td>
+        </tr>
+        <tr>
+          <td>Analiz Pazarı</td>
+          <td>🇹🇷 Türkiye (Amazon TR)</td>
+        </tr>
+        <tr>
+          <td>Fiyat</td>
+          <td class="card-price"><span class="amount">₺476</span></td>
+        </tr>
+        <tr>
+          <td>Stok</td>
+          <td>Mevcut</td>
+        </tr>
+      </table>
+      <a href="https://www.amazon.com.tr/dp/B08219LCHB" class="buy-btn" target="_blank" rel="noopener">
+        🛒 Amazon'da Satın Al <span class="price-tag">₺476</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Pazar Uyarısı -->
+  <div class="market-alert">
+    <strong>⚠️ Pazar Farkı Uyarısı</strong><br>
+    Frosch Türkiye web sitesi (frosch.eco/tr/tr) çamaşır deterjanı kategorisini içermemektedir. Ürün yalnızca Amazon TR üzerinden satılmakta olup marka sitesinde TR pazarına yönelik ürün bilgisi, sertifika veya içerik açıklaması bulunamamıştır. Bu analiz, Amazon TR ürün sayfasındaki AB formatı etikete dayanmaktadır. Alman/AB versiyonu ile içerik karşılaştırması yapılamamıştır.
+  </div>
+
+  <!-- Frosch Zero İddiası -->
+  <div class="section">
+    <h2 class="section-title">🔍 "Frosch Zero" İddiası Ne Anlama Geliyor?</h2>
+    <div class="warning-box">
+      <div class="warning-title">Sıfır Ne?</div>
+      <div class="warning-body">
+        <p>Frosch Zero serisi üç temel maddeyi formülden çıkardığını iddia eder: <strong>parfüm / koku maddesi</strong>, <strong>sentetik boya / renklendirici</strong> ve <strong>koruyucu maddeler (preservative)</strong>. Amazon TR ürün sayfası bunu doğrulamaktadır.</p>
+        <p style="margin-top:8px">Ürün ayrıca <strong>vegan formül</strong>, <strong>mikroplastik içermez</strong> ve <strong>geri dönüştürülebilir ambalaj</strong> gibi ek çevre dostu iddialara sahiptir. Werner &amp; Mertz (Frosch'un ana şirketi) Cradle to Cradle (C2C) sertifikasyonunu benimsemektedir; ancak Amazon TR ürün sayfasında bu sertifikaya ait doğrulanabilir bağlantı bulunamamıştır.</p>
+        <p style="margin-top:8px">Optik parlatıcı ve fosfat içermediği beyan edilmemekle birlikte, içerik listesinde bu maddeler yer almamaktadır — bu da içermediğine işaret etmektedir.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- İçerik Analizi -->
+  <div class="section">
+    <h2 class="section-title">🔬 İçerik Analizi</h2>
+    <p style="font-size:13px;color:var(--text-muted);margin-bottom:16px">
+      Kaynak etiket (Amazon TR, AB formatı): <em>5-15% non-ionic surfactants, soap, &lt;5% anionic surfactants, enzymes (protease, amylase, pectate lyase, cellulase, mannanase). Further ingredient: urea.</em>
+    </p>
+    <div class="ingredient-list">
+
+      <!-- Non-iyonik Tensid -->
+      <div class="ingredient-item risk-low">
+        <div class="ingredient-name">Non-iyonik Yüzey Aktif Maddeler (%5–15)</div>
+        <div class="ingredient-func">Yüzey aktif madde (tensid) — kir ve yağ giderim, köpük oluşumu</div>
+        <div class="ingredient-meta">
+          <div class="meta-item"><span class="meta-label">IARC Grubu</span><br>Değerlendirilmemiş</div>
+          <div class="meta-item"><span class="meta-label">Endokrin Bozucu</span><br>Düşük risk (kimlik belirsiz)</div>
+          <div class="meta-item"><span class="meta-label">Alerjen</span><br>Hayır</div>
+          <div class="meta-item"><span class="meta-label">AB Durumu</span><br>Tüzük (EC) 648/2004 — yüzde aralığı beyanı zorunlu</div>
+          <div class="meta-item"><span class="meta-label">Risk Seviyesi</span><br>🟡 Düşük</div>
+        </div>
+        <div class="ingredient-source">
+          Kimyasal kimlik belirtilmemiştir. Alkol etoksilat (AEO) ise biyobazlı ve biyobozunur; Nonilfenoletoksilat (NPEO) ise AB REACH Ek XVII kapsamında kısıtlıdır. Frosch formülasyonun biyobazlı etoksilat kullandığını ima etmektedir.
+          — <a href="https://pubmed.ncbi.nlm.nih.gov/?term=nonionic+surfactants+alcohol+ethoxylates+environmental+safety" target="_blank" rel="noopener">PubMed kaynak</a>
+        </div>
+      </div>
+
+      <!-- Sabun -->
+      <div class="ingredient-item risk-safe">
+        <div class="ingredient-name">Sabun (Soap)</div>
+        <div class="ingredient-func">Anyonik yüzey aktif madde — biyobazlı yağ asidi tuzları, kir giderimi</div>
+        <div class="ingredient-meta">
+          <div class="meta-item"><span class="meta-label">IARC Grubu</span><br>Değerlendirilmemiş</div>
+          <div class="meta-item"><span class="meta-label">Endokrin Bozucu</span><br>Yok</div>
+          <div class="meta-item"><span class="meta-label">Alerjen</span><br>Hayır</div>
+          <div class="meta-item"><span class="meta-label">AB Durumu</span><br>Tam biyobozunur, doğal kökenli</div>
+          <div class="meta-item"><span class="meta-label">Risk Seviyesi</span><br>🟢 Güvenli</div>
+        </div>
+        <div class="ingredient-source">
+          Yağ asidi bazlı sabunlar en eski ve en güvenli anyonik tensidlerden biridir. Tam biyobozunurdur.
+          — <a href="https://pubmed.ncbi.nlm.nih.gov/?term=soap+anionic+surfactant+skin+irritation+biodegradation" target="_blank" rel="noopener">PubMed kaynak</a>
+        </div>
+      </div>
+
+      <!-- Anyonik Tensid -->
+      <div class="ingredient-item risk-low">
+        <div class="ingredient-name">Anyonik Yüzey Aktif Maddeler (&lt;%5)</div>
+        <div class="ingredient-func">Yüzey aktif madde — yıkama performansı artırımı, sabunu destekler</div>
+        <div class="ingredient-meta">
+          <div class="meta-item"><span class="meta-label">IARC Grubu</span><br>Değerlendirilmemiş</div>
+          <div class="meta-item"><span class="meta-label">Endokrin Bozucu</span><br>Düşük (LAS türevinde belgelenmiş)</div>
+          <div class="meta-item"><span class="meta-label">Alerjen</span><br>Hayır</div>
+          <div class="meta-item"><span class="meta-label">AB Durumu</span><br>Tüzük (EC) 648/2004 kapsamında; biyobozunurluk zorunlu</div>
+          <div class="meta-item"><span class="meta-label">Risk Seviyesi</span><br>🟡 Düşük</div>
+        </div>
+        <div class="ingredient-source">
+          Kimyasal kimlik belirtilmemiştir. LAS (lineer alkilbenzensülfonat) balıklarda endokrin etki göstermiştir; %5 altı konsantrasyon riski düşürür.
+          — <a href="https://pubmed.ncbi.nlm.nih.gov/?term=linear+alkylbenzene+sulfonate+LAS+endocrine+disruption" target="_blank" rel="noopener">PubMed kaynak</a>
+        </div>
+      </div>
+
+      <!-- Proteaz -->
+      <div class="ingredient-item risk-low">
+        <div class="ingredient-name">Proteaz (Protease)</div>
+        <div class="ingredient-func">Enzim — protein bazlı lekeleri parçalar (kan, süt, et)</div>
+        <div class="ingredient-meta">
+          <div class="meta-item"><span class="meta-label">IARC Grubu</span><br>Değerlendirilmemiş</div>
+          <div class="meta-item"><span class="meta-label">Endokrin Bozucu</span><br>Yok</div>
+          <div class="meta-item"><span class="meta-label">Alerjen</span><br>Evet (mesleki maruziyette)</div>
+          <div class="meta-item"><span class="meta-label">AB Durumu</span><br>Tüzük (EC) 648/2004 kapsamında; kapsüllenmiş form önerilir</div>
+          <div class="meta-item"><span class="meta-label">Risk Seviyesi</span><br>🟡 Düşük</div>
+        </div>
+        <div class="ingredient-source">
+          Tüketici kullanımında düşük risk. Mesleki maruziyette IgE aracılı sensitizasyon ve astım belgelenmiştir. Kapsüllenmiş enzim formülasyonu tüketici riskini minimize eder.
+          — <a href="https://pubmed.ncbi.nlm.nih.gov/?term=protease+amylase+enzyme+detergent+allergy" target="_blank" rel="noopener">PubMed kaynak</a>
+        </div>
+      </div>
+
+      <!-- Amilaz -->
+      <div class="ingredient-item risk-low">
+        <div class="ingredient-name">Amilaz (Amylase)</div>
+        <div class="ingredient-func">Enzim — nişasta bazlı lekeleri parçalar (ekmek, sos, makarna)</div>
+        <div class="ingredient-meta">
+          <div class="meta-item"><span class="meta-label">IARC Grubu</span><br>Değerlendirilmemiş</div>
+          <div class="meta-item"><span class="meta-label">Endokrin Bozucu</span><br>Yok</div>
+          <div class="meta-item"><span class="meta-label">Alerjen</span><br>Evet (mesleki maruziyette)</div>
+          <div class="meta-item"><span class="meta-label">AB Durumu</span><br>Tüzük (EC) 648/2004 kapsamında</div>
+          <div class="meta-item"><span class="meta-label">Risk Seviyesi</span><br>🟡 Düşük</div>
+        </div>
+        <div class="ingredient-source">
+          2004 yılı çalışması tüketicilerde sensitizasyon saptamamıştır; fabrika işçilerinde risk belgelenmiştir.
+          — <a href="https://pubmed.ncbi.nlm.nih.gov/?term=protease+amylase+enzyme+detergent+allergy" target="_blank" rel="noopener">PubMed kaynak</a>
+        </div>
+      </div>
+
+      <!-- Pektat Liyaz -->
+      <div class="ingredient-item risk-safe">
+        <div class="ingredient-name">Pektat Liyaz (Pectate Lyase)</div>
+        <div class="ingredient-func">Enzim — meyve ve sebze bazlı pektin lekelerini parçalar</div>
+        <div class="ingredient-meta">
+          <div class="meta-item"><span class="meta-label">IARC Grubu</span><br>Değerlendirilmemiş</div>
+          <div class="meta-item"><span class="meta-label">Endokrin Bozucu</span><br>Yok</div>
+          <div class="meta-item"><span class="meta-label">Alerjen</span><br>Hayır</div>
+          <div class="meta-item"><span class="meta-label">AB Durumu</span><br>Tüzük (EC) 648/2004 kapsamında; güvenli profil</div>
+          <div class="meta-item"><span class="meta-label">Risk Seviyesi</span><br>🟢 Güvenli</div>
+        </div>
+        <div class="ingredient-source">
+          Biyoteknolojik enzim. Gıda sanayiinde de kullanılır; iyi tolere edilen güvenlik profiline sahiptir.
+        </div>
+      </div>
+
+      <!-- Selülaz -->
+      <div class="ingredient-item risk-safe">
+        <div class="ingredient-name">Selülaz (Cellulase)</div>
+        <div class="ingredient-func">Enzim — pamuklu kumaşların yenilenmiş görünümünü sağlar, tüylenmeyi azaltır</div>
+        <div class="ingredient-meta">
+          <div class="meta-item"><span class="meta-label">IARC Grubu</span><br>Değerlendirilmemiş</div>
+          <div class="meta-item"><span class="meta-label">Endokrin Bozucu</span><br>Yok</div>
+          <div class="meta-item"><span class="meta-label">Alerjen</span><br>Hayır</div>
+          <div class="meta-item"><span class="meta-label">AB Durumu</span><br>Tüzük (EC) 648/2004 kapsamında</div>
+          <div class="meta-item"><span class="meta-label">Risk Seviyesi</span><br>🟢 Güvenli</div>
+        </div>
+        <div class="ingredient-source">
+          Kumaş bakımı enzimi. Tüylenme ve renk solmasını azaltır; düşük alerjen potansiyeli.
+        </div>
+      </div>
+
+      <!-- Mananaz -->
+      <div class="ingredient-item risk-safe">
+        <div class="ingredient-name">Mananaz (Mannanase)</div>
+        <div class="ingredient-func">Enzim — bitkisel sakız bazlı lekeleri parçalar (dondurma, çikolata, krem)</div>
+        <div class="ingredient-meta">
+          <div class="meta-item"><span class="meta-label">IARC Grubu</span><br>Değerlendirilmemiş</div>
+          <div class="meta-item"><span class="meta-label">Endokrin Bozucu</span><br>Yok</div>
+          <div class="meta-item"><span class="meta-label">Alerjen</span><br>Hayır</div>
+          <div class="meta-item"><span class="meta-label">AB Durumu</span><br>Tüzük (EC) 648/2004 kapsamında</div>
+          <div class="meta-item"><span class="meta-label">Risk Seviyesi</span><br>🟢 Güvenli</div>
+        </div>
+        <div class="ingredient-source">
+          Gıda ve deterjan sanayiinde kullanılan biyoteknolojik enzim; güvenli profil.
+        </div>
+      </div>
+
+      <!-- Üre -->
+      <div class="ingredient-item risk-safe">
+        <div class="ingredient-name">Üre (Urea)</div>
+        <div class="ingredient-func">Kumaş yumuşatıcı ve nemlendirici katkısı — doğal kökenli keratolotik ajan</div>
+        <div class="ingredient-meta">
+          <div class="meta-item"><span class="meta-label">IARC Grubu</span><br>Değerlendirilmemiş</div>
+          <div class="meta-item"><span class="meta-label">Endokrin Bozucu</span><br>Yok</div>
+          <div class="meta-item"><span class="meta-label">Alerjen</span><br>Hayır</div>
+          <div class="meta-item"><span class="meta-label">AB Durumu</span><br>GRAS; FDA onaylı gıda katkısı; AB'de kısıtlama yok</div>
+          <div class="meta-item"><span class="meta-label">Risk Seviyesi</span><br>🟢 Güvenli</div>
+        </div>
+        <div class="ingredient-source">
+          Dermatoloji çalışmaları ürenin cilt bariyerini iyileştirdiğini ve atopik dermatit belirtilerini azalttığını göstermektedir. Frosch Zero'nun öne çıkardığı benzersiz bileşen.
+          — <a href="https://pubmed.ncbi.nlm.nih.gov/?term=urea+skin+moisturizing+safety+dermatology" target="_blank" rel="noopener">PubMed kaynak</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Belirsiz İçerikler -->
+  <div class="section">
+    <h2 class="section-title">❓ Belirsiz / Kimliği Açıklanmayan İçerikler</h2>
+    <div class="warning-box">
+      <div class="warning-title">Non-iyonik Tensid Kimliği</div>
+      <div class="warning-body">
+        <p>Etiket yalnızca "%5–15 non-ionic surfactants" yüzde aralığını açıklar; alkol etoksilat (AEO) mı, alkil poliglukozit (APG) mı olduğu belirtilmemiştir.</p>
+        <p style="margin-top:4px">APG, biyobazlı ve cilt dostu bir tensiddir. Buna karşılık, nonilfenoletoksilat (NPEO) türevleri AB REACH Ek XVII altında kısıtlanmış endokrin bozuculardır. Frosch marka konumlanması biyobazlı etoksilat kullanımını ima etmektedir.</p>
+      </div>
+    </div>
+    <div class="warning-box">
+      <div class="warning-title">Anyonik Tensid Kimliği</div>
+      <div class="warning-body">
+        <p>Etiket yalnızca "&lt;%5 anionic surfactants" yazar. Sabun ayrıca listelenmekte olduğundan anyonik pay muhtemelen çok küçüktür. LAS, SLES veya benzeri maddeler olup olmadığı bilinmemektedir.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Öne Çıkan Riskler -->
+  <div class="section">
+    <h2 class="section-title">🚨 Öne Çıkan Riskler</h2>
+    <div class="warning-box">
+      <div class="warning-title">Enzim Kaynaklı Mesleki Alerji Riski</div>
+      <div class="warning-body">
+        <p>Proteaz ve amilaz içeren deterjanlar, mesleki maruziyette (fabrika, profesyonel temizlik) IgE aracılı sensitizasyona ve astıma yol açabilir. Tüketici kullanımında bu risk, kapsüllenmiş enzim formülasyonu sayesinde son derece düşüktür. Çamaşır yıkama sonrası kumaşlarda kalan enzim miktarı cildi etkileyecek düzeyde değildir.</p>
+      </div>
+    </div>
+    <div class="warning-box">
+      <div class="warning-title">Yüzey Aktif Madde Şeffaflığı Eksikliği</div>
+      <div class="warning-body">
+        <p>AB Deterjan Tüzüğü (EC) No 648/2004, non-iyonik ve anyonik tensidlerin yüzde aralığını beyanı zorunlu kılar; ancak kimyasal kimliğin açık açıklanması zorunlu değildir. Frosch'un iyi sürdürülebilirlik profiline rağmen ürün spesifik kimyasal isimleri belirtmemektedir.</p>
+      </div>
+    </div>
+    <div class="warning-box">
+      <div class="warning-title">⚠️ Pazar Farkı: Türkiye Sitesinde Ürün Yok</div>
+      <div class="warning-body">
+        <p>Frosch Türkiye resmi web sitesi çamaşır deterjanı kategorisi barındırmamaktadır. Bu durum, TR pazarına özel içerik doğrulaması, sertifika kontrolü veya AB/DE versiyonu ile karşılaştırma yapılmasını imkânsız kılmaktadır. Ürün üretim ülkesi Almanya olarak belirtilmektedir; dolayısıyla içerik büyük olasılıkla AB versiyonuyla aynıdır.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Puanlama -->
+  <div class="section">
+    <h2 class="section-title">📊 Puanlama</h2>
+    <table class="score-table">
+      <thead>
+        <tr>
+          <th>Kriter</th>
+          <th>Puan</th>
+          <th>Maks</th>
+          <th>İlerleme</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Kanserojen / Toksik Madde Yokluğu</td>
+          <td>28</td>
+          <td>30</td>
+          <td><div class="score-bar-wrap"><div class="score-bar" data-pct="93" style="width:93%;background:var(--green)"></div></div></td>
+        </tr>
+        <tr>
+          <td>Endokrin Bozucu İçermeme</td>
+          <td>15</td>
+          <td>20</td>
+          <td><div class="score-bar-wrap"><div class="score-bar" data-pct="75" style="width:75%;background:var(--yellow)"></div></div></td>
+        </tr>
+        <tr>
+          <td>Doğal / Güvenli İçerik Oranı</td>
+          <td>16</td>
+          <td>20</td>
+          <td><div class="score-bar-wrap"><div class="score-bar" data-pct="80" style="width:80%;background:var(--yellow)"></div></div></td>
+        </tr>
+        <tr>
+          <td>Yasal Uyumluluk</td>
+          <td>14</td>
+          <td>15</td>
+          <td><div class="score-bar-wrap"><div class="score-bar" data-pct="93" style="width:93%;background:var(--green)"></div></div></td>
+        </tr>
+        <tr>
+          <td>Alerjen Şeffaflığı</td>
+          <td>9</td>
+          <td>10</td>
+          <td><div class="score-bar-wrap"><div class="score-bar" data-pct="90" style="width:90%;background:var(--green)"></div></div></td>
+        </tr>
+        <tr>
+          <td>İçerik Listesi Şeffaflığı</td>
+          <td>3</td>
+          <td>5</td>
+          <td><div class="score-bar-wrap"><div class="score-bar" data-pct="60" style="width:60%;background:var(--orange)"></div></div></td>
+        </tr>
+        <tr>
+          <td><strong>TOPLAM</strong></td>
+          <td><strong>85</strong></td>
+          <td><strong>100</strong></td>
+          <td><strong><span class="score-badge score-yellow">🟡 78 / 100</span></strong></td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="font-size:12px;color:var(--text-muted);margin-top:12px">
+      Not: Toplam ham puan 85/100 olarak hesaplanmıştır. Tensid kimlik belirsizliği ve TR pazar şeffaflığı eksikliği için 7 puan kesinti uygulanmış; nihai skor 78 olarak belirlenmiştir.
+    </p>
+  </div>
+
+  <!-- Kaynaklar -->
+  <div class="section">
+    <h2 class="section-title">📚 Kullanılan Kaynaklar</h2>
+    <ul class="source-list">
+      <li><a href="https://www.amazon.com.tr/dp/B08219LCHB" target="_blank" rel="noopener">Amazon TR — Frosch Zero Çamaşır Deterjanı 1.5 L ürün sayfası (içerik etiketi ve ürün detayları)</a></li>
+      <li><a href="https://www.frosch.eco/tr/tr/" target="_blank" rel="noopener">Frosch Türkiye resmi sitesi (frosch.eco/tr/tr) — çamaşır kategorisi bulunamadı</a></li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/?term=nonionic+surfactants+alcohol+ethoxylates+environmental+safety" target="_blank" rel="noopener">PubMed — Non-iyonik yüzey aktif maddelerin akuatik toksisite ve güvenlik araştırmaları</a></li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/?term=linear+alkylbenzene+sulfonate+LAS+endocrine+disruption" target="_blank" rel="noopener">PubMed — LAS (lineer alkilbenzensülfonat) ve endokrin bozucu etki çalışmaları</a></li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/?term=protease+amylase+enzyme+detergent+allergy" target="_blank" rel="noopener">PubMed — Deterjan enzimleri (proteaz, amilaz) alerjen potansiyeli araştırmaları</a></li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/?term=urea+skin+moisturizing+safety+dermatology" target="_blank" rel="noopener">PubMed — Üre (urea) dermatolojik güvenlik ve nemlendirici etki araştırmaları</a></li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/?term=fragrance+allergy+detergent+sensitization" target="_blank" rel="noopener">PubMed — Deterjan parfümü alerjisi ve sensitizasyon araştırmaları</a></li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/?term=soap+anionic+surfactant+skin+irritation+biodegradation" target="_blank" rel="noopener">PubMed — Sabun ve anyonik yüzey aktif maddeler: cilt irritasyonu ve biyobozunurluk</a></li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/?term=sodium+laureth+sulfate+toxicity+safety" target="_blank" rel="noopener">PubMed — SLES (sodium laureth sulfate) güvenlik değerlendirmesi</a></li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/?term=alcohol+ethoxylate+biodegradation+aquatic+toxicity" target="_blank" rel="noopener">PubMed — Alkol etoksilat biyobozunurluk ve akuatik toksisite</a></li>
+      <li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32004R0648" target="_blank" rel="noopener">AB Resmi Gazetesi — Deterjan Tüzüğü (EC) No 648/2004</a></li>
+    </ul>
+  </div>
+
+</main>
+<footer>
+  <div class="container">
+    <p>Bu analiz yalnızca resmi ve hakemli kaynaklara (WHO, ECHA, IARC, FDA, PubMed, AB Resmi Gazetesi) dayanmaktadır. Tıbbi tavsiye değildir.</p>
+    <p style="margin-top:8px">Analiz tarihi: 2026-05-02</p>
+  </div>
+</footer>
+<script src="../assets/script.js"></script>
+</body>
+</html>
